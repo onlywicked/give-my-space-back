@@ -26,7 +26,7 @@ mark-installed: true               # optional; each item is an installer, marked
 enabled: true                      # optional, default true; false means scans skip it until the person turns it on in Rules
 admin: false                       # optional; true lets paths name system logs and caches (see below), removed with a password
 
-find:                              # required, exactly one of the three forms
+find:                              # required, exactly one of the four forms
   directory: .next                 # a folder with this exact name...
   next-to-any:                     # ...that sits next to one of these files
     - next.config.js
@@ -136,7 +136,7 @@ find:
 
 When the installed apps cannot be read, the rule finds nothing. Fixtures look for commands and paths only inside the fake home: create `.local/bin/aider` to say the tool is there.
 
-Rules with `admin: true` clean places outside the home folder that only an administrator can change. Their paths start with `/` and may name only what is inside `/private/var/log`, `/private/var/db/diagnostics`, `/Library/Logs` and `/Library/Caches`, `/Applications/Install macOS *.app`, or Apple's shared sound library as three whole folders (`/Library/Application Support/GarageBand`, `/Library/Application Support/Logic`, `/Library/Audio/Apple Loops`); anything else is refused when the rule is read. Their items start unselected, and everything selected is removed by one script after macOS asks for the password, which checks each item again first. In fixtures, a path starting with `/` is a file in the fake system root.
+Rules with `admin: true` clean places outside the home folder that only an administrator can change. Their paths start with `/` and may name only what is inside `/private/var/log`, `/private/var/db/diagnostics`, `/Library/Logs` and `/Library/Caches`, `/Applications/Install macOS *.app`, or Apple's shared sound library as three whole folders (`/Library/Application Support/GarageBand`, `/Library/Application Support/Logic`, `/Library/Audio/Apple Loops`); anything else is refused when the rule is read. Their items start unselected, and everything selected goes through the app's admin helper, which checks each item again first. macOS asks for the password once, the first time the helper is needed. In fixtures, a path starting with `/` is a file in the fake system root.
 
 When two rules find the same item, or one finds an item inside another that will be removed, it is counted once.
 
