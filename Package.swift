@@ -117,7 +117,7 @@ let package = Package(
         tests("DiskUsage"),
         tests("FolderNotes", ["RuleFormat"]),
         tests("CleanFeature", ["CleanEngine", "DiskUsage", "RuleFormat", "Platform"]),
-        tests("DesignSystem"),
+        tests("DesignSystem", ["DiskUsage"]),
         tests("OptimizeFeature", ["Maintenance"]),
         tests("AppsFeature", ["AppInventory", "Platform"]),
         tests("DiskMapFeature", ["DesignSystem", "DiskUsage", "Platform", "FolderNotes"]),
