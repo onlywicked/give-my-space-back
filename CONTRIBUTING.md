@@ -37,7 +37,7 @@ Put it in `~/Library/Application Support/GiveMySpaceBack/Rules/<slug>/rule.yaml`
 ## Code changes
 
 - Swift 6.2 or later. Every target builds with warnings as errors, and `swift test` must pass. New behavior comes with a test that failed before the change.
-- Format with `make format`. `make check` (swift-format and SwiftLint, both strict, plus unused imports and declarations, the tests, rules and notes) must pass; CI runs the same. Install SwiftLint with `brew install swiftlint`.
+- Format with `make format`. `make check` (swift-format and SwiftLint, both strict, unused imports and declarations, the tests, rules and notes) must pass before a pull request. CI runs all of it except the unused imports and declarations check, which needs a slow full build. Install SwiftLint with `brew install swiftlint`.
 - Code lives in the module that owns it. Core modules never import SwiftUI; a feature module never imports another feature.
 
   | Layer                 | Modules                                                                                                                     |

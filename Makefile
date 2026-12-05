@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := help
-.PHONY: help build app debug-app dmg run test fuzz rules notes format lint check snapshots clean
+.PHONY: help build app debug-app dmg run test fuzz rules notes format lint analyze check snapshots clean
 
 help: ## Show the targets
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  %-11s %s\n", $$1, $$2}'
@@ -35,10 +35,13 @@ notes: ## Lint Disk Map's folder notes
 format: ## Format every Swift file in place
 	./scripts/format.sh
 
-lint: ## swift-format, SwiftLint and the analyzer, as CI runs them
-	./scripts/lint.sh --analyze
+lint: ## swift-format and SwiftLint
+	./scripts/lint.sh
 
-check: lint test rules notes ## Everything CI checks, before a pull request
+analyze: ## Unused imports and declarations (a full build, slower)
+	./scripts/analyze.sh
+
+check: lint analyze test rules notes ## Everything to check before a pull request
 
 snapshots: ## Render every screen to build/snapshots without opening a window
 	swift run Snapshots build/snapshots
