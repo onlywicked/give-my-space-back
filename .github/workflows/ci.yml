@@ -15,19 +15,9 @@ jobs:
     runs-on: macos-26
     steps:
       - uses: actions/checkout@v7
-      - name: Show toolchain
-        id: swift
-        run: |
-          swift --version
-          echo "version=$(swift --version 2>&1 | head -1 | shasum | cut -c1-12)" >> "$GITHUB_OUTPUT"
-      - name: Cache package downloads
-        uses: actions/cache@v6
-        with:
-          path: ~/Library/Caches/org.swift.swiftpm
-          key: spm-${{ steps.swift.outputs.version }}-${{ hashFiles('Package.resolved') }}
       - name: Install SwiftLint
         run: brew install swiftlint
-      - name: Format, lint and analyze
+      - name: Format and lint
         run: make lint
 
   test:
@@ -48,8 +38,7 @@ jobs:
           key: build-${{ steps.swift.outputs.version }}-${{ hashFiles('Package.resolved') }}-${{ hashFiles('Package.swift', 'Sources/**', 'Tests/**') }}
           restore-keys: |
             build-${{ steps.swift.outputs.version }}-${{ hashFiles('Package.resolved') }}-
-      - name: Build (warnings are errors)
-        run: swift build --build-tests
+      # Every target treats warnings as errors (Package.swift), so the test build checks that too.
       - name: Unit tests
         run: make test
       - name: Rules
