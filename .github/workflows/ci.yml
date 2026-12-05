@@ -43,7 +43,3 @@ jobs:
         run: make test
       - name: Rules
         run: make rules
-      - name: Folder notes
-        run: make notes
-      - name: App and disk image
-        run: make dmg
