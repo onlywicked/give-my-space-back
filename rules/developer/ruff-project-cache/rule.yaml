@@ -1,0 +1,13 @@
+id: dev.ruff.project-cache
+name: "Ruff cache in projects"
+version: 1
+category: developer
+description: "Results Ruff kept for this project. The next run checks every file once."
+safety: safe
+find:
+  directory: .ruff_cache
+  next-to-any: [pyproject.toml, ruff.toml, .ruff.toml]
+keep-if:
+  - git-tracked
+  - in-use
+  - opened-within: 7d

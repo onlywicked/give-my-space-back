@@ -1,0 +1,15 @@
+description: finds a worktree left with uncommitted work for a month, and leaves a finished one to its own rule
+roots: [code]
+files:
+  - code/app/README.md
+git:
+  - repo: code/app
+    track: [README.md]
+    worktrees:
+      - path: .herdr/worktrees/app/idle
+        dirty: true
+        modified: 30d
+      - path: .herdr/worktrees/app/done
+        modified: 30d
+expect:
+  found: [.herdr/worktrees/app/idle]

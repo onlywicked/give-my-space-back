@@ -1,0 +1,20 @@
+description: keeps .pytest_cache when the project changed recently or git tracks it
+roots: [code]
+files:
+  - path: code/recent/pyproject.toml
+    modified: 1d
+  - code/recent/.pytest_cache/a
+  - path: code/committed/pyproject.toml
+    modified: 30d
+  - path: code/committed/.pytest_cache/a
+    modified: 30d
+git:
+  - repo: code/committed
+    track: [pyproject.toml, .pytest_cache/a]
+expect:
+  found: []
+  kept:
+    - path: code/recent/.pytest_cache
+      reason: opened-within
+    - path: code/committed/.pytest_cache
+      reason: git-tracked

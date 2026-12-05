@@ -1,0 +1,14 @@
+description: finds old scratch recordings and leaves today's and other temporary files
+files:
+  - path: "%user-folders/T/xrtmp__a1b2/run.trace/data"
+    size: 1MB
+    modified: 3d
+  - path: "%user-folders/T/instruments_9.ktrace"
+    size: 1MB
+    modified: 3d
+  - path: "%user-folders/T/xrtmp__today/data"
+    size: 1MB
+  - path: "%user-folders/T/other.tmp"
+    modified: 3d
+expect:
+  found: ["%user-folders/T/xrtmp__a1b2", "%user-folders/T/instruments_9.ktrace"]

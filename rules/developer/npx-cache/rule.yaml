@@ -1,0 +1,11 @@
+id: caches.npx.cache
+name: "npx downloads"
+version: 1
+category: developer
+description: "Packages npx downloaded to run a command once. npx downloads them again the next time."
+safety: safe
+find:
+  paths:
+    - "~/.npm/_npx/*"
+keep-if:
+  - running-from

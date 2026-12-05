@@ -1,0 +1,18 @@
+id: caches.vscode.cache
+name: "VS Code caches"
+version: 3
+category: developer
+description: "Web, code and GPU caches of Visual Studio Code. It makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/Code/Cache"
+    - "~/Library/Application Support/Code/Code Cache"
+    - "~/Library/Application Support/Code/GPUCache"
+    - "~/Library/Application Support/Code/DawnGraphiteCache"
+    - "~/Library/Application Support/Code/DawnWebGPUCache"
+    - "~/Library/Application Support/Code/Shared Dictionary/cache"
+    - "~/Library/Application Support/Code/CachedData"
+    - "~/Library/Application Support/Code/CachedExtensionVSIXs"
+keep-if:
+  - app-running: com.microsoft.VSCode

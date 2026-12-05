@@ -1,0 +1,5 @@
+path: ~/Library/Android/sdk
+title: "Android SDK"
+note: "Android build tools, platforms and emulator images Android Studio installed."
+removal: managed
+manage: "sdkmanager --list_installed"

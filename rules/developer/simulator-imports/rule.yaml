@@ -1,0 +1,10 @@
+id: dev.simulator-imports
+name: "Simulator import files"
+version: 1
+category: developer
+description: "Simulator runtime downloads waiting to be added. Shown for size only: Xcode adds or removes them itself."
+safety: manual
+manage: "Xcode, Settings, Components"
+find:
+  paths:
+    - "/Library/Developer/CoreSimulator/Images/Inbox"

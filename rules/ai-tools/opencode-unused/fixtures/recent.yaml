@@ -1,0 +1,10 @@
+description: says nothing while OpenCode was used in the last 3 months
+files:
+  - path: ".local/share/opencode/settings.json"
+    modified: 2d
+  - ".npm-global/bin/opencode"
+expect:
+  found: []
+  kept:
+    - path: ".local/share/opencode"
+      reason: opened-within

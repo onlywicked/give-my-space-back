@@ -1,0 +1,7 @@
+description: finds the Gradle caches folder
+files:
+  - path: .gradle/caches/modules-2/files/a.jar
+    size: 5MB
+expect:
+  found:
+    - .gradle/caches

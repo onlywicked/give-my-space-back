@@ -1,0 +1,10 @@
+description: says nothing while Codex was used in the last 3 months
+files:
+  - path: ".codex/settings.json"
+    modified: 2d
+  - ".npm-global/bin/codex"
+expect:
+  found: []
+  kept:
+    - path: ".codex"
+      reason: opened-within

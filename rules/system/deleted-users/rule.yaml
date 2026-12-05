@@ -1,0 +1,10 @@
+id: system.deleted-users
+name: "Deleted Users"
+version: 1
+category: system
+description: "Disk images of accounts removed from this Mac, with their files. Shown for size only: open them in Finder and delete the ones no one needs."
+safety: manual
+manage: "Finder, /Users/Deleted Users"
+find:
+  paths:
+    - "/Users/Deleted Users"

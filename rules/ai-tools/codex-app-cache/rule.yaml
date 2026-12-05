@@ -1,0 +1,24 @@
+id: ai.codex-app.cache
+name: "Codex app caches"
+version: 2
+category: ai-tools
+description: "Web, code and GPU caches of the Codex app, and crash reports it already sent. Your threads stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/Codex/Cache"
+    - "~/Library/Application Support/Codex/Code Cache"
+    - "~/Library/Application Support/Codex/GPUCache"
+    - "~/Library/Application Support/Codex/DawnGraphiteCache"
+    - "~/Library/Application Support/Codex/DawnWebGPUCache"
+    - "~/Library/Application Support/Codex/Shared Dictionary/cache"
+    - "~/Library/Application Support/Codex/component_crx_cache"
+    - "~/Library/Application Support/Codex/extensions_crx_cache"
+    - "~/Library/Application Support/Codex/GPUPersistentCache"
+    - "~/Library/Application Support/Codex/GraphiteDawnCache"
+    - "~/Library/Application Support/Codex/Crashpad/completed"
+    - "~/Library/Application Support/Codex/Crashpad/pending"
+    - "~/Library/Application Support/Codex/WasmTtsEngine"
+    - "~/Library/Caches/Codex"
+keep-if:
+  - app-running: com.openai.codex

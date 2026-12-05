@@ -1,0 +1,10 @@
+description: finds the mypy cache
+files:
+  - path: ".mypy_cache/data/f.bin"
+    size: 1MB
+  - path: ".cache/mypy/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - ".mypy_cache"
+    - ".cache/mypy"

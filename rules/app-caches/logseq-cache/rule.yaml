@@ -1,0 +1,11 @@
+id: caches.logseq.cache
+name: "Logseq cache"
+version: 1
+category: app-caches
+description: "Files Logseq kept to load faster. Your notes stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/Logseq/Cache"
+keep-if:
+  - app-running: com.logseq.logseq

@@ -1,0 +1,7 @@
+description: finds the ruff cache
+files:
+  - path: ".cache/ruff/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - ".cache/ruff"

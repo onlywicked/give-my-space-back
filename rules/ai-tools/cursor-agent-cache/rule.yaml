@@ -1,0 +1,9 @@
+id: ai.cursor-agent.cache
+name: "Cursor Agent cache"
+version: 1
+category: ai-tools
+description: "Files the Cursor Agent command kept. It makes them again."
+safety: safe
+find:
+  paths:
+    - "~/.cache/cursor-agent"

@@ -1,0 +1,7 @@
+description: leaves it while Tabnine is still installed
+files:
+  - ".tabnine/data.bin"
+  - ".vscode/extensions/tabnine.tabnine-vscode-3.0/package.json"
+installed: [com.example.other]
+expect:
+  found: []

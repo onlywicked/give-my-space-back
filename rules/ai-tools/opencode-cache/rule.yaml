@@ -1,0 +1,11 @@
+id: ai.opencode.cache
+name: "OpenCode cache"
+version: 1
+category: ai-tools
+description: "Provider packages OpenCode downloaded. It downloads them again on the next start."
+safety: safe
+find:
+  paths:
+    - "~/.cache/opencode"
+keep-if:
+  - running-from

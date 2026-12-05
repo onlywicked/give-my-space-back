@@ -1,0 +1,12 @@
+id: ai.cursor.chats
+name: "Cursor chat history"
+version: 1
+category: ai-tools
+description: "The database where Cursor keeps its chats and composer history, with its saved sign-in and window state. Removing it clears every chat and signs you out of Cursor; your projects stay. Cursor makes a new one when it starts."
+safety: check-first
+find:
+  paths:
+    - "~/Library/Application Support/Cursor/User/globalStorage/state.vscdb"
+    - "~/Library/Application Support/Cursor/User/globalStorage/state.vscdb.backup"
+keep-if:
+  - app-running: com.todesktop.230313mzl4w4u92

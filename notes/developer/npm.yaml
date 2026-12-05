@@ -1,0 +1,4 @@
+path: ~/.npm
+title: "npm cache"
+note: "Packages npm downloaded. npm downloads them again when a project needs them."
+removal: rebuilt

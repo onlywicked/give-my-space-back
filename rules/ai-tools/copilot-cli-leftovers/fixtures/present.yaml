@@ -1,0 +1,7 @@
+description: leaves it while GitHub Copilot CLI is still installed
+files:
+  - ".copilot/data.bin"
+  - ".npm-global/bin/copilot"
+installed: [com.example.other]
+expect:
+  found: []

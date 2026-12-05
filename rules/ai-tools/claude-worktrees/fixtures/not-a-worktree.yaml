@@ -1,0 +1,13 @@
+description: keeps a folder in .claude/worktrees that is not a git worktree
+roots: [code]
+files:
+  - code/app/README.md
+  - code/app/.claude/worktrees/plain/notes.txt
+git:
+  - repo: code/app
+    track: [README.md]
+expect:
+  found: []
+  kept:
+    - path: code/app/.claude/worktrees/plain
+      reason: uncommitted-changes

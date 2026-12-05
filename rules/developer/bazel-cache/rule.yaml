@@ -1,0 +1,12 @@
+id: caches.bazel.cache
+name: "Bazel cache"
+version: 2
+category: developer
+description: "Build outputs and downloads Bazel kept. The next bazel build makes and downloads them again."
+safety: safe
+rebuild: "bazel build"
+find:
+  paths:
+    - "~/.cache/bazel"
+keep-if:
+  - running-from

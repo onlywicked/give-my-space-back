@@ -1,0 +1,7 @@
+description: leaves it while Devin CLI is still installed
+files:
+  - ".devin/data.bin"
+  - ".local/bin/devin"
+installed: [com.example.other]
+expect:
+  found: []

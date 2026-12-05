@@ -1,0 +1,11 @@
+description: keeps it while the app is running
+files:
+  - path: "Library/Caches/company.thebrowser.dia/data/f.bin"
+    size: 1MB
+processes:
+  apps: [company.thebrowser.dia]
+expect:
+  found: []
+  kept:
+    - path: "Library/Caches/company.thebrowser.dia"
+      reason: app-running

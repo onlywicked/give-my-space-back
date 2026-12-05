@@ -1,0 +1,16 @@
+id: caches.lark.cache
+name: "Lark and Feishu cache"
+version: 1
+category: communication
+description: "Files Lark and Feishu kept to load faster. Chats and documents stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.electron.lark"
+    - "~/Library/Caches/LarkShell"
+    - "~/Library/Containers/com.bytedance.macos.feishu/Data/Library/Caches"
+keep-if:
+  - app-running: com.electron.lark
+  - app-running: com.bytedance.macos.feishu
+  - app-running: com.larksuite.larkApp
+  - app-running: com.bytedance.lark

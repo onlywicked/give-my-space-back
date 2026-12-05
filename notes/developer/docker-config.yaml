@@ -1,0 +1,4 @@
+path: ~/.docker
+title: "Docker settings and sign-ins"
+note: "Docker’s settings, the registries you signed in to and its command line plug-ins."
+removal: app-reset

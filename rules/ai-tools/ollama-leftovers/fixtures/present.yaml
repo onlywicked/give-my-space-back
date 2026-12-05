@@ -1,0 +1,7 @@
+description: leaves it while Ollama is still installed
+files:
+  - ".ollama/data.bin"
+  - "Applications/Ollama.app/Contents/Info.plist"
+installed: [com.example.other]
+expect:
+  found: []

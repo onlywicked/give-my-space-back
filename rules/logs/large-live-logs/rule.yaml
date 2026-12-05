@@ -1,0 +1,13 @@
+id: logs.large-live-logs
+name: "Large logs still being written"
+version: 1
+category: logs
+description: "Log files over 100 MB an app is still adding to. Each is emptied where it is, so the app keeps writing to it; what it logged so far goes."
+safety: check-first
+empty-in-place: true
+find:
+  paths:
+    - "~/Library/Logs/*.log"
+    - "~/Library/Logs/*/*.log"
+    - "~/Library/Logs/*/*/*.log"
+  larger-than: 100MB

@@ -1,0 +1,6 @@
+path: ~/Library/Application Support/*
+title: "App data"
+note: "Data an app keeps between launches, like libraries, settings and downloads."
+removal: app-reset
+owner: from-name
+named: "{name} data"

@@ -1,0 +1,4 @@
+path: ~/Library/Logs
+title: "App logs"
+note: "Logs apps write while they run. Old ones are rarely needed."
+removal: rebuilt

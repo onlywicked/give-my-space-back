@@ -1,0 +1,11 @@
+id: caches.adobe-creative-cloud.cache
+name: "Adobe Creative Cloud cache"
+version: 1
+category: design
+description: "Files Creative Cloud kept. Your apps and files stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.adobe.Creative Cloud"
+keep-if:
+  - app-running: com.adobe.acc.AdobeCreativeCloud

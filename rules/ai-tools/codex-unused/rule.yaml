@@ -1,0 +1,13 @@
+id: ai.codex.unused
+name: "Codex, not used for 3 months"
+version: 1
+category: ai-tools
+description: "Codex is installed, but nothing in its chats and settings changed for 3 months. Shown for size only: uninstall it in Apps, Command Line Tools, and its chats and settings go with it."
+safety: manual
+manage: "Apps, Command Line Tools"
+find:
+  paths: ["~/.codex"]
+  if-installed:
+    commands: ["codex"]
+keep-if:
+  - opened-within: 90d

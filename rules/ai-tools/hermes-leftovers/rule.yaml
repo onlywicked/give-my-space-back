@@ -1,0 +1,12 @@
+id: ai.hermes.leftovers
+name: "Hermes Agent leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads Hermes Agent left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.hermes"]
+  unless-installed:
+    apps: ["com.nousresearch.hermes"]
+    commands: ["hermes", "hermes-agent"]
+    paths: ["/Applications/Hermes.app"]

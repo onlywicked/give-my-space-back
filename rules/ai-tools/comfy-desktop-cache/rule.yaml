@@ -1,0 +1,9 @@
+id: ai.comfy-desktop.cache
+name: "Comfy Desktop downloads"
+version: 1
+category: ai-tools
+description: "Installers and packages Comfy Desktop downloaded while setting up. Your models and workflows stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/Comfy Desktop/download-cache"

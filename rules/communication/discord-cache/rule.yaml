@@ -1,0 +1,17 @@
+id: caches.discord.cache
+name: "Discord cache"
+version: 3
+category: communication
+description: "Images, files and GPU caches Discord saved to open faster. Your messages stay on Discord's servers."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/discord/Cache"
+    - "~/Library/Application Support/discord/Code Cache"
+    - "~/Library/Application Support/discord/GPUCache"
+    - "~/Library/Application Support/discord/DawnGraphiteCache"
+    - "~/Library/Application Support/discord/DawnWebGPUCache"
+    - "~/Library/Application Support/discord/Shared Dictionary/cache"
+    - "~/Library/Caches/com.hnc.Discord"
+keep-if:
+  - app-running: com.hnc.Discord

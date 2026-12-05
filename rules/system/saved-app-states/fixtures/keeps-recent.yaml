@@ -1,0 +1,6 @@
+description: leaves the window state of an app used this week
+files:
+  - path: "Library/Saved Application State/com.example.new.savedState/windows.plist"
+    modified: 3d
+expect:
+  found: []

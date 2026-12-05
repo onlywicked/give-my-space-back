@@ -1,0 +1,13 @@
+id: ai.lmstudio.cache
+name: "LM Studio cache"
+version: 1
+category: ai-tools
+description: "Files the LM Studio app kept. Downloaded models stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.lmstudio.lmstudio"
+    - "~/Library/Caches/ai.elementlabs.lmstudio"
+keep-if:
+  - app-running: com.lmstudio.lmstudio
+  - app-running: ai.elementlabs.lmstudio

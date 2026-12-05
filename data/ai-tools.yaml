@@ -1,0 +1,38 @@
+# AI command line tools and the folders with their chats and settings, removed with the tool from Command Line Tools.
+# packages: manager:name as Command Line Tools lists it. shared-with: apps that use the same folders; while one is
+# installed, only the program goes.
+version: 1
+tools:
+  - name: Claude Code
+    packages: ["npm:@anthropic-ai/claude-code", "homebrew:claude-code"]
+    data: ["~/.claude"]
+  - name: Codex
+    packages: ["npm:@openai/codex", "homebrew:codex"]
+    data: ["~/.codex"]
+    shared-with: [com.openai.codex, com.openai.chat]
+  - name: Gemini CLI
+    packages: ["npm:@google/gemini-cli", "homebrew:gemini-cli"]
+    data: ["~/.gemini"]
+    shared-with: [com.google.antigravity]
+  - name: Qwen Code
+    packages: ["npm:@qwen-code/qwen-code"]
+    data: ["~/.qwen"]
+  - name: OpenCode
+    packages: ["npm:opencode-ai", "homebrew:opencode"]
+    data: ["~/.local/share/opencode", "~/.config/opencode"]
+  - name: Aider
+    packages: ["pipx:aider-chat", "uv:aider-chat", "homebrew:aider"]
+    data: ["~/.aider"]
+  - name: Goose
+    packages: ["homebrew:block-goose-cli"]
+    data: ["~/.config/goose", "~/.local/share/goose"]
+  - name: Kimi CLI
+    packages: ["uv:kimi-cli"]
+    data: ["~/.kimi"]
+  - name: iFlow CLI
+    packages: ["npm:@iflow-ai/iflow-cli"]
+    data: ["~/.iflow"]
+  - name: Cursor Agent
+    packages: ["homebrew:cursor-cli"]
+    data: ["~/.cursor"]
+    shared-with: [com.todesktop.230313mzl4w4u92]

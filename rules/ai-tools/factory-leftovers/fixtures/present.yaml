@@ -1,0 +1,7 @@
+description: leaves it while Factory Droid is still installed
+files:
+  - ".factory/data.bin"
+  - ".local/bin/droid"
+installed: [com.example.other]
+expect:
+  found: []

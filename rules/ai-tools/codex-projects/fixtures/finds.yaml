@@ -1,0 +1,17 @@
+description: finds a folder whose chats are old; keeps one with no chat, a pinned one, a recent one and a git one
+files:
+  - .codex/sessions/2026/01/01/rollout-2026-01-01T00-00-00-00000000-0000-0000-0000-000000000001.jsonl
+  - path: .codex/state_5.sqlite
+    sql: >
+      CREATE TABLE threads (id TEXT PRIMARY KEY, cwd TEXT NOT NULL, updated_at INTEGER NOT NULL, is_pinned INTEGER NOT NULL DEFAULT 0);
+      INSERT INTO threads VALUES ('a', '{home}/Documents/Codex/2026-01-02/old-chat', 1767312000, 0);
+      INSERT INTO threads VALUES ('b', '{home}/Documents/Codex/2026-01-02/pinned', 1767312000, 1);
+      INSERT INTO threads VALUES ('c', '{home}/Documents/Codex/2026-01-02/recent', strftime('%s','now'), 0);
+      INSERT INTO threads VALUES ('d', '{home}/Documents/Codex/2026-01-02/repo', 1767312000, 0);
+  - Documents/Codex/2026-01-02/old-chat/notes.md
+  - Documents/Codex/2026-01-02/pinned/notes.md
+  - Documents/Codex/2026-01-02/recent/notes.md
+  - Documents/Codex/2026-01-02/repo/.git/HEAD
+  - Documents/Codex/2026-01-02/no-chat/notes.md
+expect:
+  found: [Documents/Codex/2026-01-02/old-chat]

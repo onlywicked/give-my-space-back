@@ -1,0 +1,9 @@
+id: caches.gradle.notifications
+name: "Gradle release notes"
+version: 1
+category: developer
+description: "Release notes Gradle showed once after an upgrade."
+safety: safe
+find:
+  paths:
+    - "~/.gradle/notifications"

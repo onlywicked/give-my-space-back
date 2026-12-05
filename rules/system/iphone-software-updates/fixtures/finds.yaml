@@ -1,0 +1,10 @@
+description: finds downloaded iPhone and iPad updates
+files:
+  - path: "Library/iTunes/iPhone Software Updates/iPhone15,2_18.1_Restore.ipsw"
+    size: 2MB
+  - path: "Library/iTunes/iPad Software Updates/iPad14,1_18.0_Restore.ipsw"
+    size: 1MB
+expect:
+  found:
+    - "Library/iTunes/iPhone Software Updates/iPhone15,2_18.1_Restore.ipsw"
+    - "Library/iTunes/iPad Software Updates/iPad14,1_18.0_Restore.ipsw"

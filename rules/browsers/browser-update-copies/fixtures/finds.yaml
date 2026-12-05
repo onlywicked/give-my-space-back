@@ -1,0 +1,11 @@
+description: finds a copy left by an earlier update and leaves one from an update still going
+files:
+  - path: "%user-folders/X/com.google.Chrome.code_sign_clone/code_sign_clone.AbC123/Google Chrome.app/Contents/Info.plist"
+    size: 1MB
+    modified: 5d
+  - path: "%user-folders/X/com.google.Chrome.code_sign_clone/code_sign_clone.XyZ789/Google Chrome.app/Contents/Info.plist"
+    size: 1MB
+  - path: "%user-folders/T/other/file"
+    modified: 5d
+expect:
+  found: ["%user-folders/X/com.google.Chrome.code_sign_clone/code_sign_clone.AbC123"]

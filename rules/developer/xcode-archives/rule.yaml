@@ -1,0 +1,10 @@
+id: dev.xcode.archives
+name: "Old Xcode archives"
+version: 1
+category: developer
+description: "App builds you archived in Xcode more than 90 days ago. You need one only to symbolicate crash reports from that release."
+safety: check-first
+find:
+  paths:
+    - "~/Library/Developer/Xcode/Archives/*"
+  older-than: 90d

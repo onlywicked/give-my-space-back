@@ -1,0 +1,8 @@
+id: maintenance.icloud-drive-trash
+name: "iCloud Drive's Trash"
+version: 1
+category: trash
+description: "Files you deleted from iCloud Drive, kept for 30 days in Recently Deleted. Emptying it deletes them for good on all your devices."
+safety: check-first
+find:
+  paths: ["~/Library/Mobile Documents/.Trash/*"]

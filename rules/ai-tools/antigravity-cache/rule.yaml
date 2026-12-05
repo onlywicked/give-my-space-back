@@ -1,0 +1,17 @@
+id: ai.antigravity.cache
+name: "Antigravity caches"
+version: 1
+category: ai-tools
+description: "Web, code and GPU caches of the Antigravity editor. It makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/Antigravity/Cache"
+    - "~/Library/Application Support/Antigravity/Code Cache"
+    - "~/Library/Application Support/Antigravity/GPUCache"
+    - "~/Library/Application Support/Antigravity/DawnGraphiteCache"
+    - "~/Library/Application Support/Antigravity/DawnWebGPUCache"
+    - "~/Library/Application Support/Antigravity/Shared Dictionary/cache"
+keep-if:
+  - app-running: com.google.antigravity
+  - app-running: com.google.Antigravity

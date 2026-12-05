@@ -1,0 +1,9 @@
+id: caches.android.cache
+name: "Android SDK cache"
+version: 1
+category: developer
+description: "Lists and files the Android SDK tools downloaded. They download them again when needed."
+safety: safe
+find:
+  paths:
+    - "~/.android/cache"

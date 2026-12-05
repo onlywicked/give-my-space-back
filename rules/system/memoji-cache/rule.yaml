@@ -1,0 +1,9 @@
+id: system.memoji-cache
+name: "Memoji cache"
+version: 1
+category: system
+description: "Memoji and sticker images macOS drew for the Memoji picker and editor. They are drawn again when needed."
+safety: safe
+find:
+  paths:
+    - "~/Library/Containers/*Memoji*/Data/Library/Caches"

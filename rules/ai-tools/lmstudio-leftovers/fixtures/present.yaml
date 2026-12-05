@@ -1,0 +1,7 @@
+description: leaves it while LM Studio is still installed
+files:
+  - ".lmstudio/data.bin"
+  - "Applications/LM Studio.app/Contents/Info.plist"
+installed: [com.example.other]
+expect:
+  found: []

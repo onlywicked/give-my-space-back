@@ -1,0 +1,6 @@
+description: leaves it to the leftovers rule once Goose is uninstalled
+files:
+  - path: ".config/goose/settings.json"
+    modified: 120d
+expect:
+  found: []

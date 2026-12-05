@@ -1,0 +1,11 @@
+id: caches.iqiyi.cache
+name: "iQIYI cache"
+version: 1
+category: app-caches
+description: "Files iQIYI kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.iqiyi.player"
+keep-if:
+  - app-running: com.iqiyi.player

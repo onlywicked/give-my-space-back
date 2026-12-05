@@ -1,0 +1,13 @@
+id: ai.codex.cli-cache
+name: "Codex lists"
+version: 1
+category: ai-tools
+description: "Plugin and app lists Codex downloaded. Codex downloads them again when it needs them."
+safety: safe
+find:
+  paths:
+    - "~/.codex/cache/remote_plugin_catalog"
+    - "~/.codex/cache/codex_app_directory"
+    - "~/.codex/cache/codex_apps_tools"
+keep-if:
+  - app-running: com.openai.codex

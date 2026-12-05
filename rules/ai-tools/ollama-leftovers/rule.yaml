@@ -1,0 +1,12 @@
+id: ai.ollama.leftovers
+name: "Ollama leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads Ollama left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.ollama"]
+  unless-installed:
+    apps: ["com.electron.ollama"]
+    commands: ["ollama"]
+    paths: ["/Applications/Ollama.app", "~/Applications/Ollama.app"]

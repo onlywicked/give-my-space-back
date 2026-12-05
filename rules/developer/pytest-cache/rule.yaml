@@ -1,0 +1,9 @@
+id: caches.pytest.cache
+name: "pytest cache"
+version: 1
+category: developer
+description: "Results pytest kept from the last run, like which tests failed. The next run writes it again."
+safety: safe
+find:
+  paths:
+    - "~/.pytest_cache"

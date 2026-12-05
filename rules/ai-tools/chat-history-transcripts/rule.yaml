@@ -1,0 +1,9 @@
+id: ai.chat-history.transcripts
+name: "Exported chat transcripts"
+version: 1
+category: ai-tools
+description: "Transcripts of Claude Code and Codex chats that chat-history copied, untouched for a month. The chats themselves stay in each tool; the Trash keeps these until emptied."
+safety: check-first
+find:
+  paths: ["~/.config/chat-history/claude-code/*", "~/.config/chat-history/codex/*"]
+  older-than: 30d

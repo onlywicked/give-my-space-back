@@ -1,0 +1,11 @@
+id: caches.todesk.cache
+name: "ToDesk cache"
+version: 1
+category: app-caches
+description: "Files ToDesk kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.todesk.mac"
+keep-if:
+  - app-running: com.youqu.todesk.mac

@@ -1,0 +1,9 @@
+id: caches.kube.cache
+name: "Kubernetes cache"
+version: 1
+category: developer
+description: "Server API lists kubectl kept. kubectl asks the cluster again."
+safety: safe
+find:
+  paths:
+    - "~/.kube/cache"

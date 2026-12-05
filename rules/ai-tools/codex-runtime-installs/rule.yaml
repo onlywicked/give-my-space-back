@@ -1,0 +1,12 @@
+id: ai.codex.runtime-installs
+name: "Unfinished Codex runtime installs"
+version: 1
+category: ai-tools
+description: "Copies of the Codex runtime that an update downloaded and never finished unpacking. Codex uses the runtime in codex-primary-runtime."
+safety: safe
+find:
+  paths:
+    - "~/.cache/codex-runtimes/codex-runtime-install-*"
+  older-than: 1d
+keep-if:
+  - running-from

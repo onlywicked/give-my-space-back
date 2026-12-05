@@ -1,0 +1,11 @@
+id: caches.skype.cache
+name: "Skype cache"
+version: 1
+category: communication
+description: "Files Skype kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.skype.skype"
+keep-if:
+  - app-running: com.skype.skype

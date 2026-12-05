@@ -1,0 +1,11 @@
+id: system.thumbnail-icon-cache
+name: "Thumbnail and icon cache"
+version: 1
+category: system
+description: "File thumbnails and app icons macOS drew for Finder and Quick Look. They are drawn again when a folder opens."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.apple.QuickLook.thumbnailcache"
+    - "~/Library/Caches/com.apple.iconservices.store"
+    - "~/Library/Caches/com.apple.iconservices"

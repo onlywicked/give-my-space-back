@@ -1,0 +1,5 @@
+description: finds nothing when there are none
+files:
+  - Documents/notes.txt
+expect:
+  found: []

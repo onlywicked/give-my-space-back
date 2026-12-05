@@ -1,0 +1,6 @@
+description: leaves it while QwenWork is still installed
+files:
+  - ".qwenworkcn/data.bin"
+installed: [cn.qwenwork.desktop.mac]
+expect:
+  found: []

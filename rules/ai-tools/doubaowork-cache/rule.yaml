@@ -1,0 +1,10 @@
+id: ai.doubaowork.cache
+name: "DoubaoWork cache"
+version: 1
+category: ai-tools
+description: "Web resources and downloads DoubaoWork kept. It fetches them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/DoubaoWork/gecko_cache"
+    - "~/Library/Application Support/DoubaoWork/sandbox_runtime/downloads"

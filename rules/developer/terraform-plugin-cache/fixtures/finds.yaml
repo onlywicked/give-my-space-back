@@ -1,0 +1,7 @@
+description: finds terraform plugin cache
+files:
+  - path: ".terraform.d/plugin-cache/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - ".terraform.d/plugin-cache"

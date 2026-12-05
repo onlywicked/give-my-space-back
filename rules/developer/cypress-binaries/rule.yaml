@@ -1,0 +1,10 @@
+id: caches.cypress.binaries
+name: "Cypress binaries"
+version: 2
+category: developer
+description: "Cypress test runners downloaded for your projects. They are downloaded again on next install."
+safety: check-first
+rebuild: "npx cypress install"
+find:
+  paths:
+    - "~/Library/Caches/Cypress"

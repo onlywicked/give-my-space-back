@@ -1,0 +1,8 @@
+description: finds the old Xcode archives
+files:
+  - path: "Library/Developer/Xcode/Archives/item1/data/f.bin"
+    size: 1MB
+    modified: 120d
+expect:
+  found:
+    - "Library/Developer/Xcode/Archives/item1"

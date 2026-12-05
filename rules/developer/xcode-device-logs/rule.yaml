@@ -1,0 +1,12 @@
+id: dev.xcode.device-logs
+name: "Xcode device logs"
+version: 1
+category: developer
+description: "Logs Xcode copied from devices you connected. Xcode copies them again when needed."
+safety: safe
+find:
+  paths:
+    - "~/Library/Developer/Xcode/iOS Device Logs"
+    - "~/Library/Developer/Xcode/DeviceLogs"
+keep-if:
+  - app-running: com.apple.dt.Xcode

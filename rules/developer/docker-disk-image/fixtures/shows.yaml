@@ -1,0 +1,9 @@
+description: shows the Docker disk but never offers to remove it
+files:
+  - path: "Library/Containers/com.docker.docker/Data/vms/0/data/Docker.raw"
+    size: 1MB
+expect:
+  found: []
+  kept:
+    - path: "Library/Containers/com.docker.docker/Data/vms"
+      reason: manual

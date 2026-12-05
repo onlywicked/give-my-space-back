@@ -1,0 +1,11 @@
+id: caches.warp.cache
+name: "Warp cache"
+version: 2
+category: app-caches
+description: "Files the Warp terminal saved while running. Your settings and workflows stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/dev.warp.Warp-Stable"
+keep-if:
+  - app-running: dev.warp.Warp-Stable

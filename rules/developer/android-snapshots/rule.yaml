@@ -1,0 +1,12 @@
+id: caches.android.snapshots
+name: "Android emulator snapshots"
+version: 1
+category: developer
+description: "Saved states emulators resume from for a quick start. The emulator starts from scratch once, then saves a new one when it closes."
+safety: check-first
+find:
+  paths:
+    - "~/.android/avd/*.avd/snapshots"
+  older-than: 1d
+keep-if:
+  - app-running: com.google.android.studio

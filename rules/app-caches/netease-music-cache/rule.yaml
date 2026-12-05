@@ -1,0 +1,11 @@
+id: caches.netease-music.cache
+name: "NetEase Music cache"
+version: 1
+category: app-caches
+description: "Files NetEase Music kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.netease.163music"
+keep-if:
+  - app-running: com.netease.163music

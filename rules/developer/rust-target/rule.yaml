@@ -1,0 +1,16 @@
+id: dev.rust.target
+name: Rust build output
+version: 1
+category: developer
+description: >-
+  Compiled Rust artifacts. cargo build creates them again; the first build
+  afterwards takes longer.
+safety: safe
+rebuild: cargo build
+find:
+  directory: target
+  next-to-any: [Cargo.toml]
+keep-if:
+  - git-tracked
+  - in-use
+  - opened-within: 7d

@@ -1,0 +1,10 @@
+id: caches.nuget.http-cache
+name: "NuGet download cache"
+version: 1
+category: developer
+description: "Package lists and files NuGet downloaded. dotnet restore downloads them again."
+safety: safe
+rebuild: "dotnet restore"
+find:
+  paths:
+    - "~/.local/share/NuGet/http-cache"

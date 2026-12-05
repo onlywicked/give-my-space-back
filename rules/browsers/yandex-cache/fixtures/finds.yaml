@@ -1,0 +1,7 @@
+description: finds the yandex Browser cache
+files:
+  - path: "Library/Caches/com.yandex.browser/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/com.yandex.browser"

@@ -1,0 +1,20 @@
+description: finds old builds and leaves the two newest and the one current points to
+files:
+  - path: .codex/packages/standalone/0.160.0/bin/codex
+    size: 1MB
+    modified: 90d
+  - path: .codex/packages/standalone/0.165.0/bin/codex
+    size: 1MB
+    modified: 60d
+  - path: .codex/packages/standalone/0.170.0/bin/codex
+    modified: 10d
+  - path: .codex/packages/standalone/0.171.0/bin/codex
+    modified: 1d
+symlinks:
+  - path: .codex/packages/standalone/current
+    target: .codex/packages/standalone/0.165.0
+expect:
+  found: [.codex/packages/standalone/0.160.0]
+  kept:
+    - path: .codex/packages/standalone/0.165.0
+      reason: linked-from

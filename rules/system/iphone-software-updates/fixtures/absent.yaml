@@ -1,0 +1,5 @@
+description: leaves other files in the folder
+files:
+  - "Library/iTunes/iPhone Software Updates/notes.txt"
+expect:
+  found: []

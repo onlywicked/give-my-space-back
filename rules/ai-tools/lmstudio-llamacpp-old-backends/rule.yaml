@@ -1,0 +1,19 @@
+id: ai.lmstudio-llamacpp.old-backends
+name: "Old LM Studio llama.cpp engines"
+version: 1
+category: ai-tools
+description: "Earlier versions of LM Studio's llama.cpp engine kept after updates. The newest stays, and so does the one LM Studio is set to use."
+safety: safe
+find:
+  paths: ["~/.lmstudio/extensions/backends/llama.cpp-*"]
+  keep-newest: 1
+  unless-referenced:
+    sources:
+      - files: ["~/.lmstudio/.internal/backend-preferences-v1.json"]
+        pattern: '"version"\s*:\s*"([^"]+)"'
+        required: true
+    matches: ["*-{ref}"]
+keep-if:
+  - app-running: ai.elementlabs.lmstudio
+  - app-running: com.lmstudio.lmstudio
+  - running-from

@@ -1,0 +1,5 @@
+path: ~/.nvm
+title: "Node.js versions"
+note: "Every Node.js version installed with nvm, with their global packages."
+removal: managed
+manage: "nvm ls"

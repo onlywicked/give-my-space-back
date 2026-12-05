@@ -1,0 +1,10 @@
+description: finds Cursor's chat database and its backup while Cursor is closed
+files:
+  - path: "Library/Application Support/Cursor/User/globalStorage/state.vscdb"
+    size: 2MB
+  - "Library/Application Support/Cursor/User/globalStorage/state.vscdb.backup"
+  - "Library/Application Support/Cursor/User/settings.json"
+expect:
+  found:
+    - "Library/Application Support/Cursor/User/globalStorage/state.vscdb"
+    - "Library/Application Support/Cursor/User/globalStorage/state.vscdb.backup"

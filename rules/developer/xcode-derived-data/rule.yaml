@@ -1,0 +1,12 @@
+id: dev.xcode.derived-data
+name: "Xcode DerivedData"
+version: 1
+category: developer
+description: "Build products and indexes Xcode keeps per project. Xcode builds them again the next time you build."
+safety: safe
+rebuild: "Build in Xcode"
+find:
+  paths:
+    - "~/Library/Developer/Xcode/DerivedData"
+keep-if:
+  - app-running: com.apple.dt.Xcode

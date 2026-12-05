@@ -1,0 +1,17 @@
+description: finds a finished worktree and keeps one with uncommitted work
+roots: [code]
+files:
+  - code/app/README.md
+git:
+  - repo: code/app
+    track: [README.md]
+    worktrees:
+      - path: .codex/worktrees/a1/app
+        modified: 2d
+      - path: .codex/worktrees/b2/app
+        dirty: true
+expect:
+  found: [.codex/worktrees/a1/app]
+  kept:
+    - path: .codex/worktrees/b2/app
+      reason: uncommitted-changes

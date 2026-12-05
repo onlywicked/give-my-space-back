@@ -1,0 +1,7 @@
+description: finds the npm logs
+files:
+  - path: ".npm/_logs/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - ".npm/_logs"

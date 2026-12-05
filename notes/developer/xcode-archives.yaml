@@ -1,0 +1,4 @@
+path: ~/Library/Developer/Xcode/Archives
+title: "Xcode archives"
+note: "App builds you archived to submit or share, with their debug symbols. Keep the ones you may need to read crash reports."
+removal: personal

@@ -1,0 +1,7 @@
+description: finds week-old shell snapshots and leaves today's
+files:
+  - path: .claude/shell-snapshots/snapshot-zsh-1.sh
+    modified: 10d
+  - path: .claude/shell-snapshots/snapshot-zsh-2.sh
+expect:
+  found: [.claude/shell-snapshots/snapshot-zsh-1.sh]

@@ -1,0 +1,11 @@
+id: caches.yarn.cache
+name: "Yarn cache"
+version: 3
+category: developer
+description: "Packages Yarn downloaded before. yarn install downloads them again when needed."
+safety: safe
+rebuild: "yarn install"
+find:
+  paths:
+    - "~/Library/Caches/Yarn"
+    - "~/.yarn/berry/cache"

@@ -1,0 +1,17 @@
+id: caches.figma.cache
+name: "Figma cache"
+version: 2
+category: design
+description: "Files and images the Figma app saved to open faster. Your designs are on Figma's servers and stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/Figma/Cache"
+    - "~/Library/Application Support/Figma/Code Cache"
+    - "~/Library/Application Support/Figma/GPUCache"
+    - "~/Library/Application Support/Figma/DawnGraphiteCache"
+    - "~/Library/Application Support/Figma/DawnWebGPUCache"
+    - "~/Library/Application Support/Figma/Shared Dictionary/cache"
+    - "~/Library/Caches/com.figma.Desktop"
+keep-if:
+  - app-running: com.figma.Desktop

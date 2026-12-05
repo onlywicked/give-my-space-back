@@ -1,0 +1,26 @@
+id: caches.rustup.toolchains
+name: "Rust toolchains no project uses"
+version: 2
+category: developer
+description: "Rust versions rustup installed that are not your default and that no project asks for. rustup installs one again when a project needs it."
+safety: check-first
+rebuild: "rustup toolchain install <version>"
+find:
+  paths:
+    - "~/.rustup/toolchains/*"
+  unless-referenced:
+    sources:
+      # rustup's default, and the toolchain each folder override in [overrides] uses.
+      - files: ["~/.rustup/settings.toml"]
+        pattern: '^default_toolchain\s*=\s*"([^"]+)"'
+        required: true
+      - files: ["~/.rustup/settings.toml"]
+        pattern: '^"[^"]+"\s*=\s*"([^"]+)"'
+      # What a project pins: channel in rust-toolchain.toml, or a plain rust-toolchain file.
+      - project-files: [rust-toolchain.toml, rust-toolchain]
+        pattern: '^channel\s*=\s*"([^"]+)"'
+      - project-files: [rust-toolchain]
+        pattern: '\A\s*([A-Za-z0-9][A-Za-z0-9._-]*)\s*\z'
+    matches: ["{ref}", "{ref}-*-darwin"]
+keep-if:
+  - running-from

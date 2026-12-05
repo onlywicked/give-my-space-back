@@ -1,0 +1,11 @@
+id: ai.codex.temporary
+name: "Codex temporary files"
+version: 1
+category: ai-tools
+description: "Shell snapshots and temporary files Codex kept while working, a week old or more. It makes new ones as it needs them."
+safety: safe
+find:
+  paths:
+    - "~/.codex/shell_snapshots/*"
+    - "~/.codex/tmp/*"
+  older-than: 7d

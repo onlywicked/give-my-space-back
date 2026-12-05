@@ -1,0 +1,9 @@
+description: finds one from two months ago and leaves one from this week
+files:
+  - path: .pi/agent/sessions/2026-09-01-a.jsonl
+    size: 1MB
+    modified: 60d
+  - path: .pi/agent/sessions/2026-11-27-b.jsonl
+    modified: 2d
+expect:
+  found: [.pi/agent/sessions/2026-09-01-a.jsonl]

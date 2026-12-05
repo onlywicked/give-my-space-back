@@ -1,0 +1,11 @@
+id: caches.wechat.cache
+name: "WeChat cache"
+version: 1
+category: communication
+description: "Files WeChat kept to load faster. Chats, photos and files you received stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Containers/com.tencent.xinWeChat/Data/Library/Caches"
+keep-if:
+  - app-running: com.tencent.xinWeChat

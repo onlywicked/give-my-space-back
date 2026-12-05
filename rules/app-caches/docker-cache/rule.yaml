@@ -1,0 +1,11 @@
+id: caches.docker.cache
+name: "Docker app cache"
+version: 2
+category: app-caches
+description: "Files the Docker Desktop app saved while running. Images, containers and volumes are not touched."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.docker.docker"
+keep-if:
+  - app-running: com.docker.docker

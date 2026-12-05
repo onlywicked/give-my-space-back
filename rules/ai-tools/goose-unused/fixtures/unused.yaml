@@ -1,0 +1,11 @@
+description: shows Goose's data for size when it is installed and idle for 3 months
+files:
+  - path: ".config/goose/settings.json"
+    size: 1MB
+    modified: 120d
+  - ".npm-global/bin/goose"
+expect:
+  found: []
+  kept:
+    - path: ".config/goose"
+      reason: manual

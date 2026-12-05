@@ -1,0 +1,9 @@
+description: shows a backup but never offers to remove it
+files:
+  - path: "Library/Application Support/MobileSync/Backup/00008110-ABC/Manifest.db"
+    size: 1MB
+expect:
+  found: []
+  kept:
+    - path: "Library/Application Support/MobileSync/Backup/00008110-ABC"
+      reason: manual

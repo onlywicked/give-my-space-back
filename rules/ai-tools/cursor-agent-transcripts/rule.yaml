@@ -1,0 +1,9 @@
+id: ai.cursor.agent-transcripts
+name: "Cursor agent transcripts"
+version: 1
+category: ai-tools
+description: "Transcripts of Cursor agent runs, untouched for a month. Cursor does not open them again; the Trash keeps them until emptied."
+safety: check-first
+find:
+  paths: ["~/.cursor/projects/*/agent-transcripts/*"]
+  older-than: 30d

@@ -1,0 +1,9 @@
+id: ai.claude-code.duplicate-chats
+name: "Duplicate Claude Code chats"
+version: 1
+category: ai-tools
+description: "Older copies of Claude Code conversations that were continued in a newer chat. The newer chat holds every message of the older copy."
+safety: check-first
+find:
+  paths: [~/.claude/projects/*/*.jsonl]
+  contained-in-newer: true

@@ -1,0 +1,11 @@
+id: caches.google-drive.cache
+name: "Google Drive cache"
+version: 1
+category: app-caches
+description: "Files the Google Drive app kept. Your files and their offline copies stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.google.GoogleDrive"
+keep-if:
+  - app-running: com.google.drivefs

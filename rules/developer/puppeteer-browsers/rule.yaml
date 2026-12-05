@@ -1,0 +1,12 @@
+id: caches.puppeteer.browsers
+name: "Puppeteer browsers"
+version: 3
+category: developer
+description: "Browsers Puppeteer downloaded for tests. They are downloaded again on next install."
+safety: check-first
+rebuild: "npx puppeteer browsers install"
+find:
+  paths:
+    - "~/.cache/puppeteer"
+keep-if:
+  - running-from

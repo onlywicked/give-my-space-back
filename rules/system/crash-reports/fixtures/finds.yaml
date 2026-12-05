@@ -1,0 +1,8 @@
+description: finds one a week old or more and leaves one from today
+files:
+  - path: "/Library/Logs/DiagnosticReports/Finder-2025.ips"
+    size: 1MB
+    modified: 30d
+  - path: "/Library/Logs/DiagnosticReports/Finder-2025-new.ips"
+expect:
+  found: ["/Library/Logs/DiagnosticReports/Finder-2025.ips"]

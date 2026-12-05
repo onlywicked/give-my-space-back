@@ -1,0 +1,11 @@
+id: caches.vivaldi.cache
+name: "Vivaldi cache"
+version: 1
+category: browsers
+description: "Pages and images Vivaldi kept to load sites faster. Sign-ins and history stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.vivaldi.Vivaldi"
+keep-if:
+  - app-running: com.vivaldi.Vivaldi

@@ -1,0 +1,16 @@
+description: finds .gradle next to build.gradle in a project idle for 30 days, and nothing without the marker
+roots: [code]
+files:
+  - path: code/app/build.gradle
+    modified: 30d
+  - path: code/app/.gradle/a.bin
+    size: 1MB
+    modified: 30d
+  - path: code/plain/.gradle/x
+    modified: 30d
+git:
+  - repo: code/app
+    track: [build.gradle]
+expect:
+  found:
+    - code/app/.gradle

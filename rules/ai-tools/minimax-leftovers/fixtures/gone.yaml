@@ -1,0 +1,7 @@
+description: finds what MiniMax left once it is gone
+files:
+  - path: ".minimax/data.bin"
+    size: 1MB
+installed: [com.example.other]
+expect:
+  found: [".minimax"]

@@ -1,0 +1,7 @@
+description: finds the final Cut Pro cache
+files:
+  - path: "Library/Caches/com.apple.FinalCut/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/com.apple.FinalCut"

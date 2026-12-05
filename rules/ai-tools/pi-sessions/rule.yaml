@@ -1,0 +1,9 @@
+id: ai.pi.sessions
+name: "Pi chats"
+version: 1
+category: ai-tools
+description: "Saved Pi agent chats, untouched for a month. They cannot be rebuilt; the Trash keeps them until emptied."
+safety: check-first
+find:
+  paths: ["~/.pi/agent/sessions/*"]
+  older-than: 30d

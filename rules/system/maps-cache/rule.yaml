@@ -1,0 +1,9 @@
+id: system.maps-cache
+name: "Maps and location cache"
+version: 1
+category: system
+description: "Map tiles and places macOS downloaded for Maps and location services. They download again when needed."
+safety: safe
+find:
+  paths:
+    - "~/Library/Containers/com.apple.geod/Data/Library/Caches"

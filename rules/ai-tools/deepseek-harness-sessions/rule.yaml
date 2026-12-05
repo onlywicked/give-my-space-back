@@ -1,0 +1,9 @@
+id: ai.deepseek-harness.sessions
+name: "DeepSeek Harness chats"
+version: 1
+category: ai-tools
+description: "Saved DeepSeek Harness chats, untouched for a month. They cannot be rebuilt; the Trash keeps them until emptied."
+safety: check-first
+find:
+  paths: ["~/.dsh/sessions/*"]
+  older-than: 30d

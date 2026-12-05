@@ -1,0 +1,12 @@
+id: dev.virtual.machines
+name: "Virtual machines"
+version: 1
+category: developer
+description: "Virtual machines made in UTM, Parallels, VMware Fusion and Tart, with their disks. Shown for size only: delete ones you no longer use in the app itself."
+safety: manual
+find:
+  paths:
+    - "~/Library/Containers/com.utmapp.UTM/Data/Documents/*.utm"
+    - "~/Parallels/*.pvm"
+    - "~/Virtual Machines.localized/*.vmwarevm"
+    - "~/.tart/vms/*"

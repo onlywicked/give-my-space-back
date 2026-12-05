@@ -1,0 +1,14 @@
+id: caches.adobe-media.cache
+name: "Adobe media cache"
+version: 1
+category: design
+description: "Audio and video Premiere and After Effects prepared to play your footage smoothly. They prepare it again when you open a project."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/Adobe/Common/Media Cache Files"
+keep-if:
+  - app-running: com.adobe.premierepro
+  - app-running: com.adobe.premiererush
+  - app-running: com.adobe.premiereelements
+  - app-running: com.adobe.AfterEffects

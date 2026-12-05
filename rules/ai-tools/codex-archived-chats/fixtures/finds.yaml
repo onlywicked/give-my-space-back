@@ -1,0 +1,9 @@
+description: finds an archived chat from two months ago and leaves one from this week
+files:
+  - path: .codex/archived_sessions/rollout-2026-09-01T10-00-00-a.jsonl.zst
+    size: 1MB
+    modified: 60d
+  - path: .codex/archived_sessions/rollout-2026-11-27T10-00-00-b.jsonl.zst
+    modified: 2d
+expect:
+  found: [.codex/archived_sessions/rollout-2026-09-01T10-00-00-a.jsonl.zst]

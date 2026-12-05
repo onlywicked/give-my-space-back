@@ -1,0 +1,9 @@
+description: finds one from two months ago and leaves one from this week
+files:
+  - path: .cursor/projects/app/agent-transcripts/0b9c.jsonl
+    size: 1MB
+    modified: 60d
+  - path: .cursor/projects/app/agent-transcripts/1d2e.jsonl
+    modified: 2d
+expect:
+  found: [.cursor/projects/app/agent-transcripts/0b9c.jsonl]

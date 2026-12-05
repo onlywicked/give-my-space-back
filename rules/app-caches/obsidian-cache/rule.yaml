@@ -1,0 +1,16 @@
+id: caches.obsidian.cache
+name: "Obsidian cache"
+version: 2
+category: app-caches
+description: "Web, code and GPU caches of the Obsidian app. Your notes and vaults are not touched."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/obsidian/Cache"
+    - "~/Library/Application Support/obsidian/Code Cache"
+    - "~/Library/Application Support/obsidian/GPUCache"
+    - "~/Library/Application Support/obsidian/DawnGraphiteCache"
+    - "~/Library/Application Support/obsidian/DawnWebGPUCache"
+    - "~/Library/Application Support/obsidian/Shared Dictionary/cache"
+keep-if:
+  - app-running: md.obsidian

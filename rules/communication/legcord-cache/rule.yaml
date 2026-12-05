@@ -1,0 +1,12 @@
+id: caches.legcord.cache
+name: "Legcord cache"
+version: 1
+category: communication
+description: "Files Legcord kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.legcord.app"
+keep-if:
+  - app-running: com.legcord.app
+  - app-running: app.legcord.Legcord

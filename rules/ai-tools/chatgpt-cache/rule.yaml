@@ -1,0 +1,18 @@
+id: ai.chatgpt.cache
+name: "ChatGPT app caches"
+version: 1
+category: ai-tools
+description: "Web, code and GPU caches of the ChatGPT app. Your chats are on OpenAI's servers and stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/com.openai.chat/Cache"
+    - "~/Library/Application Support/com.openai.chat/Code Cache"
+    - "~/Library/Application Support/com.openai.chat/GPUCache"
+    - "~/Library/Application Support/com.openai.chat/DawnGraphiteCache"
+    - "~/Library/Application Support/com.openai.chat/DawnWebGPUCache"
+    - "~/Library/Application Support/com.openai.chat/Shared Dictionary/cache"
+    - "~/Library/Caches/com.openai.chat"
+    - "~/Library/Caches/ChatGPTHelper"
+keep-if:
+  - app-running: com.openai.chat

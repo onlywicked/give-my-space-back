@@ -1,0 +1,10 @@
+description: finds the older copy a newer chat starts with
+files:
+  - path: .claude/projects/-app/old.jsonl
+    text: "{\"a\":1}\n{\"b\":2}\n"
+    modified: 2d
+  - path: .claude/projects/-app/new.jsonl
+    text: "{\"a\":1}\n{\"b\":2}\n{\"c\":3}\n"
+    modified: 1d
+expect:
+  found: [.claude/projects/-app/old.jsonl]

@@ -1,0 +1,10 @@
+id: ai.claude-code.cache
+name: "Claude Code cache"
+version: 1
+category: ai-tools
+description: "Files Claude Code kept to start faster, and usage reports it has not sent yet. Claude Code makes them again."
+safety: safe
+find:
+  paths:
+    - "~/.claude/cache"
+    - "~/.claude/telemetry"

@@ -1,0 +1,10 @@
+description: finds the dropbox cache
+files:
+  - path: "Library/Caches/com.getdropbox.dropbox/data/f.bin"
+    size: 1MB
+  - path: "Dropbox/.dropbox.cache/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/com.getdropbox.dropbox"
+    - "Dropbox/.dropbox.cache"

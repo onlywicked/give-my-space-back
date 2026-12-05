@@ -1,0 +1,7 @@
+path: ~/Library/Saved Application State/*
+title: "Saved window state"
+note: "Where an app's windows were, so it can reopen them. It is made again on the next quit."
+removal: rebuilt
+owner: from-name
+named: "{name} windows from last time"
+only-apps: true

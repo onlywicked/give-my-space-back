@@ -1,0 +1,12 @@
+id: caches.qq-music.cache
+name: "QQ Music cache"
+version: 1
+category: app-caches
+description: "Files QQ Music kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.tencent.QQMusicMac"
+keep-if:
+  - app-running: com.tencent.QQMusicMac
+  - app-running: com.tencent.qqmusic

@@ -1,0 +1,10 @@
+id: ai.grok.logs
+name: "Grok CLI logs and downloads"
+version: 1
+category: ai-tools
+description: "Logs of past Grok CLI runs and installers it downloaded to update itself."
+safety: safe
+find:
+  paths:
+    - "~/.grok/logs"
+    - "~/.grok/downloads"

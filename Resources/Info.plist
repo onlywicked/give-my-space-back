@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleExecutable</key><string>GiveMySpaceBack</string>
+    <key>CFBundleIdentifier</key><string>space.boyfrom.givemyspaceback</string>
+    <key>CFBundleName</key><string>GiveMySpaceBack</string>
+    <key>CFBundleDisplayName</key><string>GiveMySpaceBack</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundleIconName</key><string>AppIcon</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSDownloadsFolderUsageDescription</key><string>GiveMySpaceBack looks in Downloads for installers you no longer need.</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>GiveMySpaceBack looks in your project folders for build output it can remove.</string>
+    <key>NSAppleEventsUsageDescription</key><string>GiveMySpaceBack asks System Events for your login items, to remove the ones whose app is gone.</string>
+    <key>SUFeedURL</key><string>https://github.com/onlywicked/give-my-space-back/releases/latest/download/appcast.xml</string>
+    <key>SUEnableAutomaticChecks</key><true/>
+    <key>SUScheduledCheckInterval</key><integer>86400</integer>
+    <key>NSDesktopFolderUsageDescription</key><string>GiveMySpaceBack looks on your Desktop for projects and installers.</string>
+</dict>
+</plist>

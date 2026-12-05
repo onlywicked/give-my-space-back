@@ -1,0 +1,12 @@
+id: dev.cachedir-tagged
+name: "Folders marked as caches"
+version: 1
+category: developer
+description: "Folders a build tool marked with a CACHEDIR.TAG file, its own sign that the whole folder is a cache. The tool makes it again on the next build."
+safety: safe
+find:
+  tagged: CACHEDIR.TAG
+keep-if:
+  - git-tracked
+  - in-use
+  - opened-within: 7d

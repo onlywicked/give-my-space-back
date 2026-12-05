@@ -1,0 +1,7 @@
+description: finds the adobe Creative Cloud cache
+files:
+  - path: "Library/Caches/com.adobe.Creative Cloud/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/com.adobe.Creative Cloud"

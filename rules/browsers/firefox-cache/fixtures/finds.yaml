@@ -1,0 +1,7 @@
+description: finds the firefox cache
+files:
+  - path: "Library/Caches/Firefox/Profiles/item1/cache2/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/Firefox"

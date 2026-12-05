@@ -1,0 +1,4 @@
+path: ~/Library/Preferences
+title: "App settings"
+note: "Every app's settings, one small file each."
+removal: app-reset

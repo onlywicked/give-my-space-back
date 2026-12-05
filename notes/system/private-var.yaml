@@ -1,0 +1,5 @@
+path: /private/var
+title: "System data"
+note: "macOS’s own files: virtual memory, logs and caches. macOS manages them."
+removal: managed
+manage: "System Settings, General, Storage"

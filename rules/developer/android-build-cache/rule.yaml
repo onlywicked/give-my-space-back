@@ -1,0 +1,9 @@
+id: caches.android.build-cache
+name: "Android build cache"
+version: 1
+category: developer
+description: "Build outputs the Android Gradle plugin kept to speed up builds. The next build makes them again."
+safety: safe
+find:
+  paths:
+    - "~/.android/build-cache"

@@ -1,0 +1,11 @@
+id: caches.teams.cache
+name: "Microsoft Teams cache"
+version: 2
+category: communication
+description: "Files Teams saved to open faster. Your chats are on Microsoft's servers and stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.microsoft.teams2"
+keep-if:
+  - app-running: com.microsoft.teams2

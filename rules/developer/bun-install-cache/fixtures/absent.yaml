@@ -1,0 +1,5 @@
+description: finds nothing when Bun has no cache
+files:
+  - .bun/bin/bun
+expect:
+  found: []

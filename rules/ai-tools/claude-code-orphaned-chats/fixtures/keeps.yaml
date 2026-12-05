@@ -1,0 +1,8 @@
+description: leaves chats whose project exists, and chats that name no project
+files:
+  - path: .claude/projects/-Applications/a.jsonl
+    text: "{\"cwd\":\"/Applications\",\"type\":\"user\"}\n"
+  - path: .claude/projects/-unknown/a.jsonl
+    text: "{\"type\":\"summary\"}\n"
+expect:
+  found: []

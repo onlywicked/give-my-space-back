@@ -1,0 +1,11 @@
+description: shows Codex's data for size when it is installed and idle for 3 months
+files:
+  - path: ".codex/settings.json"
+    size: 1MB
+    modified: 120d
+  - ".npm-global/bin/codex"
+expect:
+  found: []
+  kept:
+    - path: ".codex"
+      reason: manual

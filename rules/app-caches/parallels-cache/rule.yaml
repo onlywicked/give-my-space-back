@@ -1,0 +1,11 @@
+id: caches.parallels.cache
+name: "Parallels Desktop cache"
+version: 1
+category: app-caches
+description: "Files the Parallels Desktop app kept. Virtual machines stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.parallels.desktop.console"
+keep-if:
+  - app-running: com.parallels.desktop.console

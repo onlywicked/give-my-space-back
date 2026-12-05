@@ -1,0 +1,11 @@
+id: ai.lmstudio.models
+name: LM Studio models
+version: 2
+category: ai-tools
+description: >-
+  Local models you downloaded in LM Studio. Shown for size only: remove ones you no longer use in LM Studio, My Models,
+  since downloading a large model again takes a long time.
+safety: manual
+manage: "LM Studio, My Models"
+find:
+  paths: [~/.lmstudio/models/*/*]

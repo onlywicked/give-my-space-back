@@ -1,0 +1,11 @@
+id: caches.thunderbird.cache
+name: "Thunderbird cache"
+version: 1
+category: communication
+description: "Files Thunderbird kept to load faster. Your mail stays."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/org.mozilla.thunderbird"
+keep-if:
+  - app-running: org.mozilla.thunderbird

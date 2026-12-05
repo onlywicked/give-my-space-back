@@ -1,0 +1,7 @@
+description: finds the xnip cache
+files:
+  - path: "Library/Caches/com.xnip.xnip/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/com.xnip.xnip"

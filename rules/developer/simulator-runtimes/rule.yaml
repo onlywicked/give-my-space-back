@@ -1,0 +1,10 @@
+id: dev.simulator-runtimes
+name: "Simulator runtimes"
+version: 1
+category: developer
+description: "The iOS, watchOS, tvOS and visionOS systems the Simulator runs, stored by macOS. Shown for size only: remove ones you no longer use in Xcode, Settings, Components, or with Remove unused simulator runtimes in Optimize."
+safety: manual
+manage: "Xcode, Settings, Components"
+find:
+  paths:
+    - "/System/Library/AssetsV2/com_apple_MobileAsset_iOSSimulatorRuntime"

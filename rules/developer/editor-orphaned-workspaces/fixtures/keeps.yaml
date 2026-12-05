@@ -1,0 +1,12 @@
+description: leaves folders that exist, remote folders, empty windows and unreadable records
+files:
+  - path: "Library/Application Support/Code/User/workspaceStorage/a1/workspace.json"
+    text: "{\"folder\": \"file:///Applications\"}"
+  - path: "Library/Application Support/Code/User/workspaceStorage/a2/workspace.json"
+    text: "{\"folder\": \"vscode-remote://ssh-remote%2Bbox/gmsb-no-such-folder\"}"
+  - path: "Library/Application Support/Code/User/workspaceStorage/a3/state.vscdb"
+    size: 1MB
+  - path: "Library/Application Support/Code/User/workspaceStorage/a4/workspace.json"
+    text: "not json"
+expect:
+  found: []

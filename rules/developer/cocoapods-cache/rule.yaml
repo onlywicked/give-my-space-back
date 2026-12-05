@@ -1,0 +1,10 @@
+id: caches.cocoapods.cache
+name: "CocoaPods cache"
+version: 2
+category: developer
+description: "Pods CocoaPods downloaded before. pod install downloads them again."
+safety: safe
+rebuild: "pod install"
+find:
+  paths:
+    - "~/Library/Caches/CocoaPods"

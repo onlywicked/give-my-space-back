@@ -1,0 +1,6 @@
+description: leaves it to the leftovers rule once Qwen Code is uninstalled
+files:
+  - path: ".qwen/settings.json"
+    modified: 120d
+expect:
+  found: []

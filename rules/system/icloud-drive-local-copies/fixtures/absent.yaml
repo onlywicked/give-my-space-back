@@ -1,0 +1,5 @@
+description: finds nothing without iCloud Drive
+files:
+  - Documents/notes.txt
+expect:
+  found: []

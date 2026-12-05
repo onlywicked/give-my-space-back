@@ -1,0 +1,11 @@
+id: caches.wework.cache
+name: "WeCom cache"
+version: 1
+category: communication
+description: "Files WeCom kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.tencent.WeWorkMac"
+keep-if:
+  - app-running: com.tencent.WeWorkMac

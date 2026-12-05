@@ -1,0 +1,6 @@
+description: finds nothing when no emulator config can be read, since which images are used is unknown
+files:
+  - path: "Library/Android/sdk/system-images/android-33/google_apis/arm64-v8a/system.img"
+    size: 1MB
+expect:
+  found: []

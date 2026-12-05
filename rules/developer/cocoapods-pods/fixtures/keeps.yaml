@@ -1,0 +1,27 @@
+description: keeps Pods when the project changed recently, is in use, or tracks it in git
+roots: [code]
+files:
+  - path: code/recent/Podfile
+    modified: 1d
+  - code/recent/Pods/a
+  - path: code/running/Podfile
+    modified: 30d
+  - code/running/Pods/a
+  - path: code/committed/Podfile
+    modified: 30d
+  - path: code/committed/Pods/a
+    modified: 30d
+git:
+  - repo: code/committed
+    track: [Podfile, Pods/a]
+processes:
+  cwds: [code/running]
+expect:
+  found: []
+  kept:
+    - path: code/recent/Pods
+      reason: opened-within
+    - path: code/running/Pods
+      reason: in-use
+    - path: code/committed/Pods
+      reason: git-tracked

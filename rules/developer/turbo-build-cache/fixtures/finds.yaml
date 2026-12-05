@@ -1,0 +1,16 @@
+description: finds .turbo next to turbo.json in a project idle for 30 days, and nothing without the marker
+roots: [code]
+files:
+  - path: code/app/turbo.json
+    modified: 30d
+  - path: code/app/.turbo/a.bin
+    size: 1MB
+    modified: 30d
+  - path: code/plain/.turbo/x
+    modified: 30d
+git:
+  - repo: code/app
+    track: [turbo.json]
+expect:
+  found:
+    - code/app/.turbo

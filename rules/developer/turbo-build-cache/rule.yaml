@@ -1,0 +1,14 @@
+id: dev.turbo.build-cache
+name: "Turborepo cache in projects"
+version: 1
+category: developer
+description: "Build outputs Turborepo kept for this project. The next turbo run makes them again."
+safety: safe
+rebuild: "turbo run build"
+find:
+  directory: .turbo
+  next-to-any: [turbo.json]
+keep-if:
+  - git-tracked
+  - in-use
+  - opened-within: 7d

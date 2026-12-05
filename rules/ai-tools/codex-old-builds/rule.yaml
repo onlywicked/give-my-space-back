@@ -1,0 +1,12 @@
+id: ai.codex.old-builds
+name: "Old Codex builds"
+version: 1
+category: ai-tools
+description: "Earlier builds of the Codex command kept after updates. The two newest stay, and so does the one current points to."
+safety: safe
+find:
+  paths: ["~/.codex/packages/standalone/*"]
+  keep-newest: 2
+keep-if:
+  - linked-from: ~/.codex/packages/standalone/current
+  - running-from

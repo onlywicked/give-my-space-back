@@ -1,0 +1,7 @@
+description: finds what Factory Droid left once it is gone
+files:
+  - path: ".factory/data.bin"
+    size: 1MB
+installed: [com.example.other]
+expect:
+  found: [".factory"]

@@ -1,0 +1,10 @@
+id: caches.mypy.cache
+name: "mypy cache"
+version: 1
+category: developer
+description: "Type information mypy kept between runs. The next run builds it again."
+safety: safe
+find:
+  paths:
+    - "~/.mypy_cache"
+    - "~/.cache/mypy"

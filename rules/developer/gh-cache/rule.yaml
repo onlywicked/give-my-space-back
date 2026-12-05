@@ -1,0 +1,9 @@
+id: caches.gh.cache
+name: "GitHub CLI cache"
+version: 1
+category: developer
+description: "Answers from GitHub the gh command kept for a short time. gh asks again."
+safety: safe
+find:
+  paths:
+    - "~/.cache/gh"

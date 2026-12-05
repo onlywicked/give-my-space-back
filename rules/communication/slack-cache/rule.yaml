@@ -1,0 +1,18 @@
+id: caches.slack.cache
+name: "Slack cache"
+version: 3
+category: communication
+description: "Files, images and GPU caches Slack saved to open faster. Your messages stay on Slack's servers."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/Slack/Cache"
+    - "~/Library/Application Support/Slack/Code Cache"
+    - "~/Library/Application Support/Slack/GPUCache"
+    - "~/Library/Application Support/Slack/DawnGraphiteCache"
+    - "~/Library/Application Support/Slack/DawnWebGPUCache"
+    - "~/Library/Application Support/Slack/Shared Dictionary/cache"
+    - "~/Library/Application Support/Slack/Service Worker/CacheStorage"
+    - "~/Library/Caches/com.tinyspeck.slackmacgap"
+keep-if:
+  - app-running: com.tinyspeck.slackmacgap

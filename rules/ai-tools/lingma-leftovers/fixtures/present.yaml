@@ -1,0 +1,6 @@
+description: leaves it while Tongyi Lingma is still installed
+files:
+  - ".lingma/data.bin"
+installed: [com.aliyun.lingma.ide]
+expect:
+  found: []

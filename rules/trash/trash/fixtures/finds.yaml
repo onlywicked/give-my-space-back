@@ -1,0 +1,9 @@
+description: finds each item in the Trash
+files:
+  - path: .Trash/Installer.dmg
+    size: 1MB
+  - path: .Trash/Old Project/readme.md
+expect:
+  found:
+    - .Trash/Installer.dmg
+    - .Trash/Old Project

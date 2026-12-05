@@ -1,0 +1,7 @@
+description: finds Library/Caches/pnpm
+files:
+  - path: "Library/Caches/pnpm/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/pnpm"

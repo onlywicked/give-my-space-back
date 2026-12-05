@@ -1,0 +1,6 @@
+description: leaves it to the leftovers rule once Claude Code is uninstalled
+files:
+  - path: ".claude/settings.json"
+    modified: 120d
+expect:
+  found: []

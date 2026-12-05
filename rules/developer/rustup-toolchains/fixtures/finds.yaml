@@ -1,0 +1,30 @@
+description: finds toolchains that are not the default, not an override and not pinned by a project
+roots: [code]
+files:
+  - path: .rustup/settings.toml
+    text: "default_toolchain = \"stable-aarch64-apple-darwin\"\nprofile = \"default\"\n\n[overrides]\n\"/Users/me/work/old\" = \"1.70-aarch64-apple-darwin\"\n"
+  - path: .rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+    size: 1MB
+  - path: .rustup/toolchains/1.70-aarch64-apple-darwin/bin/rustc
+    size: 1MB
+  - path: .rustup/toolchains/1.90-aarch64-apple-darwin/bin/rustc
+    size: 1MB
+  - path: .rustup/toolchains/1.91.1-aarch64-apple-darwin/bin/rustc
+    size: 1MB
+  - path: .rustup/toolchains/nightly-2025-01-01-aarch64-apple-darwin/bin/rustc
+    size: 1MB
+  - path: .rustup/toolchains/nightly-aarch64-apple-darwin/bin/rustc
+    size: 1MB
+  - path: .rustup/toolchains/beta-aarch64-apple-darwin/bin/rustc
+    size: 1MB
+  - code/app/.git/HEAD
+  - path: code/app/rust-toolchain.toml
+    text: "[toolchain]\nchannel = \"1.90\"\ncomponents = [\"clippy\"]\n"
+  - code/tool/.git/HEAD
+  - path: code/tool/rust-toolchain
+    text: "nightly-2025-01-01\n"
+expect:
+  found:
+    - .rustup/toolchains/1.91.1-aarch64-apple-darwin
+    - .rustup/toolchains/beta-aarch64-apple-darwin
+    - .rustup/toolchains/nightly-aarch64-apple-darwin

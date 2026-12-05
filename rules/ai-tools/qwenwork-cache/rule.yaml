@@ -1,0 +1,11 @@
+id: ai.qwenwork.cache
+name: "QwenWork downloads"
+version: 1
+category: ai-tools
+description: "Update packages QwenWork downloaded."
+safety: safe
+find:
+  paths:
+    - "~/.qwenworkcn/cache/dws-releases"
+keep-if:
+  - app-running: cn.qwenwork.desktop.mac

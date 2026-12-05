@@ -1,0 +1,10 @@
+id: caches.go.build-cache
+name: "Go build cache"
+version: 2
+category: developer
+description: "Compiled packages Go keeps to build faster. go build makes them again."
+safety: safe
+rebuild: "go build"
+find:
+  paths:
+    - "~/Library/Caches/go-build"

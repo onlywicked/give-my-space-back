@@ -1,0 +1,10 @@
+id: system.saved-app-states
+name: "Saved window states"
+version: 1
+category: system
+description: "What apps remember about their open windows, for apps not opened in a month. The app opens with fresh windows next time."
+safety: safe
+find:
+  paths:
+    - "~/Library/Saved Application State/*.savedState"
+  older-than: 30d

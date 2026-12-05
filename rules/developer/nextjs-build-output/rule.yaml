@@ -1,0 +1,15 @@
+id: dev.nextjs.build-output
+name: Next.js build output
+version: 1
+category: developer
+description: >-
+  Next.js build output. Running next build or next dev creates it again.
+safety: safe
+rebuild: next build
+find:
+  directory: .next
+  next-to-any: [next.config.js, next.config.mjs, next.config.ts]
+keep-if:
+  - git-tracked
+  - in-use
+  - opened-within: 7d

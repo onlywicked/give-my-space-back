@@ -1,0 +1,12 @@
+id: caches.telegram.cache
+name: "Telegram cache"
+version: 1
+category: communication
+description: "Photos and videos Telegram downloaded to show chats. It downloads them again when you scroll back."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/ru.keepcoder.Telegram"
+keep-if:
+  - app-running: ru.keepcoder.Telegram
+  - app-running: org.telegram.desktop

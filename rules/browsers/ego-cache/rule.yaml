@@ -1,0 +1,11 @@
+id: caches.ego.cache
+name: "ego lite cache"
+version: 1
+category: browsers
+description: "Graphics shaders ego lite kept. It makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/Citro Labs/ego lite/GraphiteDawnCache"
+keep-if:
+  - app-running: com.citrolabs.ego.lite

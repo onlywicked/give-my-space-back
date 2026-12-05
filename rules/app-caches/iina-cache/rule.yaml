@@ -1,0 +1,11 @@
+id: caches.iina.cache
+name: "IINA cache"
+version: 1
+category: app-caches
+description: "Files IINA kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.colliderli.iina"
+keep-if:
+  - app-running: com.colliderli.iina

@@ -1,0 +1,14 @@
+description: finds .build next to Package.swift in a project idle for 30 days
+roots: [code]
+files:
+  - path: code/app/Package.swift
+    modified: 30d
+  - path: code/app/.build/cache/a.bin
+    size: 2MB
+  - path: code/plain/.build/x
+git:
+  - repo: code/app
+    track: [Package.swift]
+expect:
+  found:
+    - code/app/.build

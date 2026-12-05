@@ -1,0 +1,10 @@
+description: keeps the Gradle caches while Android Studio is running
+files:
+  - .gradle/caches/modules-2/files/a.jar
+processes:
+  apps: [com.google.android.studio]
+expect:
+  found: []
+  kept:
+    - path: .gradle/caches
+      reason: app-running

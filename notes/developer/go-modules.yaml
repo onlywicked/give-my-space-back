@@ -1,0 +1,4 @@
+path: ~/go/pkg/mod
+title: "Go modules"
+note: "Go packages downloaded for your projects. go build downloads them again."
+removal: rebuilt

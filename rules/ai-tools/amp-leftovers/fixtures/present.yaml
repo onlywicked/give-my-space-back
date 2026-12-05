@@ -1,0 +1,7 @@
+description: leaves it while Amp is still installed
+files:
+  - ".config/amp/data.bin"
+  - ".local/bin/amp"
+installed: [com.example.other]
+expect:
+  found: []

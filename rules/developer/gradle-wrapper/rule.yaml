@@ -1,0 +1,11 @@
+id: caches.gradle.wrapper
+name: "Old Gradle versions"
+version: 2
+category: developer
+description: "Gradle versions the wrapper downloaded, unused for 60 days. A project that needs one downloads it again."
+safety: safe
+rebuild: "./gradlew"
+find:
+  paths:
+    - "~/.gradle/wrapper/dists/gradle-*"
+  older-than: 60d

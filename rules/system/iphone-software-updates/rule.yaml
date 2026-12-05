@@ -1,0 +1,10 @@
+id: system.iphone-software-updates
+name: "Old iPhone and iPad updates"
+version: 1
+category: system
+description: "Software updates Finder downloaded to update an iPhone or iPad. Finder downloads the current one again when a device needs it."
+safety: safe
+find:
+  paths:
+    - "~/Library/iTunes/iPhone Software Updates/*.ipsw"
+    - "~/Library/iTunes/iPad Software Updates/*.ipsw"

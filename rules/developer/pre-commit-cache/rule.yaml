@@ -1,0 +1,10 @@
+id: caches.pre-commit.cache
+name: "pre-commit environments"
+version: 1
+category: developer
+description: "Hook environments pre-commit installed. The next commit with pre-commit installs them again."
+safety: safe
+rebuild: "pre-commit install-hooks"
+find:
+  paths:
+    - "~/.cache/pre-commit"

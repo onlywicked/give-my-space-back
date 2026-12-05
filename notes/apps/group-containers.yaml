@@ -1,0 +1,7 @@
+path: ~/Library/Group Containers/*
+title: "Data an app shares with its extensions"
+note: "Data an app shares with its widgets, extensions or sister apps. Removing it can reset all of them."
+removal: app-reset
+owner: from-name
+named: "Data {name} shares with its extensions"
+only-apps: true

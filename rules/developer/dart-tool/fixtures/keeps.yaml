@@ -1,0 +1,20 @@
+description: keeps .dart_tool when the project changed recently or git tracks it
+roots: [code]
+files:
+  - path: code/recent/pubspec.yaml
+    modified: 1d
+  - code/recent/.dart_tool/a
+  - path: code/committed/pubspec.yaml
+    modified: 30d
+  - path: code/committed/.dart_tool/a
+    modified: 30d
+git:
+  - repo: code/committed
+    track: [pubspec.yaml, .dart_tool/a]
+expect:
+  found: []
+  kept:
+    - path: code/recent/.dart_tool
+      reason: opened-within
+    - path: code/committed/.dart_tool
+      reason: git-tracked

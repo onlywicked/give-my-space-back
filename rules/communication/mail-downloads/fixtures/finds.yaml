@@ -1,0 +1,7 @@
+description: finds the copies Mail saved
+files:
+  - path: "Library/Containers/com.apple.mail/Data/Library/Mail Downloads/7A1B/report.pdf"
+    size: 1MB
+expect:
+  found:
+    - "Library/Containers/com.apple.mail/Data/Library/Mail Downloads/7A1B"

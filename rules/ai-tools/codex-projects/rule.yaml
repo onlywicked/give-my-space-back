@@ -1,0 +1,9 @@
+id: ai.codex.projects
+name: "Codex chat folders"
+version: 1
+category: ai-tools
+description: "The folders Codex makes in Documents for chats started without a project. A folder is found only when a Codex chat worked in it, none of its chats is pinned or active in the last 30 days, and it holds no git history. Check what is inside first: the Trash keeps it until emptied."
+safety: check-first
+find:
+  paths: [~/Documents/Codex/*/*]
+  codex-project: true

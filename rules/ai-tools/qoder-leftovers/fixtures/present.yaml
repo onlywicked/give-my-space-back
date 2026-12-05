@@ -1,0 +1,7 @@
+description: leaves it while Qoder is still installed
+files:
+  - ".qoder/data.bin"
+  - ".local/bin/qodercli"
+installed: [com.example.other]
+expect:
+  found: []

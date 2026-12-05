@@ -1,0 +1,10 @@
+id: caches.prisma.engines
+name: "Prisma engines"
+version: 2
+category: developer
+description: "Database engines Prisma downloaded. Prisma downloads them again."
+safety: safe
+rebuild: "npx prisma generate"
+find:
+  paths:
+    - "~/Library/Caches/Prisma"

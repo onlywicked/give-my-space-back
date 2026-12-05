@@ -1,0 +1,16 @@
+id: downloads.old-installers
+name: "Old installers"
+version: 4
+category: installers
+description: "Disk images and installer packages in Downloads or on the Desktop, untouched for two weeks. Apps you installed from them keep working."
+safety: check-first
+mark-installed: true
+find:
+  paths:
+    - "~/Downloads/*.dmg"
+    - "~/Downloads/*.pkg"
+    - "~/Downloads/*.mpkg"
+    - "~/Desktop/*.dmg"
+    - "~/Desktop/*.pkg"
+    - "~/Desktop/*.mpkg"
+  older-than: 14d

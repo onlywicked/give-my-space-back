@@ -1,0 +1,7 @@
+description: finds the rubyGems index
+files:
+  - path: ".gem/specs/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - ".gem/specs"

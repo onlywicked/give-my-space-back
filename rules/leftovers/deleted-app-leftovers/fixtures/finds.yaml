@@ -1,0 +1,20 @@
+description: finds files of a deleted app and leaves those of installed apps and macOS
+installed: [com.anthropic.claudefordesktop]
+files:
+  - path: Library/Caches/com.example.Gone/cache.db
+    size: 1MB
+    modified: 60d
+  - path: Library/Preferences/com.example.Gone.plist
+    modified: 60d
+  - path: Library/Caches/com.anthropic.claudefordesktop/x
+    modified: 60d
+  - path: Library/Caches/com.anthropic.claudefordesktop.ShipIt/y
+    modified: 60d
+  - path: Library/Caches/com.apple.Safari/z
+    modified: 60d
+  - path: Library/Application Support/Google/w
+    modified: 60d
+expect:
+  found:
+    - Library/Caches/com.example.Gone
+    - Library/Preferences/com.example.Gone.plist

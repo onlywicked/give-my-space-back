@@ -1,0 +1,9 @@
+description: finds one from two months ago and leaves one from this week
+files:
+  - path: .config/chat-history/claude-code/2026-09-01-a.jsonl
+    size: 1MB
+    modified: 60d
+  - path: .config/chat-history/codex/2026-11-27-b.jsonl
+    modified: 2d
+expect:
+  found: [.config/chat-history/claude-code/2026-09-01-a.jsonl]

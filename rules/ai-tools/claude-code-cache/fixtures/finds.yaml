@@ -1,0 +1,10 @@
+description: finds the claude Code cache
+files:
+  - path: ".claude/cache/data/f.bin"
+    size: 1MB
+  - path: ".claude/telemetry/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - ".claude/cache"
+    - ".claude/telemetry"

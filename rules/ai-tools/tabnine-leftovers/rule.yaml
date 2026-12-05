@@ -1,0 +1,10 @@
+id: ai.tabnine.leftovers
+name: "Tabnine leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads Tabnine left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.tabnine"]
+  unless-installed:
+    paths: ["~/.vscode/extensions/tabnine.tabnine-vscode-*", "~/Library/Application Support/JetBrains/*/plugins/TabNine*"]

@@ -1,0 +1,10 @@
+id: caches.tart.cache
+name: "Tart image cache"
+version: 1
+category: developer
+description: "Virtual machine images Tart downloaded to clone from. Your machines stay; tart pull downloads an image again."
+safety: safe
+rebuild: "tart pull"
+find:
+  paths:
+    - "~/.tart/cache"

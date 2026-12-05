@@ -1,0 +1,16 @@
+id: caches.editor.orphaned-workspaces
+name: "Editor data of deleted projects"
+version: 2
+category: developer
+description: "What VS Code, Cursor and similar editors kept for a project folder that no longer exists: open tabs, search history and extension data. Nothing can open that folder again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/Code/User/workspaceStorage/*"
+    - "~/Library/Application Support/Code - Insiders/User/workspaceStorage/*"
+    - "~/Library/Application Support/Cursor/User/workspaceStorage/*"
+    - "~/Library/Application Support/Windsurf/User/workspaceStorage/*"
+    - "~/Library/Application Support/VSCodium/User/workspaceStorage/*"
+  recorded-path-gone:
+    file: workspace.json
+    json-keys: [folder, workspace]

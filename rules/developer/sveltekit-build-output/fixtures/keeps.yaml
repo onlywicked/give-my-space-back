@@ -1,0 +1,20 @@
+description: keeps .svelte-kit when the project changed recently or git tracks it
+roots: [code]
+files:
+  - path: code/recent/svelte.config.js
+    modified: 1d
+  - code/recent/.svelte-kit/a
+  - path: code/committed/svelte.config.js
+    modified: 30d
+  - path: code/committed/.svelte-kit/a
+    modified: 30d
+git:
+  - repo: code/committed
+    track: [svelte.config.js, .svelte-kit/a]
+expect:
+  found: []
+  kept:
+    - path: code/recent/.svelte-kit
+      reason: opened-within
+    - path: code/committed/.svelte-kit
+      reason: git-tracked

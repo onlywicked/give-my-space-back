@@ -1,0 +1,11 @@
+description: shows Qwen Code's data for size when it is installed and idle for 3 months
+files:
+  - path: ".qwen/settings.json"
+    size: 1MB
+    modified: 120d
+  - ".npm-global/bin/qwen"
+expect:
+  found: []
+  kept:
+    - path: ".qwen"
+      reason: manual

@@ -1,0 +1,14 @@
+id: system.unified-logs
+name: "Old unified log files"
+version: 1
+category: system
+description: "The parts of the log Console shows that are older than a week. Recent entries stay."
+safety: safe
+admin: true
+find:
+  paths:
+    - "/private/var/db/diagnostics/Persist/*.tracev3"
+    - "/private/var/db/diagnostics/Special/*.tracev3"
+    - "/private/var/db/diagnostics/HighVolume/*.tracev3"
+    - "/private/var/db/diagnostics/Signpost/*.tracev3"
+  older-than: 7d

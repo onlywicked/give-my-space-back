@@ -1,0 +1,7 @@
+description: finds the dingTalk cache
+files:
+  - path: "Library/Caches/com.alibaba.DingTalkMac/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/com.alibaba.DingTalkMac"

@@ -1,0 +1,11 @@
+description: finds older Mac device support too
+files:
+  - path: "Library/Developer/Xcode/macOS DeviceSupport/item1/f.bin"
+    size: 1MB
+    modified: 60d
+  - path: "Library/Developer/Xcode/macOS DeviceSupport/item2/f.bin"
+    size: 1MB
+    modified: 1d
+expect:
+  found:
+    - "Library/Developer/Xcode/macOS DeviceSupport/item1"

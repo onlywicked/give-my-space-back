@@ -1,0 +1,11 @@
+description: keeps it while the app is running
+files:
+  - path: "Library/Caches/us.zoom.xos/data/f.bin"
+    size: 1MB
+processes:
+  apps: [us.zoom.xos]
+expect:
+  found: []
+  kept:
+    - path: "Library/Caches/us.zoom.xos"
+      reason: app-running

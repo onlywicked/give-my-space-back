@@ -1,0 +1,7 @@
+description: leaves it while Goose is still installed
+files:
+  - ".config/goose/data.bin"
+  - ".local/bin/goose"
+installed: [com.example.other]
+expect:
+  found: []

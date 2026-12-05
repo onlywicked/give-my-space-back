@@ -1,0 +1,4 @@
+path: /usr/local
+title: "Command-line tools installed by hand"
+note: "Tools installed outside Homebrew, or by an Intel Homebrew."
+removal: app-reset

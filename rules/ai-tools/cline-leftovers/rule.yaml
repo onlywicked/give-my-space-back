@@ -1,0 +1,11 @@
+id: ai.cline.leftovers
+name: "Cline leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads Cline left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.cline"]
+  unless-installed:
+    commands: ["cline"]
+    paths: ["~/.vscode/extensions/saoudrizwan.claude-dev-*", "~/.cursor/extensions/saoudrizwan.claude-dev-*", "~/.windsurf/extensions/saoudrizwan.claude-dev-*"]

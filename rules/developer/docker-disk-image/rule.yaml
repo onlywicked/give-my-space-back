@@ -1,0 +1,9 @@
+id: caches.docker.disk-image
+name: "Docker disk image"
+version: 2
+category: developer
+description: "The disk Docker Desktop keeps its images, containers and volumes in. Shown for size only: free it with Docker itself."
+safety: manual
+manage: "docker system prune"
+find:
+  paths: ["~/Library/Containers/com.docker.docker/Data/vms"]

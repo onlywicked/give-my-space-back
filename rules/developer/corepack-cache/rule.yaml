@@ -1,0 +1,11 @@
+id: caches.corepack.cache
+name: "Corepack downloads"
+version: 2
+category: developer
+description: "Copies of Yarn and pnpm that Corepack downloaded. It downloads a version again when a project asks for it."
+safety: safe
+find:
+  paths:
+    - "~/.cache/node/corepack"
+keep-if:
+  - running-from

@@ -1,0 +1,7 @@
+description: finds what Qoder left once it is gone
+files:
+  - path: ".qoder/data.bin"
+    size: 1MB
+installed: [com.example.other]
+expect:
+  found: [".qoder"]

@@ -1,0 +1,20 @@
+description: keeps coverage when the project changed recently or git tracks it
+roots: [code]
+files:
+  - path: code/recent/package.json
+    modified: 1d
+  - code/recent/coverage/a
+  - path: code/committed/package.json
+    modified: 30d
+  - path: code/committed/coverage/a
+    modified: 30d
+git:
+  - repo: code/committed
+    track: [package.json, coverage/a]
+expect:
+  found: []
+  kept:
+    - path: code/recent/coverage
+      reason: opened-within
+    - path: code/committed/coverage
+      reason: git-tracked

@@ -1,0 +1,14 @@
+id: system.logs
+name: "Old system logs"
+version: 1
+category: system
+description: "Compressed and rotated logs macOS keeps for everyone on this Mac, a week old or more. macOS keeps writing new ones."
+safety: safe
+admin: true
+find:
+  paths:
+    - "/private/var/log/*.gz"
+    - "/private/var/log/*.bz2"
+    - "/private/var/log/asl/*.asl"
+    - "/Library/Logs/*.log.*"
+  older-than: 7d

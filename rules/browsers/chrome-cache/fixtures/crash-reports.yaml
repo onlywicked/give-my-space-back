@@ -1,0 +1,7 @@
+description: finds Library/Application Support/Google/Chrome/Crashpad/completed
+files:
+  - path: "Library/Application Support/Google/Chrome/Crashpad/completed/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Application Support/Google/Chrome/Crashpad/completed"

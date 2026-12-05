@@ -1,0 +1,16 @@
+id: caches.steam.cache
+name: "Steam caches"
+version: 3
+category: app-caches
+description: "Web pages, downloads and shaders Steam keeps. Installed games keep working; Steam makes these again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/Steam"
+    - "~/Library/Application Support/Steam/appcache"
+    - "~/Library/Application Support/Steam/htmlcache"
+    - "~/Library/Application Support/Steam/depotcache"
+    - "~/Library/Application Support/Steam/shadercache"
+    - "~/Library/Application Support/Steam/logs"
+keep-if:
+  - app-running: com.valvesoftware.steam

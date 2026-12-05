@@ -1,0 +1,11 @@
+id: caches.cleanshot.cache
+name: "CleanShot X cache"
+version: 1
+category: app-caches
+description: "Files CleanShot X kept. Your screenshots stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/pl.maketheweb.cleanshotx"
+keep-if:
+  - app-running: pl.maketheweb.cleanshotx

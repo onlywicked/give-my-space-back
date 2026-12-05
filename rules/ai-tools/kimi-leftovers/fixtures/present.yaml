@@ -1,0 +1,7 @@
+description: leaves it while Kimi is still installed
+files:
+  - ".kimi/data.bin"
+  - ".local/bin/kimi"
+installed: [com.example.other]
+expect:
+  found: []

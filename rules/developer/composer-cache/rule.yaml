@@ -1,0 +1,11 @@
+id: caches.composer.cache
+name: "Composer cache"
+version: 3
+category: developer
+description: "PHP packages Composer downloaded. composer install downloads them again."
+safety: safe
+rebuild: "composer install"
+find:
+  paths:
+    - "~/Library/Caches/composer"
+    - "~/.composer/cache"

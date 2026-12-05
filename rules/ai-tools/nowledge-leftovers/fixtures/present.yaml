@@ -1,0 +1,7 @@
+description: leaves it while Nowledge Mem is still installed
+files:
+  - ".cache/nmem-rs/data.bin"
+  - ".local/bin/nmem"
+installed: [com.example.other]
+expect:
+  found: []

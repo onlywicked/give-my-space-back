@@ -1,0 +1,10 @@
+id: caches.browser.update-copies
+name: "Browser update leftovers"
+version: 1
+category: browsers
+description: "Copies of Chrome and other browsers macOS kept while checking their signature during an update. The update is done; the browser you use stays."
+safety: safe
+find:
+  paths:
+    - "%user-folders/X/*.code_sign_clone/*"
+  older-than: 1d

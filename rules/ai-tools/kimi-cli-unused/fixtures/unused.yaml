@@ -1,0 +1,11 @@
+description: shows Kimi CLI's data for size when it is installed and idle for 3 months
+files:
+  - path: ".kimi/settings.json"
+    size: 1MB
+    modified: 120d
+  - ".npm-global/bin/kimi"
+expect:
+  found: []
+  kept:
+    - path: ".kimi"
+      reason: manual

@@ -1,0 +1,10 @@
+id: ai.comate.leftovers
+name: "Baidu Comate leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads Baidu Comate left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.comate-engine"]
+  unless-installed:
+    paths: ["~/.vscode/extensions/baidu.comate-*", "~/.cursor/extensions/baidu.comate-*"]

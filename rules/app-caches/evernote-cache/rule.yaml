@@ -1,0 +1,11 @@
+id: caches.evernote.cache
+name: "Evernote cache"
+version: 1
+category: app-caches
+description: "Files Evernote kept to load faster. Your notes stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.evernote.Evernote"
+keep-if:
+  - app-running: com.evernote.Evernote

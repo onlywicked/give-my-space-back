@@ -1,0 +1,11 @@
+id: communication.mail-downloads
+name: "Mail attachment copies"
+version: 1
+category: communication
+description: "Copies of attachments Mail saved when you opened them. The attachments stay in your mail."
+safety: safe
+find:
+  paths:
+    - "~/Library/Containers/com.apple.mail/Data/Library/Mail Downloads/*"
+keep-if:
+  - app-running: com.apple.mail

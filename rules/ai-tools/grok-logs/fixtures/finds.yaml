@@ -1,0 +1,10 @@
+description: finds the grok CLI logs and downloads
+files:
+  - path: ".grok/logs/data/f.bin"
+    size: 1MB
+  - path: ".grok/downloads/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - ".grok/logs"
+    - ".grok/downloads"

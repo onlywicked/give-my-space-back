@@ -1,0 +1,11 @@
+id: ai.huggingface.cache
+name: Hugging Face model cache
+version: 1
+category: ai-tools
+description: >-
+  Models and datasets downloaded by Hugging Face tools, unused for 30 days.
+  They download again when a script needs them.
+safety: check-first
+find:
+  paths: [~/.cache/huggingface/hub/*]
+  older-than: 30d

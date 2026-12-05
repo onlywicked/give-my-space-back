@@ -1,0 +1,16 @@
+description: keeps an older build that the cursor-agent command still points to
+files:
+  - path: .local/share/cursor-agent/versions/1.0.0/index.js
+    modified: 30d
+  - path: .local/share/cursor-agent/versions/1.1.0/index.js
+    modified: 3d
+  - path: .local/share/cursor-agent/versions/1.2.0/index.js
+    modified: 1d
+symlinks:
+  - path: .local/bin/cursor-agent
+    target: .local/share/cursor-agent/versions/1.0.0/index.js
+expect:
+  found: []
+  kept:
+    - path: .local/share/cursor-agent/versions/1.0.0
+      reason: linked-from

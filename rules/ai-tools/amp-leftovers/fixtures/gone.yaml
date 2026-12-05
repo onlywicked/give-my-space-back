@@ -1,0 +1,7 @@
+description: finds what Amp left once it is gone
+files:
+  - path: ".config/amp/data.bin"
+    size: 1MB
+installed: [com.example.other]
+expect:
+  found: [".config/amp"]

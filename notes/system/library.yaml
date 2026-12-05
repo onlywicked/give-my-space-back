@@ -1,0 +1,4 @@
+path: /Library
+title: "Shared app support, fonts and caches"
+note: "Data apps keep for every account, like fonts, plug-ins and caches. Much of it belongs to the system."
+removal: app-reset

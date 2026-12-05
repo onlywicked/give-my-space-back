@@ -1,0 +1,7 @@
+description: finds the youdao Dictionary cache
+files:
+  - path: "Library/Caches/com.youdao.YoudaoDict/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/com.youdao.YoudaoDict"

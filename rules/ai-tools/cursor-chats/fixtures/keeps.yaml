@@ -1,0 +1,10 @@
+description: keeps it while Cursor is running
+files:
+  - "Library/Application Support/Cursor/User/globalStorage/state.vscdb"
+processes:
+  apps: [com.todesktop.230313mzl4w4u92]
+expect:
+  found: []
+  kept:
+    - path: "Library/Application Support/Cursor/User/globalStorage/state.vscdb"
+      reason: app-running

@@ -1,0 +1,13 @@
+description: finds the thumbnail and icon caches in the Library, never the icon store macOS holds open
+files:
+  - path: "Library/Caches/com.apple.QuickLook.thumbnailcache/index.sqlite"
+    size: 1MB
+  - path: "Library/Caches/com.apple.iconservices.store/a.isdata"
+    size: 1MB
+  - path: "%user-folders/C/com.apple.iconservices/store.index"
+    size: 1MB
+  - "Library/Caches/com.example.App/x"
+expect:
+  found:
+    - "Library/Caches/com.apple.QuickLook.thumbnailcache"
+    - "Library/Caches/com.apple.iconservices.store"

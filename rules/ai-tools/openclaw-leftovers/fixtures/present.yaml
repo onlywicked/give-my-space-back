@@ -1,0 +1,7 @@
+description: leaves it while OpenClaw is still installed
+files:
+  - ".openclaw/data.bin"
+  - ".local/bin/openclaw"
+installed: [com.example.other]
+expect:
+  found: []

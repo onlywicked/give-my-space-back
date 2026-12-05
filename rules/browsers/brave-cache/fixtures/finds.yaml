@@ -1,0 +1,7 @@
+description: finds the brave cache
+files:
+  - path: "Library/Caches/BraveSoftware/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/BraveSoftware"

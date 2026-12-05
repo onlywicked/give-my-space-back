@@ -1,0 +1,11 @@
+id: caches.teamviewer.cache
+name: "TeamViewer cache"
+version: 1
+category: app-caches
+description: "Files TeamViewer kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.teamviewer.TeamViewer"
+keep-if:
+  - app-running: com.teamviewer.TeamViewer

@@ -1,0 +1,6 @@
+description: finds nothing when rustup's settings cannot be read, since the default is unknown
+files:
+  - path: .rustup/toolchains/1.91.1-aarch64-apple-darwin/bin/rustc
+    size: 1MB
+expect:
+  found: []

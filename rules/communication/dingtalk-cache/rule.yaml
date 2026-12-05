@@ -1,0 +1,11 @@
+id: caches.dingtalk.cache
+name: "DingTalk cache"
+version: 1
+category: communication
+description: "Files DingTalk kept to load faster. Chats and received files stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.alibaba.DingTalkMac"
+keep-if:
+  - app-running: com.alibaba.DingTalkMac

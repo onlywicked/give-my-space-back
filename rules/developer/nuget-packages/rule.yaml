@@ -1,0 +1,10 @@
+id: caches.nuget.packages
+name: "NuGet packages"
+version: 2
+category: developer
+description: "Packages .NET downloaded. dotnet restore downloads them again."
+safety: safe
+rebuild: "dotnet restore"
+find:
+  paths:
+    - "~/.nuget/packages"

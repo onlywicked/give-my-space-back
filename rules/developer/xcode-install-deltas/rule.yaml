@@ -1,0 +1,11 @@
+id: dev.xcode.install-deltas
+name: "Xcode install copies"
+version: 1
+category: developer
+description: "Copies of apps Xcode kept to install builds on your iPhone faster. The next install sends the whole app once."
+safety: safe
+find:
+  paths:
+    - "~/Library/Containers/com.apple.CoreDevice.CoreDeviceService/Data/Library/Caches/AppInstallationBinaryDeltas"
+keep-if:
+  - app-running: com.apple.dt.Xcode

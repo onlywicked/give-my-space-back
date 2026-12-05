@@ -1,0 +1,9 @@
+description: shows the models but never offers to remove them
+files:
+  - path: ".ollama/models/blobs/sha256-abc"
+    size: 1MB
+expect:
+  found: []
+  kept:
+    - path: ".ollama/models"
+      reason: manual

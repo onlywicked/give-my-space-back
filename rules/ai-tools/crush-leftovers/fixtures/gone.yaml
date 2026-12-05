@@ -1,0 +1,7 @@
+description: finds what Crush left once it is gone
+files:
+  - path: ".local/share/crush/data.bin"
+    size: 1MB
+installed: [com.example.other]
+expect:
+  found: [".local/share/crush"]

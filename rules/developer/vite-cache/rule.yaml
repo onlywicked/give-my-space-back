@@ -1,0 +1,10 @@
+id: caches.vite.cache
+name: "Vite cache"
+version: 1
+category: developer
+description: "Dependencies Vite pre-bundled. The next vite dev bundles them again."
+safety: safe
+find:
+  paths:
+    - "~/.vite"
+    - "~/.cache/vite"

@@ -1,0 +1,10 @@
+description: finds the vite cache
+files:
+  - path: ".vite/data/f.bin"
+    size: 1MB
+  - path: ".cache/vite/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - ".vite"
+    - ".cache/vite"

@@ -1,0 +1,4 @@
+path: ~/.bun
+title: "Bun runtime and packages"
+note: "The Bun runtime and the packages it downloaded. Bun downloads packages again when a project needs them."
+removal: rebuilt

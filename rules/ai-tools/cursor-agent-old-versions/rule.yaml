@@ -1,0 +1,12 @@
+id: ai.cursor-agent.old-versions
+name: "Old Cursor Agent versions"
+version: 1
+category: ai-tools
+description: "Earlier builds kept after updates. The two newest stay, and so does the build the cursor-agent command points to."
+safety: safe
+find:
+  paths: ["~/.local/share/cursor-agent/versions/*"]
+  keep-newest: 2
+keep-if:
+  - linked-from: ~/.local/bin/cursor-agent
+  - running-from

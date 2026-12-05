@@ -1,0 +1,23 @@
+id: caches.brave.cache
+name: "Brave cache"
+version: 2
+category: browsers
+description: "Pages, scripts and GPU shaders Brave saved to load sites faster, in every profile. Your history, passwords and tabs stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/BraveSoftware"
+    - "~/Library/Caches/com.brave.Browser"
+    - "~/Library/Application Support/BraveSoftware/Brave-Browser/*/Cache"
+    - "~/Library/Application Support/BraveSoftware/Brave-Browser/*/Code Cache"
+    - "~/Library/Application Support/BraveSoftware/Brave-Browser/*/GPUCache"
+    - "~/Library/Application Support/BraveSoftware/Brave-Browser/*/DawnCache"
+    - "~/Library/Application Support/BraveSoftware/Brave-Browser/*/GrShaderCache"
+    - "~/Library/Application Support/BraveSoftware/Brave-Browser/ShaderCache"
+    - "~/Library/Application Support/BraveSoftware/Brave-Browser/GrShaderCache"
+    - "~/Library/Application Support/BraveSoftware/Brave-Browser/GraphiteDawnCache"
+    - "~/Library/Application Support/BraveSoftware/Brave-Browser/GPUPersistentCache"
+    - "~/Library/Application Support/BraveSoftware/Brave-Browser/component_crx_cache"
+keep-if:
+  - app-running: com.brave.Browser
+  - app-running: com.brave.Browser.beta

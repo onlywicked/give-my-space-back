@@ -1,0 +1,7 @@
+path: ~/Library/Containers/*
+title: "App container"
+note: "Everything a sandboxed app keeps: its settings, caches and documents. Removing it resets the app."
+removal: app-reset
+owner: from-name
+named: "{name} sandbox, with its data"
+only-apps: true

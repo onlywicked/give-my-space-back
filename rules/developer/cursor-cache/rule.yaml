@@ -1,0 +1,19 @@
+id: caches.cursor.cache
+name: "Cursor caches"
+version: 4
+category: developer
+description: "Web, code and GPU caches of the Cursor editor. It makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/Cursor/Cache"
+    - "~/Library/Application Support/Cursor/Code Cache"
+    - "~/Library/Application Support/Cursor/GPUCache"
+    - "~/Library/Application Support/Cursor/DawnGraphiteCache"
+    - "~/Library/Application Support/Cursor/DawnWebGPUCache"
+    - "~/Library/Application Support/Cursor/Shared Dictionary/cache"
+    - "~/Library/Application Support/Cursor/CachedData"
+    - "~/Library/Caches/com.todesktop.230313mzl4w4u92"
+    - "~/Library/Caches/com.cursor.Cursor"
+keep-if:
+  - app-running: com.todesktop.230313mzl4w4u92

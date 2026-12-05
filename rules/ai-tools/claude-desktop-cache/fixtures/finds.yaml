@@ -1,0 +1,8 @@
+description: finds the Claude app caches
+files:
+  - Library/Application Support/Claude/Cache/Cache_Data/a
+  - Library/Application Support/Claude/Code Cache/js/b
+expect:
+  found:
+    - Library/Application Support/Claude/Cache
+    - Library/Application Support/Claude/Code Cache

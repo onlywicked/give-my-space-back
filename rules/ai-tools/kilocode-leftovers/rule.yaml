@@ -1,0 +1,11 @@
+id: ai.kilocode.leftovers
+name: "Kilo Code leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads Kilo Code left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.kilocode"]
+  unless-installed:
+    commands: ["kilocode", "kilo"]
+    paths: ["~/.vscode/extensions/kilocode.kilo-code-*", "~/.cursor/extensions/kilocode.kilo-code-*"]

@@ -1,0 +1,10 @@
+description: keeps the caches while the Claude app is running
+files:
+  - Library/Application Support/Claude/Cache/Cache_Data/a
+processes:
+  apps: [com.anthropic.claudefordesktop]
+expect:
+  found: []
+  kept:
+    - path: Library/Application Support/Claude/Cache
+      reason: app-running

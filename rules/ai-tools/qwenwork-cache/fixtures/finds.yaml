@@ -1,0 +1,7 @@
+description: finds the qwenWork downloads
+files:
+  - path: ".qwenworkcn/cache/dws-releases/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - ".qwenworkcn/cache/dws-releases"

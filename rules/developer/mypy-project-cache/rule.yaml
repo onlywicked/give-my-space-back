@@ -1,0 +1,13 @@
+id: dev.mypy.project-cache
+name: "mypy cache in projects"
+version: 1
+category: developer
+description: "Type information mypy kept for this project. The next run builds it again."
+safety: safe
+find:
+  directory: .mypy_cache
+  next-to-any: [pyproject.toml, mypy.ini, setup.cfg]
+keep-if:
+  - git-tracked
+  - in-use
+  - opened-within: 7d

@@ -1,0 +1,13 @@
+id: dev.instruments.recordings
+name: "Instruments scratch recordings"
+version: 1
+category: developer
+description: "Temporary recordings Instruments wrote while profiling and left behind. Traces you saved stay where you saved them."
+safety: safe
+find:
+  paths:
+    - "%user-folders/T/xrtmp__*"
+    - "%user-folders/T/*.ktrace"
+  older-than: 1d
+keep-if:
+  - app-running: com.apple.dt.Instruments

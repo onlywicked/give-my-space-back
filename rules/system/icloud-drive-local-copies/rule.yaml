@@ -1,0 +1,10 @@
+id: system.icloud-drive-local-copies
+name: "iCloud Drive files on this Mac"
+version: 1
+category: system
+description: "Files in iCloud Drive that this Mac also keeps a copy of. Shown for size only: with Optimize Mac Storage on, macOS keeps only the ones you use and downloads the rest when you open them."
+safety: manual
+manage: "System Settings, Apple Account, iCloud, Drive, Optimize Mac Storage"
+find:
+  paths:
+    - "~/Library/Mobile Documents"

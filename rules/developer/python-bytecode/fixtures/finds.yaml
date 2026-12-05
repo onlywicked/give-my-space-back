@@ -1,0 +1,16 @@
+description: finds __pycache__ next to pyproject.toml in a project idle for 30 days, and nothing without the marker
+roots: [code]
+files:
+  - path: code/app/pyproject.toml
+    modified: 30d
+  - path: code/app/__pycache__/a.bin
+    size: 1MB
+    modified: 30d
+  - path: code/plain/__pycache__/x
+    modified: 30d
+git:
+  - repo: code/app
+    track: [pyproject.toml]
+expect:
+  found:
+    - code/app/__pycache__

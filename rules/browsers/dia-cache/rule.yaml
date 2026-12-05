@@ -1,0 +1,22 @@
+id: caches.dia.cache
+name: "Dia cache"
+version: 3
+category: browsers
+description: "Pages and GPU caches the Dia browser saved to load sites faster. Your tabs and passwords stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/company.thebrowser.dia"
+    - "~/Library/Application Support/Dia/User Data/*/Cache"
+    - "~/Library/Application Support/Dia/User Data/*/Code Cache"
+    - "~/Library/Application Support/Dia/User Data/*/GPUCache"
+    - "~/Library/Application Support/Dia/User Data/*/DawnCache"
+    - "~/Library/Application Support/Dia/User Data/*/GrShaderCache"
+    - "~/Library/Application Support/Dia/User Data/ShaderCache"
+    - "~/Library/Application Support/Dia/User Data/GrShaderCache"
+    - "~/Library/Application Support/Dia/User Data/GraphiteDawnCache"
+    - "~/Library/Application Support/Dia/User Data/GPUPersistentCache"
+    - "~/Library/Application Support/Dia/User Data/component_crx_cache"
+    - "~/Library/Application Support/Dia/User Data/extensions_crx_cache"
+keep-if:
+  - app-running: company.thebrowser.dia

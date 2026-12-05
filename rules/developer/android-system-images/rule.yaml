@@ -1,0 +1,19 @@
+id: caches.android.system-images
+name: "Android system images no emulator uses"
+version: 2
+category: developer
+description: "Android versions the SDK Manager downloaded that none of your emulators runs. The SDK Manager in Android Studio downloads one again."
+safety: check-first
+rebuild: "Android Studio > SDK Manager"
+find:
+  paths:
+    - "~/Library/Android/sdk/system-images/*/*/*"
+  unless-referenced:
+    sources:
+      - files: ["~/.android/avd/*.avd/config.ini"]
+        pattern: '^image\.sysdir\.\d+\s*=\s*/?(\S+?)/?\s*$'
+        required: true
+    against: path
+    matches: ["*/{ref}"]
+keep-if:
+  - app-running: com.google.android.studio

@@ -1,0 +1,12 @@
+id: caches.zen.cache
+name: "Zen cache"
+version: 1
+category: browsers
+description: "Pages and images Zen kept to load sites faster. Sign-ins and history stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/zen"
+keep-if:
+  - app-running: app.zen-browser.zen
+  - app-running: org.mozilla.com.zen.browser

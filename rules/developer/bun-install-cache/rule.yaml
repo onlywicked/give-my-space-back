@@ -1,0 +1,11 @@
+id: caches.bun.install-cache
+name: Bun install cache
+version: 2
+category: developer
+description: >-
+  Packages Bun keeps to install faster. bun install downloads them again
+  when needed.
+safety: safe
+rebuild: bun install
+find:
+  paths: [~/.bun/install/cache]

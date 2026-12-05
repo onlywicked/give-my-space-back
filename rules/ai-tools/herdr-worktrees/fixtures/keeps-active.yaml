@@ -1,0 +1,14 @@
+description: keeps a finished worktree that changed in the last day
+roots: [code]
+files:
+  - code/app/README.md
+git:
+  - repo: code/app
+    track: [README.md]
+    worktrees:
+      - path: .herdr/worktrees/app/done
+expect:
+  found: []
+  kept:
+    - path: .herdr/worktrees/app/done
+      reason: opened-within

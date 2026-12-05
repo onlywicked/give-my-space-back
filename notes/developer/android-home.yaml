@@ -1,0 +1,5 @@
+path: ~/.android
+title: "Android settings and emulators"
+note: "Android emulator disks, signing keys for debug builds and Android tools’ settings. The debug key is made again; emulators are not."
+removal: managed
+manage: "avdmanager list avd"

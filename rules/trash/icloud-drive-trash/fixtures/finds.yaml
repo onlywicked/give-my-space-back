@@ -1,0 +1,7 @@
+description: finds each item in iCloud Drive's Trash and nothing else in iCloud Drive
+files:
+  - path: "Library/Mobile Documents/.Trash/Old Report.pages"
+    size: 1MB
+  - "Library/Mobile Documents/com~apple~CloudDocs/Keep.pages"
+expect:
+  found: ["Library/Mobile Documents/.Trash/Old Report.pages"]

@@ -1,0 +1,7 @@
+path: ~/Library/HTTPStorages/*
+title: "App network cache and cookies"
+note: "Cookies and network data an app saved. Removing it may sign you out of that app."
+removal: app-reset
+owner: from-name
+named: "{name} web data and sign-ins"
+only-apps: true

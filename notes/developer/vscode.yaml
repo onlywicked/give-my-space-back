@@ -1,0 +1,4 @@
+path: ~/.vscode
+title: "VS Code extensions"
+note: "Extensions installed in Visual Studio Code. VS Code can install them again."
+removal: app-reset

@@ -1,0 +1,9 @@
+id: ai.claude-code.node-cache
+name: "Claude Code download cache"
+version: 1
+category: ai-tools
+description: "Packages the Claude Code command downloaded while installing. It downloads them again when needed."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/claude-cli-nodejs"

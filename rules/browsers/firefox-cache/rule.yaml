@@ -1,0 +1,11 @@
+id: caches.firefox.cache
+name: "Firefox cache"
+version: 3
+category: browsers
+description: "Pages and images Firefox saved to load sites faster. Your history, passwords and tabs stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/Firefox"
+keep-if:
+  - app-running: org.mozilla.firefox

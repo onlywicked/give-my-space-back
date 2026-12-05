@@ -1,0 +1,9 @@
+id: caches.pyinstaller.cache
+name: "PyInstaller cache"
+version: 1
+category: developer
+description: "Libraries PyInstaller prepared for earlier builds. The next build prepares them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/pyinstaller"

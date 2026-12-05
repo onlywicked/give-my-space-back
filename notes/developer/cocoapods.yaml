@@ -1,0 +1,4 @@
+path: ~/.cocoapods
+title: "CocoaPods specs"
+note: "The list of CocoaPods libraries. pod install downloads it again."
+removal: rebuilt

@@ -1,0 +1,6 @@
+path: ~/Library/Caches/*
+title: "App caches"
+note: "Files an app keeps to start or load faster. The app makes them again when needed."
+removal: rebuilt
+owner: from-name
+named: "{name} caches"

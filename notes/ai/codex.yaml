@@ -1,0 +1,4 @@
+path: ~/.codex
+title: "Codex data"
+note: "Codex’s settings, chats and the program versions it installed."
+removal: app-reset

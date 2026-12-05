@@ -1,0 +1,11 @@
+description: keeps it while the app is running
+files:
+  - path: "Library/Developer/Xcode/iOS Device Logs/data/f.bin"
+    size: 1MB
+processes:
+  apps: [com.apple.dt.Xcode]
+expect:
+  found: []
+  kept:
+    - path: "Library/Developer/Xcode/iOS Device Logs"
+      reason: app-running

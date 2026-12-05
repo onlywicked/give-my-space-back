@@ -1,0 +1,4 @@
+path: ~/.cargo
+title: "Rust packages and tools"
+note: "Rust crates Cargo downloaded and tools installed with cargo install."
+removal: rebuilt

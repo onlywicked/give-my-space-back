@@ -1,0 +1,27 @@
+description: keeps target when the project changed recently, is in use, or tracks it in git
+roots: [code]
+files:
+  - path: code/recent/Cargo.toml
+    modified: 1d
+  - code/recent/target/a
+  - path: code/running/Cargo.toml
+    modified: 30d
+  - code/running/target/a
+  - path: code/committed/Cargo.toml
+    modified: 30d
+  - path: code/committed/target/a
+    modified: 30d
+git:
+  - repo: code/committed
+    track: [Cargo.toml, target/a]
+processes:
+  cwds: [code/running]
+expect:
+  found: []
+  kept:
+    - path: code/recent/target
+      reason: opened-within
+    - path: code/running/target
+      reason: in-use
+    - path: code/committed/target
+      reason: git-tracked

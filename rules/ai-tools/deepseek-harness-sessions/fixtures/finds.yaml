@@ -1,0 +1,9 @@
+description: finds one from two months ago and leaves one from this week
+files:
+  - path: .dsh/sessions/a.jsonl
+    size: 1MB
+    modified: 60d
+  - path: .dsh/sessions/b.jsonl
+    modified: 2d
+expect:
+  found: [.dsh/sessions/a.jsonl]

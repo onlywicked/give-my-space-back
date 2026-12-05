@@ -1,0 +1,8 @@
+id: maintenance.iphone.backups
+name: "iPhone and iPad backups"
+version: 2
+category: system
+description: "Backups Finder made of your iPhone or iPad. Shown for size only: delete old ones in Finder by selecting the device, then Manage Backups."
+safety: manual
+find:
+  paths: ["~/Library/Application Support/MobileSync/Backup/*"]

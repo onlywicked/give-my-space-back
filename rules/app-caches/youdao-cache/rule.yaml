@@ -1,0 +1,11 @@
+id: caches.youdao.cache
+name: "Youdao Dictionary cache"
+version: 1
+category: app-caches
+description: "Files Youdao Dictionary kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.youdao.YoudaoDict"
+keep-if:
+  - app-running: com.youdao.YoudaoDict

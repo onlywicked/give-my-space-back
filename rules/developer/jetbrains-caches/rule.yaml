@@ -1,0 +1,10 @@
+id: caches.jetbrains.caches
+name: "JetBrains IDE caches"
+version: 2
+category: developer
+description: "Indexes and caches of IntelliJ, PyCharm, WebStorm and other JetBrains IDEs. The IDE indexes again on next open."
+safety: safe
+rebuild: "Open the project in the IDE"
+find:
+  paths:
+    - "~/Library/Caches/JetBrains/*"

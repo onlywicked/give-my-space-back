@@ -1,0 +1,4 @@
+path: ~/.local/share
+title: "Tools’ data"
+note: "Data command line tools keep, like installed versions and history."
+removal: app-reset

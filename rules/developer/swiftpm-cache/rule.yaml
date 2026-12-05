@@ -1,0 +1,10 @@
+id: caches.swiftpm.cache
+name: "Swift package downloads"
+version: 2
+category: developer
+description: "Swift packages Xcode and swift build downloaded. They are downloaded again when a project resolves its packages."
+safety: safe
+rebuild: "swift package resolve"
+find:
+  paths:
+    - "~/Library/Caches/org.swift.swiftpm"

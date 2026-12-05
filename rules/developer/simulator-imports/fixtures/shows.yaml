@@ -1,0 +1,10 @@
+description: shows runtime downloads waiting to be added, for size only
+files:
+  - path: "/Library/Developer/CoreSimulator/Images/Inbox/r.dmg"
+    size: 1MB
+  - "/Library/Developer/CoreSimulator/Images/images.plist"
+expect:
+  found: []
+  kept:
+    - path: "/Library/Developer/CoreSimulator/Images/Inbox"
+      reason: manual

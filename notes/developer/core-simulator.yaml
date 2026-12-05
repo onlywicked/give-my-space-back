@@ -1,0 +1,5 @@
+path: ~/Library/Developer/CoreSimulator
+title: "Simulators"
+note: "Simulated iPhones, iPads and watches with their apps and data."
+removal: managed
+manage: "xcrun simctl delete unavailable"

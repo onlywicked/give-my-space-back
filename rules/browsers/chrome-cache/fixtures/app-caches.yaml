@@ -1,0 +1,7 @@
+description: finds Library/Caches/com.google.Chrome
+files:
+  - path: "Library/Caches/com.google.Chrome/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/com.google.Chrome"

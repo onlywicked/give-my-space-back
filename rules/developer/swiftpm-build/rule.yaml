@@ -1,0 +1,16 @@
+id: dev.swiftpm.build
+name: Swift package build folder
+version: 1
+category: developer
+description: >-
+  Build products and fetched dependencies of a Swift package. swift build
+  creates them again.
+safety: safe
+rebuild: swift build
+find:
+  directory: .build
+  next-to-any: [Package.swift]
+keep-if:
+  - git-tracked
+  - in-use
+  - opened-within: 7d

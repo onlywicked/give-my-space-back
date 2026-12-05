@@ -1,0 +1,9 @@
+id: caches.npm.logs
+name: "npm logs"
+version: 1
+category: developer
+description: "Logs of past npm commands. npm only writes to them."
+safety: safe
+find:
+  paths:
+    - "~/.npm/_logs"

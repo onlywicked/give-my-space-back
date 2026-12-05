@@ -1,0 +1,4 @@
+path: ~/.cache/huggingface
+title: "Hugging Face downloads"
+note: "Models and datasets downloaded from Hugging Face. Your sign-in is kept here too."
+removal: rebuilt

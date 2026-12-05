@@ -1,0 +1,4 @@
+path: ~/.cache
+title: "Tools’ caches"
+note: "Files command line tools keep to run faster. Each tool makes its own again when needed."
+removal: rebuilt

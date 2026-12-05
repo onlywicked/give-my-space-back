@@ -1,0 +1,12 @@
+id: caches.tencent-video.cache
+name: "Tencent Video cache"
+version: 1
+category: app-caches
+description: "Files Tencent Video kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.tencent.live"
+keep-if:
+  - app-running: com.tencent.tenvideo
+  - app-running: com.tencent.live

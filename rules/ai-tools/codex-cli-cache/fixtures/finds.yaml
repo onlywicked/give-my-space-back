@@ -1,0 +1,13 @@
+description: finds the codex lists
+files:
+  - path: ".codex/cache/remote_plugin_catalog/data/f.bin"
+    size: 1MB
+  - path: ".codex/cache/codex_app_directory/data/f.bin"
+    size: 1MB
+  - path: ".codex/cache/codex_apps_tools/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - ".codex/cache/remote_plugin_catalog"
+    - ".codex/cache/codex_app_directory"
+    - ".codex/cache/codex_apps_tools"

@@ -1,0 +1,16 @@
+description: keeps an older build that the claude command still points to
+files:
+  - path: .local/share/claude/versions/2.1.300
+    modified: 30d
+  - path: .local/share/claude/versions/2.1.329
+    modified: 3d
+  - path: .local/share/claude/versions/2.1.332
+    modified: 1d
+symlinks:
+  - path: .local/bin/claude
+    target: .local/share/claude/versions/2.1.300
+expect:
+  found: []
+  kept:
+    - path: .local/share/claude/versions/2.1.300
+      reason: linked-from

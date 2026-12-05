@@ -1,0 +1,12 @@
+id: caches.battle-net.cache
+name: "Battle.net cache"
+version: 1
+category: app-caches
+description: "Files Battle.net kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/Battle.net/Cache"
+keep-if:
+  - app-running: net.battle.app
+  - app-running: net.battle.bootstrapper

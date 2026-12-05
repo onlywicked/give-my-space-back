@@ -1,0 +1,9 @@
+id: dev.simulator.devices
+name: "Simulator devices"
+version: 1
+category: developer
+description: "The iOS simulators Xcode made, with their apps and data. Shown for size only: remove ones you no longer use in Xcode, Window, Devices and Simulators."
+safety: manual
+manage: "xcrun simctl delete unavailable"
+find:
+  paths: ["~/Library/Developer/CoreSimulator/Devices"]

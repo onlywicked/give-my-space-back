@@ -1,0 +1,9 @@
+description: shows the copies kept on this Mac for size only
+files:
+  - path: "Library/Mobile Documents/com~apple~CloudDocs/report.pdf"
+    size: 1MB
+expect:
+  found: []
+  kept:
+    - path: "Library/Mobile Documents"
+      reason: manual

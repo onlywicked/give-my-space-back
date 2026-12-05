@@ -1,0 +1,6 @@
+description: leaves it to the leftovers rule once iFlow CLI is uninstalled
+files:
+  - path: ".iflow/settings.json"
+    modified: 120d
+expect:
+  found: []

@@ -1,0 +1,16 @@
+# Where to read updates for apps that do not name a feed themselves, by bundle id: a Sparkle appcast (.xml) or an
+# Electron updater's latest-mac.yml. Updates found here open the app, which installs them itself.
+version: 1
+feeds:
+  com.canva.affinity: https://things.seriflabs.com/affinity-update-mac-retail-studiopro
+  com.catforce.timemator.macos: https://timemator.com/assets/updates/appcast.xml
+  com.superhighfives.pika: https://superhighfives.com/releases/pika
+  ch.protonvpn.mac: https://protonvpn.com/download/macos/updates/v5/sparkle.xml
+  com.ameba.swiftbar: https://swiftbar.github.io/SwiftBar/appcast.xml
+  com.pilotmoon.scroll-reverser: https://softwareupdate.pilotmoon.com/update/scrollreverser/appcast.xml
+  info.marcel-dierkes.keepingyouawake: https://newmarcel.github.io/KeepingYouAwake/appcast.xml
+  com.linguee.deeplcopytranslator: https://appdownload.deepl.com/macos/appcast.xml
+  com.coteditor.coteditor: https://coteditor.com/appcast.xml
+  com.wiheads.paste-direct: https://hub.pasteapp.io/appcast/stable.xml
+  com.milanote.app: https://milanote-app-releases.s3.amazonaws.com/latest-mac.yml
+  im.manus.desktop: https://download.manus.im/latest-mac.yml

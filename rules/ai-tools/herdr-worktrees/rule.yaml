@@ -1,0 +1,17 @@
+id: ai.herdr.worktrees
+name: Herdr worktrees
+version: 2
+category: ai-tools
+description: >-
+  Worktrees Herdr created for agent sessions. Their branches stay in the
+  original project; only the extra working copy goes.
+safety: safe
+find:
+  paths: [~/.herdr/worktrees/*/*]
+keep-if:
+  - uncommitted-changes
+  - unique-commits
+  - worktree-locked
+  - submodules
+  - in-use
+  - opened-within: 24h

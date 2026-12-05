@@ -1,0 +1,11 @@
+id: caches.whatsapp.cache
+name: "WhatsApp cache"
+version: 1
+category: communication
+description: "Files WhatsApp kept to load faster. Chats stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/net.whatsapp.WhatsApp"
+keep-if:
+  - app-running: net.whatsapp.WhatsApp

@@ -1,0 +1,11 @@
+id: caches.arc.cache
+name: "Arc cache"
+version: 2
+category: browsers
+description: "Pages and images Arc saved to load sites faster. Your spaces, tabs and passwords stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/company.thebrowser.Browser"
+keep-if:
+  - app-running: company.thebrowser.Browser

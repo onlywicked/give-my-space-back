@@ -1,0 +1,17 @@
+id: ai.claude.worktrees
+name: Claude Code worktrees
+version: 2
+category: ai-tools
+description: >-
+  Worktrees Claude Code created inside your projects. Their branches stay in
+  the project; only the extra working copy goes.
+safety: safe
+find:
+  project-paths: [.claude/worktrees/*]
+keep-if:
+  - uncommitted-changes
+  - unique-commits
+  - worktree-locked
+  - submodules
+  - in-use
+  - opened-within: 24h

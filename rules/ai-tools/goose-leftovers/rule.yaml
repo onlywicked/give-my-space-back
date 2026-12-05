@@ -1,0 +1,12 @@
+id: ai.goose.leftovers
+name: "Goose leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads Goose left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.config/goose", "~/.local/share/goose"]
+  unless-installed:
+    apps: ["com.block.goose"]
+    commands: ["goose"]
+    paths: ["/Applications/Goose.app", "~/Applications/Goose.app"]

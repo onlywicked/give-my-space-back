@@ -1,0 +1,12 @@
+id: system.sparkle-update-leftovers
+name: "App update leftovers"
+version: 1
+category: system
+description: "Updates apps downloaded and unpacked with Sparkle, left behind once they were installed. Apps download an update again when one comes."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/*/org.sparkle-project.Sparkle"
+  older-than: 1d
+keep-if:
+  - owner-running

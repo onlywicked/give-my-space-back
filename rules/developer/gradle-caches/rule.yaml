@@ -1,0 +1,13 @@
+id: caches.gradle.caches
+name: Gradle caches
+version: 2
+category: developer
+description: >-
+  Downloaded dependencies and build caches shared by Gradle projects. Gradle
+  downloads what it needs again on the next build.
+safety: safe
+rebuild: the next Gradle build
+find:
+  paths: [~/.gradle/caches]
+keep-if:
+  - app-running: com.google.android.studio

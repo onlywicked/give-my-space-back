@@ -1,0 +1,9 @@
+id: caches.aws-cli.cache
+name: "AWS CLI cache"
+version: 1
+category: developer
+description: "Temporary sign-in answers the AWS CLI kept. It asks AWS again on the next command."
+safety: safe
+find:
+  paths:
+    - "~/.aws/cli/cache"

@@ -1,0 +1,7 @@
+description: leaves it while DimCode is still installed
+files:
+  - ".dimcode/data.bin"
+  - ".local/bin/dimcode"
+installed: [com.example.other]
+expect:
+  found: []

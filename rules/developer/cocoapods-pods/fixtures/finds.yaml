@@ -1,0 +1,14 @@
+description: finds Pods next to Podfile in a project idle for 30 days
+roots: [code]
+files:
+  - path: code/app/Podfile
+    modified: 30d
+  - path: code/app/Pods/cache/a.bin
+    size: 2MB
+  - path: code/plain/Pods/x
+git:
+  - repo: code/app
+    track: [Podfile]
+expect:
+  found:
+    - code/app/Pods

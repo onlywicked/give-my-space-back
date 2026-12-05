@@ -1,0 +1,6 @@
+description: leaves it to the leftovers rule once Codex is uninstalled
+files:
+  - path: ".codex/settings.json"
+    modified: 120d
+expect:
+  found: []

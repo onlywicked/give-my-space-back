@@ -1,0 +1,10 @@
+description: shows the runtimes macOS stores, for size only
+files:
+  - path: "/System/Library/AssetsV2/com_apple_MobileAsset_iOSSimulatorRuntime/abc.asset/AssetData/r.dmg"
+    size: 1MB
+  - "/System/Library/AssetsV2/com_apple_MobileAsset_Font/f.asset/x"
+expect:
+  found: []
+  kept:
+    - path: "/System/Library/AssetsV2/com_apple_MobileAsset_iOSSimulatorRuntime"
+      reason: manual

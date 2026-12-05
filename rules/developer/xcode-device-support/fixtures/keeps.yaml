@@ -1,0 +1,15 @@
+description: keeps it while the app is running
+files:
+  - path: "Library/Developer/Xcode/iOS DeviceSupport/item1/f.bin"
+    size: 1MB
+    modified: 60d
+  - path: "Library/Developer/Xcode/iOS DeviceSupport/item2/f.bin"
+    size: 1MB
+    modified: 1d
+processes:
+  apps: [com.apple.dt.Xcode]
+expect:
+  found: []
+  kept:
+    - path: "Library/Developer/Xcode/iOS DeviceSupport/item1"
+      reason: app-running

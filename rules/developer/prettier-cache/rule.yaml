@@ -1,0 +1,9 @@
+id: caches.prettier.cache
+name: "Prettier cache"
+version: 1
+category: developer
+description: "Results Prettier kept to skip files it already formatted. The next run checks every file once."
+safety: safe
+find:
+  paths:
+    - "~/.cache/prettier"

@@ -1,0 +1,13 @@
+id: ai.chrome-devtools-mcp.cache
+name: "Chrome DevTools MCP cache"
+version: 1
+category: ai-tools
+description: "Web cache of the Chrome the Chrome DevTools MCP server opens for AI tools. Sign-ins stay; the cache fills again."
+safety: safe
+find:
+  paths:
+    - "~/.cache/chrome-devtools-mcp/chrome-profile/Default/Cache"
+    - "~/.cache/chrome-devtools-mcp/chrome-profile/Default/Code Cache"
+    - "~/.cache/chrome-devtools-mcp/chrome-profile/Default/GPUCache"
+keep-if:
+  - running-from

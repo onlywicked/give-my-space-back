@@ -1,0 +1,11 @@
+description: keeps it while the app is running
+files:
+  - path: "Library/Application Support/Notion/Cache/data/f.bin"
+    size: 1MB
+processes:
+  apps: [notion.id]
+expect:
+  found: []
+  kept:
+    - path: "Library/Application Support/Notion/Cache"
+      reason: app-running

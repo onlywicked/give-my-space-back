@@ -1,0 +1,9 @@
+id: caches.containers.storage-temp
+name: "Container storage temporary files"
+version: 1
+category: developer
+description: "Temporary files Podman and Buildah left while pulling or building images."
+safety: safe
+find:
+  paths:
+    - "~/.local/share/containers/storage/tmp"

@@ -1,0 +1,7 @@
+description: finds the sketch cache
+files:
+  - path: "Library/Caches/com.bohemiancoding.sketch3/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/com.bohemiancoding.sketch3"

@@ -1,0 +1,8 @@
+description: finds one a week old or more and leaves one from today
+files:
+  - path: "/private/var/db/diagnostics/Persist/0000000000000a1b.tracev3"
+    size: 1MB
+    modified: 30d
+  - path: "/private/var/db/diagnostics/Persist/0000000000000a1b-new.tracev3"
+expect:
+  found: ["/private/var/db/diagnostics/Persist/0000000000000a1b.tracev3"]

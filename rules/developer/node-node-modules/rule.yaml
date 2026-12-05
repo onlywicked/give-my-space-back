@@ -1,0 +1,16 @@
+id: dev.node.node-modules
+name: node_modules folders
+version: 1
+category: developer
+description: >-
+  Packages installed for a JavaScript project. The project's package manager
+  installs them again from its lockfile.
+safety: safe
+rebuild: npm install, pnpm install or bun install
+find:
+  directory: node_modules
+  next-to-any: [package.json]
+keep-if:
+  - git-tracked
+  - in-use
+  - opened-within: 7d

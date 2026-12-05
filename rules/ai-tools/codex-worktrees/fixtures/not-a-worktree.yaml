@@ -1,0 +1,9 @@
+description: keeps a folder in the worktree location that is not a git worktree
+roots: [code]
+files:
+  - .codex/worktrees/a1/app/notes.txt
+expect:
+  found: []
+  kept:
+    - path: .codex/worktrees/a1/app
+      reason: uncommitted-changes

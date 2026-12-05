@@ -1,0 +1,13 @@
+id: dev.pytest.project-cache
+name: "pytest cache in projects"
+version: 1
+category: developer
+description: "Results pytest kept from the last run in this project. The next run writes it again."
+safety: safe
+find:
+  directory: .pytest_cache
+  next-to-any: [pyproject.toml, pytest.ini, setup.cfg, tox.ini]
+keep-if:
+  - git-tracked
+  - in-use
+  - opened-within: 7d

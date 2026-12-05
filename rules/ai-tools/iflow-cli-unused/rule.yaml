@@ -1,0 +1,13 @@
+id: ai.iflow-cli.unused
+name: "iFlow CLI, not used for 3 months"
+version: 1
+category: ai-tools
+description: "iFlow CLI is installed, but nothing in its chats and settings changed for 3 months. Shown for size only: uninstall it in Apps, Command Line Tools, and its chats and settings go with it."
+safety: manual
+manage: "Apps, Command Line Tools"
+find:
+  paths: ["~/.iflow"]
+  if-installed:
+    commands: ["iflow"]
+keep-if:
+  - opened-within: 90d

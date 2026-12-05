@@ -1,0 +1,20 @@
+description: keeps .ruff_cache when the project changed recently or git tracks it
+roots: [code]
+files:
+  - path: code/recent/pyproject.toml
+    modified: 1d
+  - code/recent/.ruff_cache/a
+  - path: code/committed/pyproject.toml
+    modified: 30d
+  - path: code/committed/.ruff_cache/a
+    modified: 30d
+git:
+  - repo: code/committed
+    track: [pyproject.toml, .ruff_cache/a]
+expect:
+  found: []
+  kept:
+    - path: code/recent/.ruff_cache
+      reason: opened-within
+    - path: code/committed/.ruff_cache
+      reason: git-tracked

@@ -1,0 +1,11 @@
+id: ai.qwenwork.leftovers
+name: "QwenWork leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads QwenWork left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.qwenworkcn"]
+  unless-installed:
+    apps: ["cn.qwenwork.desktop.mac", "com.todesktop.241012ess7yxs0e"]
+    paths: ["/Applications/QwenWork.app"]

@@ -1,0 +1,16 @@
+description: keeps an older build that the copilot command still points to
+files:
+  - path: .copilot/pkg/universal/1.0.0/index.js
+    modified: 30d
+  - path: .copilot/pkg/universal/1.1.0/index.js
+    modified: 3d
+  - path: .copilot/pkg/universal/1.2.0/index.js
+    modified: 1d
+symlinks:
+  - path: .local/bin/copilot
+    target: .copilot/pkg/universal/1.0.0/index.js
+expect:
+  found: []
+  kept:
+    - path: .copilot/pkg/universal/1.0.0
+      reason: linked-from

@@ -1,0 +1,11 @@
+description: keeps it while the app is running
+files:
+  - path: "Library/Caches/Firefox/Profiles/item1/cache2/data/f.bin"
+    size: 1MB
+processes:
+  apps: [org.mozilla.firefox]
+expect:
+  found: []
+  kept:
+    - path: "Library/Caches/Firefox"
+      reason: app-running

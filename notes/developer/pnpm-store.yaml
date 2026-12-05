@@ -1,0 +1,5 @@
+path: ~/Library/pnpm
+title: "pnpm packages"
+note: "Packages pnpm keeps once for all your projects. pnpm downloads them again when a project needs them."
+removal: managed
+manage: "pnpm store prune"

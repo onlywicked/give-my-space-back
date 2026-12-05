@@ -1,0 +1,10 @@
+description: finds the lM Studio cache
+files:
+  - path: "Library/Caches/com.lmstudio.lmstudio/data/f.bin"
+    size: 1MB
+  - path: "Library/Caches/ai.elementlabs.lmstudio/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/com.lmstudio.lmstudio"
+    - "Library/Caches/ai.elementlabs.lmstudio"

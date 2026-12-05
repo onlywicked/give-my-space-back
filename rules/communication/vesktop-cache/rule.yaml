@@ -1,0 +1,12 @@
+id: caches.vesktop.cache
+name: "Vesktop cache"
+version: 1
+category: communication
+description: "Files Vesktop kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/vesktop/sessionData/Cache"
+    - "~/Library/Application Support/vesktop/sessionData/Code Cache"
+keep-if:
+  - app-running: dev.vencord.vesktop

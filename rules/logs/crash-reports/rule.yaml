@@ -1,0 +1,10 @@
+id: maintenance.crash-reports
+name: "Old crash reports"
+version: 2
+category: logs
+description: "Reports apps wrote when they crashed, more than 30 days ago. They help only when reporting that crash."
+safety: safe
+find:
+  paths:
+    - "~/Library/Logs/DiagnosticReports/*"
+  older-than: 30d

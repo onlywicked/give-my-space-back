@@ -1,0 +1,17 @@
+id: caches.office.cache
+name: "Microsoft Office caches"
+version: 2
+category: app-caches
+description: "Caches and temporary files of Word, Excel, PowerPoint and Outlook. Your documents and mail are not touched."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.microsoft.Word"
+    - "~/Library/Caches/com.microsoft.Excel"
+    - "~/Library/Caches/com.microsoft.Powerpoint"
+    - "~/Library/Caches/com.microsoft.Outlook"
+    - "~/Library/Containers/com.microsoft.Word/Data/Library/Caches"
+    - "~/Library/Containers/com.microsoft.Excel/Data/Library/Caches"
+    - "~/Library/Containers/com.microsoft.Powerpoint/Data/Library/Caches"
+keep-if:
+  - app-running: com.microsoft.Word

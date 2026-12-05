@@ -1,0 +1,12 @@
+id: ai.claude-code.temporary
+name: "Claude Code temporary files"
+version: 1
+category: ai-tools
+description: "Shell snapshots, session environments and pasted text Claude Code kept while working, a week old or more. It makes new ones as it needs them."
+safety: safe
+find:
+  paths:
+    - "~/.claude/shell-snapshots/*"
+    - "~/.claude/session-env/*"
+    - "~/.claude/paste-cache/*"
+  older-than: 7d

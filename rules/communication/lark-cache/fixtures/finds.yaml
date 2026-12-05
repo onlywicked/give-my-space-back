@@ -1,0 +1,13 @@
+description: finds the lark and Feishu cache
+files:
+  - path: "Library/Caches/com.electron.lark/data/f.bin"
+    size: 1MB
+  - path: "Library/Caches/LarkShell/data/f.bin"
+    size: 1MB
+  - path: "Library/Containers/com.bytedance.macos.feishu/Data/Library/Caches/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/com.electron.lark"
+    - "Library/Caches/LarkShell"
+    - "Library/Containers/com.bytedance.macos.feishu/Data/Library/Caches"

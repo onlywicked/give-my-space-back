@@ -1,0 +1,11 @@
+id: caches.poetry.cache
+name: "Poetry cache"
+version: 2
+category: developer
+description: "Packages Poetry downloaded before. poetry install downloads them again."
+safety: safe
+rebuild: "poetry install"
+find:
+  paths:
+    - "~/Library/Caches/pypoetry/cache"
+    - "~/Library/Caches/pypoetry/artifacts"

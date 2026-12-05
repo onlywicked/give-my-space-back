@@ -1,0 +1,5 @@
+path: ~/.tart
+title: "Tart virtual machines"
+note: "macOS and Linux virtual machines Tart made, with their disks."
+removal: managed
+manage: "tart list"

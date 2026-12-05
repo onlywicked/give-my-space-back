@@ -1,0 +1,12 @@
+id: caches.spotify.cache
+name: "Spotify cache"
+version: 3
+category: app-caches
+description: "Songs Spotify saved while streaming. Downloaded playlists are kept elsewhere and stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.spotify.client"
+    - "~/Library/Application Support/Spotify/PersistentCache"
+keep-if:
+  - app-running: com.spotify.client

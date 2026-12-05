@@ -1,0 +1,12 @@
+id: ai.qoder.leftovers
+name: "Qoder leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads Qoder left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.qoder", "~/.qoder-cli", "~/.qoder-cn", "~/.qoderwork"]
+  unless-installed:
+    apps: ["com.qoder.app", "com.qoder.ide", "com.qoder.work", "com.qodercn.app"]
+    commands: ["qodercli", "qoder"]
+    paths: ["/Applications/Qoder.app"]

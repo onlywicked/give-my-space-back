@@ -1,0 +1,10 @@
+id: caches.maven.repository
+name: "Maven repository"
+version: 2
+category: developer
+description: "Libraries Maven downloaded for your Java projects. The next build downloads them again; anything you installed locally with mvn install is lost."
+safety: check-first
+rebuild: "mvn install"
+find:
+  paths:
+    - "~/.m2/repository"

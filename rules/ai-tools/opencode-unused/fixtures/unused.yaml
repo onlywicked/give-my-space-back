@@ -1,0 +1,11 @@
+description: shows OpenCode's data for size when it is installed and idle for 3 months
+files:
+  - path: ".local/share/opencode/settings.json"
+    size: 1MB
+    modified: 120d
+  - ".npm-global/bin/opencode"
+expect:
+  found: []
+  kept:
+    - path: ".local/share/opencode"
+      reason: manual

@@ -1,0 +1,9 @@
+id: caches.typescript.cache
+name: "TypeScript cache"
+version: 1
+category: developer
+description: "Type definitions the TypeScript language server downloaded for your editor. It downloads them again when needed."
+safety: safe
+find:
+  paths:
+    - "~/.cache/typescript"

@@ -1,0 +1,13 @@
+id: ai.goose.unused
+name: "Goose, not used for 3 months"
+version: 1
+category: ai-tools
+description: "Goose is installed, but nothing in its settings and sessions changed for 3 months. Shown for size only: uninstall it in Apps, Command Line Tools, and its settings and sessions go with it."
+safety: manual
+manage: "Apps, Command Line Tools"
+find:
+  paths: ["~/.config/goose"]
+  if-installed:
+    commands: ["goose"]
+keep-if:
+  - opened-within: 90d

@@ -1,0 +1,6 @@
+description: leaves one changed recently
+files:
+  - path: "Library/Logs/DiagnosticReports/item1/data/f.bin"
+    modified: 2d
+expect:
+  found: []

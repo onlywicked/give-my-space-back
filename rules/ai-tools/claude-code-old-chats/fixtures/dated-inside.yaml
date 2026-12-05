@@ -1,0 +1,15 @@
+description: dates each chat by the last timestamp inside it, not by when the file was last copied
+files:
+  - path: .claude/projects/-Users-me-code-app/old.jsonl
+    text: "{\"type\":\"user\",\"timestamp\":\"{ago:130d}\"}\n{\"type\":\"assistant\",\"timestamp\":\"{ago:120d}\"}\n"
+    modified: 1d
+  - path: .claude/projects/-Users-me-code-app/recent.jsonl
+    text: "{\"type\":\"user\",\"timestamp\":\"{ago:10d}\"}\n"
+    modified: 120d
+  - path: .claude/projects/-Users-me-code-app/old/subagents/agent-a1.jsonl
+    text: "{\"type\":\"user\",\"timestamp\":\"{ago:120d}\"}\n"
+    modified: 1d
+expect:
+  found:
+    - .claude/projects/-Users-me-code-app/old.jsonl
+    - .claude/projects/-Users-me-code-app/old/subagents/agent-a1.jsonl

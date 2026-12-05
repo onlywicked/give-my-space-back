@@ -1,0 +1,15 @@
+id: caches.conda.packages
+name: "Conda package cache"
+version: 3
+category: developer
+description: "Package archives Conda downloaded. Environments already installed keep working; conda install downloads them again."
+safety: safe
+rebuild: "conda install"
+find:
+  paths:
+    - "~/miniconda3/pkgs"
+    - "~/anaconda3/pkgs"
+    - "~/miniforge3/pkgs"
+    - "~/opt/miniconda3/pkgs"
+    - "~/opt/anaconda3/pkgs"
+    - "~/.conda/pkgs"

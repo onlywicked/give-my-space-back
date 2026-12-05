@@ -1,0 +1,9 @@
+id: ai.claude-code.file-history
+name: "Old Claude Code checkpoints"
+version: 1
+category: ai-tools
+description: "Copies of files Claude Code kept so it could rewind its edits, for chats untouched in a month. Those chats can no longer rewind; your files stay as they are."
+safety: check-first
+find:
+  paths: ["~/.claude/file-history/*"]
+  older-than: 30d

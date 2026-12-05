@@ -1,0 +1,10 @@
+description: says nothing while iFlow CLI was used in the last 3 months
+files:
+  - path: ".iflow/settings.json"
+    modified: 2d
+  - ".npm-global/bin/iflow"
+expect:
+  found: []
+  kept:
+    - path: ".iflow"
+      reason: opened-within

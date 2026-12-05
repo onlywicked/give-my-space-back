@@ -1,0 +1,4 @@
+path: ~/.swiftpm
+title: "Swift package caches"
+note: "Swift packages and their sources Swift Package Manager downloaded. It downloads them again when a project builds."
+removal: rebuilt

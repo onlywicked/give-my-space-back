@@ -1,0 +1,9 @@
+description: shows them for size only
+files:
+  - path: "/Users/Deleted Users/olduser.dmg"
+    size: 1MB
+expect:
+  found: []
+  kept:
+    - path: "/Users/Deleted Users"
+      reason: manual

@@ -1,0 +1,10 @@
+id: ai.copilot.index
+name: "GitHub Copilot project index"
+version: 1
+category: ai-tools
+description: "The index GitHub Copilot built of your projects to answer questions about them. It builds it again when you ask."
+safety: safe
+find:
+  paths:
+    - "~/.cache/github-copilot/project-context"
+    - "~/.cache/github-copilot/project-index"

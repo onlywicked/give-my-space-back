@@ -1,0 +1,5 @@
+description: finds nothing when every cached model was used recently
+files:
+  - .cache/huggingface/hub/models--org--name/blobs/a
+expect:
+  found: []

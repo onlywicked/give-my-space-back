@@ -1,0 +1,24 @@
+name: New rule idea
+description: An app or tool whose leftovers or caches should be cleanable
+labels: [rules, enhancement]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App or tool
+    validations:
+      required: true
+  - type: textarea
+    id: paths
+    attributes:
+      label: Paths
+      description: Where it keeps data, relative to your home folder.
+    validations:
+      required: true
+  - type: textarea
+    id: safe
+    attributes:
+      label: Why it is safe to remove
+      description: How the app rebuilds it, and when it must be kept.
+    validations:
+      required: true

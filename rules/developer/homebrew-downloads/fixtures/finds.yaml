@@ -1,0 +1,7 @@
+description: finds the homebrew downloads
+files:
+  - path: "Library/Caches/Homebrew/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/Homebrew"

@@ -1,0 +1,17 @@
+id: dev.xcode.device-support
+name: "Xcode device support"
+version: 2
+category: developer
+description: "Debug symbols Xcode copied from iPhones and iPads you connected. Xcode copies them again when you connect that device."
+safety: safe
+rebuild: "Connect the device in Xcode"
+find:
+  paths:
+    - "~/Library/Developer/Xcode/iOS DeviceSupport/*"
+    - "~/Library/Developer/Xcode/watchOS DeviceSupport/*"
+    - "~/Library/Developer/Xcode/tvOS DeviceSupport/*"
+    - "~/Library/Developer/Xcode/visionOS DeviceSupport/*"
+    - "~/Library/Developer/Xcode/macOS DeviceSupport/*"
+  keep-newest: 1
+keep-if:
+  - app-running: com.apple.dt.Xcode

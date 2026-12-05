@@ -1,0 +1,5 @@
+path: ~/.lmstudio/models
+title: "LM Studio models"
+note: "Language models LM Studio downloaded."
+removal: managed
+manage: "lms ls"

@@ -1,0 +1,21 @@
+id: caches.edge.cache
+name: "Microsoft Edge cache"
+version: 2
+category: browsers
+description: "Pages, scripts and GPU shaders Edge saved to load sites faster, in every profile. Your history, passwords and tabs stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.microsoft.edgemac"
+    - "~/Library/Application Support/Microsoft Edge/*/Cache"
+    - "~/Library/Application Support/Microsoft Edge/*/Code Cache"
+    - "~/Library/Application Support/Microsoft Edge/*/GPUCache"
+    - "~/Library/Application Support/Microsoft Edge/*/DawnCache"
+    - "~/Library/Application Support/Microsoft Edge/*/GrShaderCache"
+    - "~/Library/Application Support/Microsoft Edge/ShaderCache"
+    - "~/Library/Application Support/Microsoft Edge/GrShaderCache"
+    - "~/Library/Application Support/Microsoft Edge/GraphiteDawnCache"
+    - "~/Library/Application Support/Microsoft Edge/GPUPersistentCache"
+    - "~/Library/Application Support/Microsoft Edge/component_crx_cache"
+keep-if:
+  - app-running: com.microsoft.edgemac

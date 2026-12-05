@@ -1,0 +1,7 @@
+description: finds a macOS installer and leaves other apps
+files:
+  - path: "/Applications/Install macOS Tahoe.app/Contents/Info.plist"
+    size: 1MB
+  - "/Applications/Safari.app/Contents/Info.plist"
+expect:
+  found: ["/Applications/Install macOS Tahoe.app"]

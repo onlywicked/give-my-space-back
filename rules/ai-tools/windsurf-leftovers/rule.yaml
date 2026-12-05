@@ -1,0 +1,12 @@
+id: ai.windsurf.leftovers
+name: "Windsurf and Codeium leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads Windsurf and Codeium left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.codeium", "~/.windsurf"]
+  unless-installed:
+    apps: ["com.exafunction.windsurf"]
+    commands: ["windsurf"]
+    paths: ["/Applications/Windsurf.app", "~/Applications/Windsurf.app", "~/.vscode/extensions/codeium.codeium-*"]

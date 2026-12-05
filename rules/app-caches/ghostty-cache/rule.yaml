@@ -1,0 +1,11 @@
+id: caches.ghostty.cache
+name: "Ghostty cache"
+version: 1
+category: app-caches
+description: "Files Ghostty kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.mitchellh.ghostty"
+keep-if:
+  - app-running: com.mitchellh.ghostty

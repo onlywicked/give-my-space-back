@@ -1,0 +1,9 @@
+id: caches.ruff.cache
+name: "Ruff cache"
+version: 1
+category: developer
+description: "Results Ruff kept to skip unchanged files. The next run checks every file once."
+safety: safe
+find:
+  paths:
+    - "~/.cache/ruff"

@@ -1,0 +1,12 @@
+id: ai.cursor.leftovers
+name: "Cursor leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads Cursor left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.cursor", "~/.cursor-server"]
+  unless-installed:
+    apps: ["com.todesktop.230313mzl4w4u92"]
+    commands: ["cursor", "cursor-agent"]
+    paths: ["/Applications/Cursor.app", "~/Applications/Cursor.app"]

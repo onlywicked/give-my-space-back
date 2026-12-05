@@ -1,0 +1,10 @@
+id: ai.claude-code.orphaned-chats
+name: "Claude Code chats of deleted projects"
+version: 2
+category: ai-tools
+description: "Saved Claude Code conversations whose project folder no longer exists. They cannot be continued in that folder; the Trash keeps them until emptied."
+safety: check-first
+find:
+  paths: [~/.claude/projects/*/*.jsonl]
+  recorded-path-gone:
+    json-keys: [cwd]

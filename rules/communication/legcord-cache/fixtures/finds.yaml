@@ -1,0 +1,7 @@
+description: finds the legcord cache
+files:
+  - path: "Library/Caches/com.legcord.app/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/com.legcord.app"

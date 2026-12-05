@@ -1,0 +1,7 @@
+path: ~/Library/WebKit/*
+title: "App web data"
+note: "Web pages an app shows inside it, with their saved data and cookies."
+removal: app-reset
+owner: from-name
+named: "{name} web pages and their data"
+only-apps: true

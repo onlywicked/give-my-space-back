@@ -1,0 +1,11 @@
+description: keeps it while the app is running
+files:
+  - path: "Library/Caches/com.microsoft.Word/data/f.bin"
+    size: 1MB
+processes:
+  apps: [com.microsoft.Word]
+expect:
+  found: []
+  kept:
+    - path: "Library/Caches/com.microsoft.Word"
+      reason: app-running

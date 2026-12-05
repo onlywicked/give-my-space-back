@@ -1,0 +1,4 @@
+path: ~/.config
+title: "Tools’ settings"
+note: "Settings of command line tools. Removing a tool’s folder resets it."
+removal: app-reset

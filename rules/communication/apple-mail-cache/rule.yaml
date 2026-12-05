@@ -1,0 +1,11 @@
+id: caches.apple-mail.cache
+name: "Mail cache"
+version: 1
+category: communication
+description: "Files Mail kept to show messages faster. Your mail stays."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.apple.mail"
+keep-if:
+  - app-running: com.apple.mail

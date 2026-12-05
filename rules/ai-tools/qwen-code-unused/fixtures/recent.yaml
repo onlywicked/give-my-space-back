@@ -1,0 +1,10 @@
+description: says nothing while Qwen Code was used in the last 3 months
+files:
+  - path: ".qwen/settings.json"
+    modified: 2d
+  - ".npm-global/bin/qwen"
+expect:
+  found: []
+  kept:
+    - path: ".qwen"
+      reason: opened-within

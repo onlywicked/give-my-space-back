@@ -1,0 +1,17 @@
+description: shows each virtual machine but never offers to remove it
+files:
+  - path: "Library/Containers/com.utmapp.UTM/Data/Documents/ReactOS.utm/Data/disk.qcow2"
+    size: 1MB
+  - path: "Parallels/Windows 11.pvm/harddisk.hdd/data.hds"
+    size: 1MB
+  - path: ".tart/vms/sequoia/disk.img"
+    size: 1MB
+expect:
+  found: []
+  kept:
+    - path: "Library/Containers/com.utmapp.UTM/Data/Documents/ReactOS.utm"
+      reason: manual
+    - path: "Parallels/Windows 11.pvm"
+      reason: manual
+    - path: ".tart/vms/sequoia"
+      reason: manual

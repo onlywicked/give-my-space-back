@@ -1,0 +1,11 @@
+id: caches.podcasts.cache
+name: "Podcasts cache"
+version: 1
+category: app-caches
+description: "Artwork and lists Podcasts kept. Downloaded episodes stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.apple.podcasts"
+keep-if:
+  - app-running: com.apple.podcasts

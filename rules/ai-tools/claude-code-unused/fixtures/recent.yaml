@@ -1,0 +1,10 @@
+description: says nothing while Claude Code was used in the last 3 months
+files:
+  - path: ".claude/settings.json"
+    modified: 2d
+  - ".npm-global/bin/claude"
+expect:
+  found: []
+  kept:
+    - path: ".claude"
+      reason: opened-within

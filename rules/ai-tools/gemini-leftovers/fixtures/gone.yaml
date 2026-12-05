@@ -1,0 +1,7 @@
+description: finds what Gemini CLI and Antigravity left once it is gone
+files:
+  - path: ".gemini/data.bin"
+    size: 1MB
+installed: [com.example.other]
+expect:
+  found: [".gemini"]

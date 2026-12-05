@@ -1,0 +1,14 @@
+id: system.apple-sound-library
+name: "Apple sound library"
+version: 1
+category: system
+description: "Loops, instruments and sound effects GarageBand, Logic Pro, MainStage and Final Cut Pro downloaded for everyone on this Mac. Found only when none of those apps is installed; installing one downloads them again."
+safety: check-first
+admin: true
+find:
+  paths:
+    - "/Library/Application Support/GarageBand"
+    - "/Library/Application Support/Logic"
+    - "/Library/Audio/Apple Loops"
+  unless-installed:
+    apps: ["com.apple.garageband10", "com.apple.logic10", "com.apple.mainstage3", "com.apple.FinalCut"]

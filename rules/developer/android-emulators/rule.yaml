@@ -1,0 +1,8 @@
+id: dev.android.emulators
+name: "Android emulators"
+version: 1
+category: developer
+description: "Android emulators Android Studio made, with their data. Shown for size only: remove ones you no longer use in the Device Manager."
+safety: manual
+find:
+  paths: ["~/.android/avd/*.avd"]

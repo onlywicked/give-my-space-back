@@ -1,0 +1,16 @@
+description: finds coverage next to package.json in a project idle for 30 days, and nothing without the marker
+roots: [code]
+files:
+  - path: code/app/package.json
+    modified: 30d
+  - path: code/app/coverage/a.bin
+    size: 1MB
+    modified: 30d
+  - path: code/plain/coverage/x
+    modified: 30d
+git:
+  - repo: code/app
+    track: [package.json]
+expect:
+  found:
+    - code/app/coverage

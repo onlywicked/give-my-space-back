@@ -1,0 +1,10 @@
+id: maintenance.user-logs
+name: "Old app logs"
+version: 2
+category: logs
+description: "Log files apps wrote more than 30 days ago. Apps write new ones; they matter only when reporting a bug."
+safety: safe
+find:
+  paths:
+    - "~/Library/Logs/*"
+  older-than: 30d

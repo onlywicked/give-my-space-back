@@ -1,0 +1,6 @@
+description: leaves it while WorkBuddy is still installed
+files:
+  - ".workbuddy/data.bin"
+installed: [com.tencent.workbuddy.mac]
+expect:
+  found: []

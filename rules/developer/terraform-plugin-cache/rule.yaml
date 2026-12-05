@@ -1,0 +1,10 @@
+id: caches.terraform.plugin-cache
+name: "Terraform plugin cache"
+version: 1
+category: developer
+description: "Providers Terraform downloaded into its shared cache. terraform init downloads them again."
+safety: safe
+rebuild: "terraform init"
+find:
+  paths:
+    - "~/.terraform.d/plugin-cache"

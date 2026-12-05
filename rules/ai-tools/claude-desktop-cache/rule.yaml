@@ -1,0 +1,20 @@
+id: ai.claude-desktop.cache
+name: Claude app caches
+version: 2
+category: ai-tools
+description: >-
+  Web, code and GPU caches of the Claude desktop app, and crash reports it already sent. The app downloads what it
+  needs again.
+safety: safe
+find:
+  paths:
+    - ~/Library/Application Support/Claude/Cache
+    - ~/Library/Application Support/Claude/Code Cache
+    - ~/Library/Application Support/Claude/GPUCache
+    - ~/Library/Application Support/Claude/DawnGraphiteCache
+    - ~/Library/Application Support/Claude/DawnWebGPUCache
+    - ~/Library/Application Support/Claude/Shared Dictionary/cache
+    - ~/Library/Application Support/Claude/Crashpad/completed
+    - ~/Library/Caches/com.anthropic.claudefordesktop
+keep-if:
+  - app-running: com.anthropic.claudefordesktop

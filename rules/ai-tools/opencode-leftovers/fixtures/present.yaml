@@ -1,0 +1,7 @@
+description: leaves it while OpenCode is still installed
+files:
+  - ".local/share/opencode/data.bin"
+  - ".opencode/bin/opencode"
+installed: [com.example.other]
+expect:
+  found: []

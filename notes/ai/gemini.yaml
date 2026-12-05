@@ -1,0 +1,4 @@
+path: ~/.gemini
+title: "Gemini CLI data"
+note: "The Gemini command line tool’s settings and chats."
+removal: app-reset

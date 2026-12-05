@@ -1,0 +1,7 @@
+description: leaves it while Cline is still installed
+files:
+  - ".cline/data.bin"
+  - ".local/bin/cline"
+installed: [com.example.other]
+expect:
+  found: []

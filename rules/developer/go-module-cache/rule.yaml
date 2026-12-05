@@ -1,0 +1,10 @@
+id: caches.go.module-cache
+name: "Go module cache"
+version: 2
+category: developer
+description: "Modules Go downloaded. go build downloads them again; offline builds need them."
+safety: check-first
+rebuild: "go mod download"
+find:
+  paths:
+    - "~/go/pkg/mod/cache/download"

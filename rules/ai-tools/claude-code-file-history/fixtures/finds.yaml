@@ -1,0 +1,8 @@
+description: finds the checkpoints of a chat from two months ago and leaves today's
+files:
+  - path: .claude/file-history/70f3f8ef-1b48-4a3b-baa8-a4ba86086b12/a@v1
+    size: 1MB
+    modified: 60d
+  - path: .claude/file-history/82ab8720-dbf4-46b0-a9d6-2c58579a0c6e/b@v1
+expect:
+  found: [.claude/file-history/70f3f8ef-1b48-4a3b-baa8-a4ba86086b12]

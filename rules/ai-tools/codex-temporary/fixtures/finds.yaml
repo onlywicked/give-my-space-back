@@ -1,0 +1,7 @@
+description: finds a week-old shell snapshot and leaves today's
+files:
+  - path: .codex/shell_snapshots/01a2.sh
+    modified: 10d
+  - path: .codex/shell_snapshots/01a3.sh
+expect:
+  found: [.codex/shell_snapshots/01a2.sh]

@@ -1,0 +1,4 @@
+path: ~/Library/Developer/Xcode/DerivedData
+title: "Xcode build output"
+note: "Build output and indexes Xcode makes for each project. Xcode builds them again when you open the project."
+removal: rebuilt

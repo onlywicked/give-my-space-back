@@ -1,0 +1,5 @@
+path: /opt/homebrew
+title: "Homebrew packages"
+note: "Tools Homebrew installed and its old versions. brew cleanup removes what is no longer used."
+removal: managed
+manage: "brew cleanup"

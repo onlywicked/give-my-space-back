@@ -1,0 +1,10 @@
+id: caches.node-gyp.cache
+name: "node-gyp headers"
+version: 1
+category: developer
+description: "Node.js headers node-gyp downloaded to build native packages. It downloads them again for the next native build."
+safety: safe
+rebuild: "npm rebuild"
+find:
+  paths:
+    - "~/.cache/node-gyp"

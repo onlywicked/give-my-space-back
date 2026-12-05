@@ -1,0 +1,12 @@
+description: finds the data of a folder and of a workspace file that are gone
+files:
+  - path: "Library/Application Support/Code/User/workspaceStorage/a1/workspace.json"
+    text: "{\"folder\": \"file:///gmsb-no-such-folder/app\"}"
+  - path: "Library/Application Support/Code/User/workspaceStorage/a1/state.vscdb"
+    size: 1MB
+  - path: "Library/Application Support/Cursor/User/workspaceStorage/b2/workspace.json"
+    text: "{\"workspace\": \"file:///gmsb-no-such-folder/team.code-workspace\"}"
+expect:
+  found:
+    - "Library/Application Support/Code/User/workspaceStorage/a1"
+    - "Library/Application Support/Cursor/User/workspaceStorage/b2"

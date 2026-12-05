@@ -1,0 +1,5 @@
+path: ~/.rustup
+title: "Rust toolchains"
+note: "Rust compilers rustup installed. Projects can pin one of them."
+removal: managed
+manage: "rustup toolchain list"

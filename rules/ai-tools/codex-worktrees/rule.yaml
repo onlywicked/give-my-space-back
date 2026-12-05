@@ -1,0 +1,17 @@
+id: ai.codex.worktrees
+name: Codex worktrees
+version: 2
+category: ai-tools
+description: >-
+  Worktrees the Codex app created for its tasks. Their branches stay in the
+  original project; only the extra working copy goes.
+safety: safe
+find:
+  paths: [~/.codex/worktrees/*/*]
+keep-if:
+  - uncommitted-changes
+  - unique-commits
+  - worktree-locked
+  - submodules
+  - in-use
+  - opened-within: 24h

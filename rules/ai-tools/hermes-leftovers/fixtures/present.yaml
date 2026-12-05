@@ -1,0 +1,7 @@
+description: leaves it while Hermes Agent is still installed
+files:
+  - ".hermes/data.bin"
+  - ".local/bin/hermes"
+installed: [com.example.other]
+expect:
+  found: []

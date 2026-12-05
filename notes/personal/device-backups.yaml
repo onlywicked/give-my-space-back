@@ -1,0 +1,4 @@
+path: ~/Library/Application Support/MobileSync/Backup
+title: "iPhone and iPad backups"
+note: "Backups of your devices made by Finder. Remove old ones from Finder, where you can see whose they are."
+removal: personal

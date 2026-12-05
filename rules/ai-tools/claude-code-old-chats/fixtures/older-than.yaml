@@ -1,0 +1,8 @@
+description: finds chats untouched for 90 days, leaves recent ones
+files:
+  - path: .claude/projects/-Users-me-code-app/old.jsonl
+    modified: 120d
+  - path: .claude/projects/-Users-me-code-app/recent.jsonl
+    modified: 10d
+expect:
+  found: [.claude/projects/-Users-me-code-app/old.jsonl]

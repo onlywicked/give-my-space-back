@@ -1,0 +1,4 @@
+path: ~/.yarn
+title: "Yarn packages"
+note: "Packages Yarn downloaded. Yarn downloads them again when a project needs them."
+removal: rebuilt

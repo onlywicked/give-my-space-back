@@ -1,0 +1,11 @@
+id: caches.vlc.cache
+name: "VLC cache"
+version: 1
+category: app-caches
+description: "Files VLC kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/org.videolan.vlc"
+keep-if:
+  - app-running: org.videolan.vlc

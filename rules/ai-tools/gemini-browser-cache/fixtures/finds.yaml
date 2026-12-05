@@ -1,0 +1,13 @@
+description: finds the gemini browser cache
+files:
+  - path: ".gemini/antigravity-browser-profile/Default/Cache/data/f.bin"
+    size: 1MB
+  - path: ".gemini/antigravity-browser-profile/Default/Code Cache/data/f.bin"
+    size: 1MB
+  - path: ".gemini/antigravity-browser-profile/Default/GPUCache/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - ".gemini/antigravity-browser-profile/Default/Cache"
+    - ".gemini/antigravity-browser-profile/Default/Code Cache"
+    - ".gemini/antigravity-browser-profile/Default/GPUCache"

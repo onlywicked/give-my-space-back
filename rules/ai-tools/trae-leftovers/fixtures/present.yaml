@@ -1,0 +1,7 @@
+description: leaves it while Trae is still installed
+files:
+  - ".trae/data.bin"
+  - ".local/bin/trae"
+installed: [com.example.other]
+expect:
+  found: []

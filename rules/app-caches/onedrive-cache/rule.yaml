@@ -1,0 +1,11 @@
+id: caches.onedrive.cache
+name: "OneDrive cache"
+version: 1
+category: app-caches
+description: "Files the OneDrive app kept. Your files stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.microsoft.OneDrive"
+keep-if:
+  - app-running: com.microsoft.OneDrive

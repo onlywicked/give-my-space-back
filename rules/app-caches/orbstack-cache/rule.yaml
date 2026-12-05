@@ -1,0 +1,12 @@
+id: caches.orbstack.cache
+name: "OrbStack cache"
+version: 1
+category: app-caches
+description: "Files the OrbStack app kept. Containers and machines stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/io.orbstack"
+keep-if:
+  - app-running: dev.kdrag0n.MacVirt
+  - app-running: dev.kdrag0n.orbstack

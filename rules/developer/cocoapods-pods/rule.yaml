@@ -1,0 +1,16 @@
+id: dev.cocoapods.pods
+name: CocoaPods dependencies
+version: 1
+category: developer
+description: >-
+  Libraries installed by CocoaPods. pod install downloads them again from
+  the Podfile.lock. Kept when the project commits its Pods folder.
+safety: safe
+rebuild: pod install
+find:
+  directory: Pods
+  next-to-any: [Podfile]
+keep-if:
+  - git-tracked
+  - in-use
+  - opened-within: 7d

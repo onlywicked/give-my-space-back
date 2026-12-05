@@ -1,0 +1,14 @@
+id: ai.claude-code.old-chats
+name: Old Claude Code chats
+version: 2
+category: ai-tools
+description: >-
+  Saved Claude Code conversations and their subagents' transcripts, with nothing said in them for 90 days. They cannot be
+  rebuilt, so look before removing; the Trash keeps them until emptied.
+safety: check-first
+enabled: false
+find:
+  paths: [~/.claude/projects/*/*.jsonl, ~/.claude/projects/*/*/subagents/*.jsonl]
+  older-than: 90d
+  dated-by:
+    json-keys: [timestamp]

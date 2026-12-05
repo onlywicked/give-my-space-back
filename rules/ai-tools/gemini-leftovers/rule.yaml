@@ -1,0 +1,12 @@
+id: ai.gemini.leftovers
+name: "Gemini CLI and Antigravity leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads Gemini CLI and Antigravity left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.gemini", "~/.antigravity"]
+  unless-installed:
+    apps: ["com.google.antigravity"]
+    commands: ["gemini", "antigravity"]
+    paths: ["/Applications/Antigravity.app", "~/Applications/Antigravity.app"]

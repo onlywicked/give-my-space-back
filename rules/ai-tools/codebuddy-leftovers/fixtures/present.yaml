@@ -1,0 +1,7 @@
+description: leaves it while CodeBuddy is still installed
+files:
+  - ".codebuddy/data.bin"
+  - ".local/bin/codebuddy"
+installed: [com.example.other]
+expect:
+  found: []

@@ -1,0 +1,5 @@
+description: finds nothing when Codex keeps no saved chats at all, since nothing then proves a chat is gone
+files:
+  - .codex/generated_images/01a1fa8a-dbc2-7b42-b25a-d2a5f113da1a/ig_1.png
+expect:
+  found: []

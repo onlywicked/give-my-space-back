@@ -1,0 +1,382 @@
+# Where apps leave files, read by Apps when it uninstalls an app or clears its data.
+#
+# {id} is the app's bundle id and {name} its name; both are matched as written, never as a pattern. An entry names one
+# item with `item`, or any item in the folder whose name matches `pattern` (a regular expression). An entry that uses
+# {name} is skipped for names shorter than four letters, and what it finds is marked as found by name only.
+#
+# kind:   what the item is, shown beside it.
+# review: not ticked for you, because it may be the person's own data or shared with other apps.
+# shared: a group container the maker's other apps can use; always review.
+# finds / leaves: examples for an app with the id com.example.App named Example, checked by the tests like rule fixtures.
+
+version: 1
+
+# In ~/Library.
+home:
+  - folder: Application Support
+    item: "{id}"
+    kind: App data
+    review: true
+    finds: [Application Support/com.example.App]
+    leaves: [Application Support/com.example.App.helper]
+  - folder: Containers
+    item: "{id}"
+    kind: The app’s sandbox, with its data
+    review: true
+    finds: [Containers/com.example.App]
+  - folder: Application Scripts
+    item: "{id}"
+    kind: Scripts the app runs
+    finds: [Application Scripts/com.example.App]
+  - folder: Caches
+    item: "{id}"
+    kind: Cache, made again when needed
+    finds: [Caches/com.example.App]
+    leaves: [Caches/com.example.App.helper]
+  - folder: HTTPStorages
+    item: "{id}"
+    kind: Web data and sign-ins
+    finds: [HTTPStorages/com.example.App]
+  - folder: HTTPStorages
+    item: "{id}.binarycookies"
+    kind: Web data and sign-ins
+    finds: [HTTPStorages/com.example.App.binarycookies]
+  - folder: WebKit
+    item: "{id}"
+    kind: Web data and sign-ins
+    finds: [WebKit/com.example.App]
+  - folder: Logs
+    item: "{id}"
+    kind: Logs
+    finds: [Logs/com.example.App]
+  - folder: Cookies
+    item: "{id}.binarycookies"
+    kind: Web data and sign-ins
+    finds: [Cookies/com.example.App.binarycookies]
+  - folder: Saved Application State
+    item: "{id}.savedState"
+    kind: Open windows from last time
+    finds: [Saved Application State/com.example.App.savedState]
+  - folder: Preferences
+    item: "{id}.plist"
+    kind: Settings
+    finds: [Preferences/com.example.App.plist]
+  - folder: Application Support
+    item: "{name}"
+    kind: App data
+    review: true
+    finds: [Application Support/Example]
+  - folder: Caches
+    item: "{name}"
+    kind: Cache, made again when needed
+    review: true
+    finds: [Caches/Example]
+  - folder: Logs
+    item: "{name}"
+    kind: Logs
+    review: true
+    finds: [Logs/Example]
+  - folder: Preferences/ByHost
+    pattern: '^{id}\.[0-9A-Fa-f-]{8,}\.plist$'
+    kind: Settings for this Mac
+    finds: [Preferences/ByHost/com.example.App.0A1B2C3D-1111-2222-3333-444455556666.plist]
+    leaves: [Preferences/ByHost/com.example.App.helper.0A1B2C3D.plist]
+  - folder: Preferences
+    item: "group.{id}.plist"
+    kind: Settings
+    finds: [Preferences/group.com.example.App.plist]
+  - folder: SyncedPreferences
+    item: "{id}.plist"
+    kind: Settings synced with iCloud
+    finds: [SyncedPreferences/com.example.App.plist]
+  - folder: Autosave Information
+    item: "{id}"
+    kind: Unsaved documents
+    review: true
+    finds: [Autosave Information/com.example.App]
+  - folder: Application Scripts
+    item: "group.{id}"
+    kind: Scripts the app runs
+    review: true
+    finds: [Application Scripts/group.com.example.App]
+  - folder: Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments
+    pattern: '^{id}\.sfl[234]$'
+    kind: List of recent documents
+    finds: [Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.example.App.sfl3]
+  - folder: Logs/DiagnosticReports
+    pattern: '^{name}[-_][0-9]'
+    kind: Crash report
+    review: true
+    finds: [Logs/DiagnosticReports/Example-2026-11-01-101010.ips]
+    leaves: [Logs/DiagnosticReports/ExampleAgent-2026-11-01-101010.ips]
+  - folder: Group Containers
+    pattern: '^(group\.{id}|[A-Z0-9]{10}\.{id})$'
+    kind: Shared with the maker’s other apps
+    shared: true
+    finds: [Group Containers/ABCDE12345.com.example.App, Group Containers/group.com.example.App]
+    leaves: [Group Containers/abc.com.example.App]
+
+# In /Library, for everyone on this Mac: moved as root after one password prompt. Each folder must also be one the app
+# allows in code (PathSafety.appLeftoverFolders), or the file is refused when it is read.
+system:
+  - folder: LaunchDaemons
+    pattern: '^{id}(\..+)?\.plist$'
+    kind: Background service for everyone
+    finds: [LaunchDaemons/com.example.App.plist, LaunchDaemons/com.example.App.helper.plist]
+    leaves: [LaunchDaemons/com.example.Apple.plist]
+  - folder: LaunchAgents
+    pattern: '^{id}(\..+)?\.plist$'
+    kind: Starts for everyone at login
+    finds: [LaunchAgents/com.example.App.agent.plist]
+  - folder: PrivilegedHelperTools
+    pattern: '^{id}(\..+)?$'
+    kind: Helper that runs for everyone
+    finds: [PrivilegedHelperTools/com.example.App.helper]
+  - folder: Caches
+    item: "{id}"
+    kind: Cache, made again when needed
+    finds: [Caches/com.example.App]
+  - folder: Logs
+    item: "{id}"
+    kind: Logs
+    finds: [Logs/com.example.App]
+  - folder: Preferences
+    item: "{id}.plist"
+    kind: Settings
+    finds: [Preferences/com.example.App.plist]
+  - folder: Application Support
+    item: "{id}"
+    kind: App data
+    review: true
+    finds: [Application Support/com.example.App]
+  - folder: Application Support
+    item: "{name}"
+    kind: App data
+    review: true
+    finds: [Application Support/Example]
+  - folder: Logs
+    item: "{name}"
+    kind: Logs
+    review: true
+    finds: [Logs/Example]
+
+# Plug-ins an app installs outside its bundle, in ~/Library and /Library. Nothing ties them to the app by name, so they
+# are matched by the developer team that signed both.
+plug-ins:
+  - Audio/Plug-Ins/Components
+  - Audio/Plug-Ins/VST
+  - Audio/Plug-Ins/VST3
+  - Audio/Plug-Ins/HAL
+  - PreferencePanes
+  - Input Methods
+  - Screen Savers
+  - Internet Plug-Ins
+  - QuickLook
+  - ColorPickers
+  - Automator
+  - Dictionaries
+  - Services
+  - Spotlight
+  - Contextual Menu Items
+
+# Each browser's folder of profiles in ~/Library/Application Support, by bundle id: bookmarks, passwords, history and
+# extensions for every profile. Always review.
+browser-profiles:
+  com.google.Chrome: Google/Chrome
+  com.google.Chrome.canary: Google/Chrome Canary
+  com.brave.Browser: BraveSoftware/Brave-Browser
+  com.microsoft.edgemac: Microsoft Edge
+  company.thebrowser.Browser: Arc/User Data
+  com.vivaldi.Vivaldi: Vivaldi
+  org.chromium.Chromium: Chromium
+  org.mozilla.firefox: Firefox
+  app.zen-browser.zen: zen
+
+# Folders where browsers find the programs extensions talk to (native messaging hosts), in ~/Library/Application
+# Support. A host whose program is inside an app is that app's leftover.
+native-messaging:
+  - Google/Chrome/NativeMessagingHosts
+  - Google/Chrome Canary/NativeMessagingHosts
+  - Chromium/NativeMessagingHosts
+  - BraveSoftware/Brave-Browser/NativeMessagingHosts
+  - Microsoft Edge/NativeMessagingHosts
+  - Arc/User Data/NativeMessagingHosts
+  - Vivaldi/NativeMessagingHosts
+  - Mozilla/NativeMessagingHosts
+
+# Security and device management software removed only with its maker's own uninstaller: removing it directly can
+# leave it half installed or locked by macOS. By bundle id prefix, or by the app's name, ignoring case.
+vendor-uninstall:
+  ids:
+    - com.jamfsoftware.
+    - com.crowdstrike.
+    - com.sentinelone.
+    - com.sentinel-labs.
+    - com.paloaltonetworks.
+    - com.cisco.anyconnect
+    - com.cisco.secureclient
+    - com.malwarebytes.mbam
+    - com.bitdefender.antivirusformac
+    - com.intego.virusbarrier.
+    - com.intego.virusbarrier-
+    - com.intego.app.netbarrier
+    - com.kaspersky.kav
+    - com.symantec.nfm
+    - com.trendmicro.tmsm
+    - com.trendmicro.icore
+    - com.alibaba.security.
+    - com.microsoft.wdav
+    - com.microsoft.defender
+    - com.eset.
+    - com.adobe.gcclient
+  names:
+    - jamf self service
+    - cisco secure client
+    - cisco anyconnect
+    - adobe genuine service
+    - alibaba cloud security
+    - eset management agent
+    - eset remote administrator agent
+    - eset endpoint security
+    - eset endpoint antivirus
+    - microsoft defender
+
+# Crypto wallet extensions, whose keys may exist nowhere else: by Chrome Web Store id, and by Firefox add-on id.
+wallets:
+  chromium:
+    nkbihfbeogaeaoehlefnkodbefgpgknn: MetaMask
+    bfnaelmomeimhlpmgjnjophhpkkoljpa: Phantom
+    hnfanknocfeofbddgcijnmhnfnkdnaad: Coinbase Wallet
+    egjidjbpglichdcondbcbdnbeeppgdph: Trust Wallet
+    acmacodkjbdgmoleebolmdjonilkdbch: Rabby
+    dmkamcknogkgcdfhhbddcghachkejeap: Keplr
+  firefox:
+    webextension@metamask.io: MetaMask
+
+# Places some apps keep outside the usual folders, with names nothing else ties to the app: by bundle id. Each path
+# starts with ~/ and may use * within one folder level. Always review: settings, extensions and SDKs live here.
+apps:
+  - ids: [com.microsoft.VSCode]
+    kind: Settings and extensions
+    paths: ["~/Library/Application Support/Code", "~/.vscode"]
+    finds: ["Library/Application Support/Code", ".vscode"]
+    leaves: ["Library/Application Support/Code - Insiders"]
+  - ids: [com.microsoft.VSCodeInsiders]
+    kind: Settings and extensions
+    paths: ["~/Library/Application Support/Code - Insiders", "~/.vscode-insiders"]
+    finds: ["Library/Application Support/Code - Insiders", ".vscode-insiders"]
+    leaves: [".vscode"]
+  - ids: [com.vscodium]
+    kind: Settings and extensions
+    paths: ["~/Library/Application Support/VSCodium", "~/.vscode-oss"]
+    finds: ["Library/Application Support/VSCodium", ".vscode-oss"]
+  - ids: [com.docker.docker]
+    kind: Docker settings and sign-ins
+    paths: ["~/.docker"]
+    finds: [".docker"]
+  - ids: [com.google.android.studio]
+    kind: Android Studio settings, caches and SDK
+    paths:
+      - "~/Library/Application Support/Google/AndroidStudio*"
+      - "~/Library/Caches/Google/AndroidStudio*"
+      - "~/Library/Logs/Google/AndroidStudio*"
+      - "~/Library/Android/sdk"
+      - "~/.android"
+    finds: ["Library/Application Support/Google/AndroidStudio2025.1", "Library/Caches/Google/AndroidStudio2025.1", "Library/Android/sdk", ".android"]
+    leaves: ["Library/Application Support/Google/Chrome"]
+  - ids: [com.jetbrains.intellij]
+    kind: JetBrains settings, caches and logs
+    paths:
+      - "~/Library/Application Support/JetBrains/IntelliJIdea20*"
+      - "~/Library/Caches/JetBrains/IntelliJIdea20*"
+      - "~/Library/Logs/JetBrains/IntelliJIdea20*"
+    finds: ["Library/Application Support/JetBrains/IntelliJIdea2025.1", "Library/Caches/JetBrains/IntelliJIdea2025.1", "Library/Logs/JetBrains/IntelliJIdea2024.3"]
+    leaves: ["Library/Application Support/JetBrains/Toolbox"]
+  - ids: [com.jetbrains.intellij.ce]
+    kind: JetBrains settings, caches and logs
+    paths:
+      - "~/Library/Application Support/JetBrains/IdeaIC20*"
+      - "~/Library/Caches/JetBrains/IdeaIC20*"
+      - "~/Library/Logs/JetBrains/IdeaIC20*"
+    finds: ["Library/Application Support/JetBrains/IdeaIC2025.1", "Library/Caches/JetBrains/IdeaIC2025.1", "Library/Logs/JetBrains/IdeaIC2024.3"]
+    leaves: ["Library/Application Support/JetBrains/Toolbox"]
+  - ids: [com.jetbrains.pycharm]
+    kind: JetBrains settings, caches and logs
+    paths:
+      - "~/Library/Application Support/JetBrains/PyCharm20*"
+      - "~/Library/Caches/JetBrains/PyCharm20*"
+      - "~/Library/Logs/JetBrains/PyCharm20*"
+    finds: ["Library/Application Support/JetBrains/PyCharm2025.1", "Library/Caches/JetBrains/PyCharm2025.1", "Library/Logs/JetBrains/PyCharm2024.3"]
+    leaves: ["Library/Application Support/JetBrains/Toolbox"]
+  - ids: [com.jetbrains.pycharm.ce]
+    kind: JetBrains settings, caches and logs
+    paths:
+      - "~/Library/Application Support/JetBrains/PyCharmCE20*"
+      - "~/Library/Caches/JetBrains/PyCharmCE20*"
+      - "~/Library/Logs/JetBrains/PyCharmCE20*"
+    finds: ["Library/Application Support/JetBrains/PyCharmCE2025.1", "Library/Caches/JetBrains/PyCharmCE2025.1", "Library/Logs/JetBrains/PyCharmCE2024.3"]
+    leaves: ["Library/Application Support/JetBrains/Toolbox"]
+  - ids: [com.jetbrains.WebStorm]
+    kind: JetBrains settings, caches and logs
+    paths:
+      - "~/Library/Application Support/JetBrains/WebStorm20*"
+      - "~/Library/Caches/JetBrains/WebStorm20*"
+      - "~/Library/Logs/JetBrains/WebStorm20*"
+    finds: ["Library/Application Support/JetBrains/WebStorm2025.1", "Library/Caches/JetBrains/WebStorm2025.1", "Library/Logs/JetBrains/WebStorm2024.3"]
+    leaves: ["Library/Application Support/JetBrains/Toolbox"]
+  - ids: [com.jetbrains.goland]
+    kind: JetBrains settings, caches and logs
+    paths:
+      - "~/Library/Application Support/JetBrains/GoLand20*"
+      - "~/Library/Caches/JetBrains/GoLand20*"
+      - "~/Library/Logs/JetBrains/GoLand20*"
+    finds: ["Library/Application Support/JetBrains/GoLand2025.1", "Library/Caches/JetBrains/GoLand2025.1", "Library/Logs/JetBrains/GoLand2024.3"]
+    leaves: ["Library/Application Support/JetBrains/Toolbox"]
+  - ids: [com.jetbrains.datagrip]
+    kind: JetBrains settings, caches and logs
+    paths:
+      - "~/Library/Application Support/JetBrains/DataGrip20*"
+      - "~/Library/Caches/JetBrains/DataGrip20*"
+      - "~/Library/Logs/JetBrains/DataGrip20*"
+    finds: ["Library/Application Support/JetBrains/DataGrip2025.1", "Library/Caches/JetBrains/DataGrip2025.1", "Library/Logs/JetBrains/DataGrip2024.3"]
+    leaves: ["Library/Application Support/JetBrains/Toolbox"]
+  - ids: [com.jetbrains.rider]
+    kind: JetBrains settings, caches and logs
+    paths:
+      - "~/Library/Application Support/JetBrains/Rider20*"
+      - "~/Library/Caches/JetBrains/Rider20*"
+      - "~/Library/Logs/JetBrains/Rider20*"
+    finds: ["Library/Application Support/JetBrains/Rider2025.1", "Library/Caches/JetBrains/Rider2025.1", "Library/Logs/JetBrains/Rider2024.3"]
+    leaves: ["Library/Application Support/JetBrains/Toolbox"]
+  - ids: [com.jetbrains.CLion]
+    kind: JetBrains settings, caches and logs
+    paths:
+      - "~/Library/Application Support/JetBrains/CLion20*"
+      - "~/Library/Caches/JetBrains/CLion20*"
+      - "~/Library/Logs/JetBrains/CLion20*"
+    finds: ["Library/Application Support/JetBrains/CLion2025.1", "Library/Caches/JetBrains/CLion2025.1", "Library/Logs/JetBrains/CLion2024.3"]
+    leaves: ["Library/Application Support/JetBrains/Toolbox"]
+  - ids: [com.jetbrains.PhpStorm]
+    kind: JetBrains settings, caches and logs
+    paths:
+      - "~/Library/Application Support/JetBrains/PhpStorm20*"
+      - "~/Library/Caches/JetBrains/PhpStorm20*"
+      - "~/Library/Logs/JetBrains/PhpStorm20*"
+    finds: ["Library/Application Support/JetBrains/PhpStorm2025.1", "Library/Caches/JetBrains/PhpStorm2025.1", "Library/Logs/JetBrains/PhpStorm2024.3"]
+    leaves: ["Library/Application Support/JetBrains/Toolbox"]
+  - ids: [com.jetbrains.rubymine]
+    kind: JetBrains settings, caches and logs
+    paths:
+      - "~/Library/Application Support/JetBrains/RubyMine20*"
+      - "~/Library/Caches/JetBrains/RubyMine20*"
+      - "~/Library/Logs/JetBrains/RubyMine20*"
+    finds: ["Library/Application Support/JetBrains/RubyMine2025.1", "Library/Caches/JetBrains/RubyMine2025.1", "Library/Logs/JetBrains/RubyMine2024.3"]
+    leaves: ["Library/Application Support/JetBrains/Toolbox"]
+  - ids: [com.jetbrains.rustrover]
+    kind: JetBrains settings, caches and logs
+    paths:
+      - "~/Library/Application Support/JetBrains/RustRover20*"
+      - "~/Library/Caches/JetBrains/RustRover20*"
+      - "~/Library/Logs/JetBrains/RustRover20*"
+    finds: ["Library/Application Support/JetBrains/RustRover2025.1", "Library/Caches/JetBrains/RustRover2025.1", "Library/Logs/JetBrains/RustRover2024.3"]
+    leaves: ["Library/Application Support/JetBrains/Toolbox"]

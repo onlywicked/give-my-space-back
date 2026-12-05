@@ -1,0 +1,7 @@
+description: finds the conda package cache
+files:
+  - path: "miniconda3/pkgs/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "miniconda3/pkgs"

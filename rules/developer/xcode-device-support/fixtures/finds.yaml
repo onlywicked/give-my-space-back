@@ -1,0 +1,11 @@
+description: finds the xcode device support
+files:
+  - path: "Library/Developer/Xcode/iOS DeviceSupport/item1/f.bin"
+    size: 1MB
+    modified: 60d
+  - path: "Library/Developer/Xcode/iOS DeviceSupport/item2/f.bin"
+    size: 1MB
+    modified: 1d
+expect:
+  found:
+    - "Library/Developer/Xcode/iOS DeviceSupport/item1"

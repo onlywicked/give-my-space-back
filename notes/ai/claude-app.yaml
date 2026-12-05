@@ -1,0 +1,4 @@
+path: ~/Library/Application Support/Claude
+title: "Claude app data"
+note: "The Claude app’s settings, sign-in and the tools it installed."
+removal: app-reset

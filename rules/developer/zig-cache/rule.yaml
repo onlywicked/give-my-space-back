@@ -1,0 +1,10 @@
+id: caches.zig.cache
+name: "Zig cache"
+version: 1
+category: developer
+description: "Compiled code the Zig compiler kept. The next zig build compiles it again."
+safety: safe
+rebuild: "zig build"
+find:
+  paths:
+    - "~/.cache/zig"

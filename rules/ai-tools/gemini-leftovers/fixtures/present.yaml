@@ -1,0 +1,7 @@
+description: leaves it while Gemini CLI and Antigravity is still installed
+files:
+  - ".gemini/data.bin"
+  - ".npm-global/bin/gemini"
+installed: [com.example.other]
+expect:
+  found: []

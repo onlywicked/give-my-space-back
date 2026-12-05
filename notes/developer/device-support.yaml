@@ -1,0 +1,4 @@
+path: ~/Library/Developer/Xcode/iOS DeviceSupport
+title: "iPhone and iPad debug symbols"
+note: "Symbols Xcode copied from each device and iOS version you debugged. Xcode copies them again when you connect a device."
+removal: rebuilt

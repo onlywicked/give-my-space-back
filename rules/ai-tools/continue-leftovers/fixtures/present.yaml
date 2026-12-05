@@ -1,0 +1,7 @@
+description: leaves it while Continue is still installed
+files:
+  - ".continue/data.bin"
+  - ".vscode/extensions/continue.continue-1.0/package.json"
+installed: [com.example.other]
+expect:
+  found: []

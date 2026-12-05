@@ -1,0 +1,7 @@
+description: finds the tencent Video cache
+files:
+  - path: "Library/Caches/com.tencent.live/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/com.tencent.live"

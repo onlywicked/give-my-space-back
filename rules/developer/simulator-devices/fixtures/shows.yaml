@@ -1,0 +1,9 @@
+description: shows simulators but never offers to remove them
+files:
+  - path: "Library/Developer/CoreSimulator/Devices/ABC/data/x.bin"
+    size: 1MB
+expect:
+  found: []
+  kept:
+    - path: "Library/Developer/CoreSimulator/Devices"
+      reason: manual

@@ -1,0 +1,7 @@
+description: finds the Bun install cache
+files:
+  - path: .bun/install/cache/react@18.3.1/index.js
+    size: 1MB
+expect:
+  found:
+    - .bun/install/cache

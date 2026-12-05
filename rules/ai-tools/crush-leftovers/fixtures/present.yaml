@@ -1,0 +1,7 @@
+description: leaves it while Crush is still installed
+files:
+  - ".local/share/crush/data.bin"
+  - "bin/crush"
+installed: [com.example.other]
+expect:
+  found: []

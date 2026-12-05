@@ -1,0 +1,4 @@
+path: ~/.m2
+title: "Maven packages"
+note: "Java libraries Maven downloaded for your projects. A build downloads them again."
+removal: rebuilt

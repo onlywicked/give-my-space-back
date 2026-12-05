@@ -1,0 +1,11 @@
+id: caches.deno.cache
+name: "Deno cache"
+version: 2
+category: developer
+description: "Modules Deno downloaded and compiled. Deno downloads them again."
+safety: safe
+rebuild: "deno cache"
+find:
+  paths:
+    - "~/Library/Caches/deno"
+    - "~/.cache/deno"

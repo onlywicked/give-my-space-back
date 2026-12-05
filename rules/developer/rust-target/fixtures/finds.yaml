@@ -1,0 +1,14 @@
+description: finds target next to Cargo.toml in a project idle for 30 days
+roots: [code]
+files:
+  - path: code/app/Cargo.toml
+    modified: 30d
+  - path: code/app/target/cache/a.bin
+    size: 2MB
+  - path: code/plain/target/x
+git:
+  - repo: code/app
+    track: [Cargo.toml]
+expect:
+  found:
+    - code/app/target

@@ -1,0 +1,5 @@
+path: ~/Library/Developer
+title: "Developer tools data"
+note: "Xcode, simulators and other Apple developer tools keep their data here."
+removal: managed
+manage: "Xcode, Settings, Components"

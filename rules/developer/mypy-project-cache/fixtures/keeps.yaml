@@ -1,0 +1,20 @@
+description: keeps .mypy_cache when the project changed recently or git tracks it
+roots: [code]
+files:
+  - path: code/recent/pyproject.toml
+    modified: 1d
+  - code/recent/.mypy_cache/a
+  - path: code/committed/pyproject.toml
+    modified: 30d
+  - path: code/committed/.mypy_cache/a
+    modified: 30d
+git:
+  - repo: code/committed
+    track: [pyproject.toml, .mypy_cache/a]
+expect:
+  found: []
+  kept:
+    - path: code/recent/.mypy_cache
+      reason: opened-within
+    - path: code/committed/.mypy_cache
+      reason: git-tracked

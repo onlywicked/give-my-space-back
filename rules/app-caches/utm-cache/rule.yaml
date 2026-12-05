@@ -1,0 +1,13 @@
+id: caches.utm.cache
+name: "UTM cache"
+version: 1
+category: app-caches
+description: "Files and temporary copies UTM kept. Virtual machines stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.utmapp.UTM"
+    - "~/Library/Containers/com.utmapp.UTM/Data/Library/Caches"
+    - "~/Library/Containers/com.utmapp.UTM/Data/tmp"
+keep-if:
+  - app-running: com.utmapp.UTM

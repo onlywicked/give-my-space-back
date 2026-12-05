@@ -1,0 +1,9 @@
+id: installers.macos-installers
+name: "macOS installers"
+version: 1
+category: installers
+description: "Full macOS installers in Applications. The Mac stays on the version it has."
+safety: check-first
+admin: true
+find:
+  paths: ["/Applications/Install macOS *.app"]

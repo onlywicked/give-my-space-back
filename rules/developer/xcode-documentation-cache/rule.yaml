@@ -1,0 +1,11 @@
+id: dev.xcode.documentation-cache
+name: "Xcode documentation cache"
+version: 1
+category: developer
+description: "Documentation Xcode downloaded. It downloads it again when you open the docs."
+safety: safe
+find:
+  paths:
+    - "~/Library/Developer/Xcode/DocumentationCache"
+keep-if:
+  - app-running: com.apple.dt.Xcode

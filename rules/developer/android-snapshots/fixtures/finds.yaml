@@ -1,0 +1,9 @@
+description: finds snapshots of emulators not used today
+files:
+  - path: ".android/avd/Pixel.avd/snapshots/default_boot/ram.bin"
+    size: 1MB
+    modified: 3d
+  - path: ".android/avd/Tablet.avd/snapshots/default_boot/ram.bin"
+    size: 1MB
+expect:
+  found: [".android/avd/Pixel.avd/snapshots"]

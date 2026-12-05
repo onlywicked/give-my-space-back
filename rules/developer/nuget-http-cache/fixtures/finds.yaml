@@ -1,0 +1,7 @@
+description: finds the nuGet download cache
+files:
+  - path: ".local/share/NuGet/http-cache/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - ".local/share/NuGet/http-cache"

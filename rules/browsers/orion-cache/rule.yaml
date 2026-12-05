@@ -1,0 +1,11 @@
+id: caches.orion.cache
+name: "Orion cache"
+version: 1
+category: browsers
+description: "Pages and images Orion kept to load sites faster. Sign-ins and history stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.kagi.kagimacOS"
+keep-if:
+  - app-running: com.kagi.kagimacOS

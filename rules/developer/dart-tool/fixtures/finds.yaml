@@ -1,0 +1,16 @@
+description: finds .dart_tool next to pubspec.yaml in a project idle for 30 days, and nothing without the marker
+roots: [code]
+files:
+  - path: code/app/pubspec.yaml
+    modified: 30d
+  - path: code/app/.dart_tool/a.bin
+    size: 1MB
+    modified: 30d
+  - path: code/plain/.dart_tool/x
+    modified: 30d
+git:
+  - repo: code/app
+    track: [pubspec.yaml]
+expect:
+  found:
+    - code/app/.dart_tool

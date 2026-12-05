@@ -1,0 +1,10 @@
+description: keeps them while Mail is running
+files:
+  - path: "Library/Containers/com.apple.mail/Data/Library/Mail Downloads/7A1B/report.pdf"
+processes:
+  apps: [com.apple.mail]
+expect:
+  found: []
+  kept:
+    - path: "Library/Containers/com.apple.mail/Data/Library/Mail Downloads/7A1B"
+      reason: app-running

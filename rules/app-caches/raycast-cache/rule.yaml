@@ -1,0 +1,11 @@
+id: caches.raycast.cache
+name: "Raycast cache"
+version: 2
+category: app-caches
+description: "Files Raycast saved to open faster. Your extensions and settings stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.raycast.macos"
+keep-if:
+  - app-running: com.raycast.macos

@@ -1,0 +1,4 @@
+path: ~/Library/Application Support/Slack
+title: "Slack data"
+note: "Slack’s sign-ins and the messages and files it keeps to show them fast."
+removal: app-reset

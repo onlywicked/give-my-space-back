@@ -1,0 +1,11 @@
+description: shows iFlow CLI's data for size when it is installed and idle for 3 months
+files:
+  - path: ".iflow/settings.json"
+    size: 1MB
+    modified: 120d
+  - ".npm-global/bin/iflow"
+expect:
+  found: []
+  kept:
+    - path: ".iflow"
+      reason: manual

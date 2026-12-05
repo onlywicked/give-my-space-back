@@ -1,0 +1,7 @@
+description: finds the window state of an app not opened in a month
+files:
+  - path: "Library/Saved Application State/com.example.old.savedState/windows.plist"
+    modified: 60d
+expect:
+  found:
+    - "Library/Saved Application State/com.example.old.savedState"

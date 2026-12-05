@@ -1,0 +1,10 @@
+id: caches.npm.prebuilds
+name: "npm prebuilt binaries"
+version: 1
+category: developer
+description: "Prebuilt native binaries npm packages downloaded. npm install downloads them again."
+safety: safe
+rebuild: "npm install"
+find:
+  paths:
+    - "~/.npm/_prebuilds"

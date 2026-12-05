@@ -1,0 +1,9 @@
+id: caches.turbo.cache
+name: "Turborepo cache"
+version: 1
+category: developer
+description: "Build outputs Turborepo kept on this Mac. The next build makes them again."
+safety: safe
+find:
+  paths:
+    - "~/.cache/turbo"

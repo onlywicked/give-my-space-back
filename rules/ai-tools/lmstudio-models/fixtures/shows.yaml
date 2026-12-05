@@ -1,0 +1,14 @@
+description: shows each model for size only, never for removal
+files:
+  - path: .lmstudio/models/lmstudio-community/old-model/model.gguf
+    size: 2MB
+    modified: 200d
+  - path: .lmstudio/models/lmstudio-community/new-model/model.gguf
+    size: 1MB
+expect:
+  found: []
+  kept:
+    - path: .lmstudio/models/lmstudio-community/new-model
+      reason: manual
+    - path: .lmstudio/models/lmstudio-community/old-model
+      reason: manual

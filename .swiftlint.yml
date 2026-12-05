@@ -1,0 +1,96 @@
+# Strict: every warning fails `swiftlint --strict`. Formatting is swift-format's job,
+# so rules that only restate layout are off here.
+strict: true
+included:
+  - Sources
+  - Tests
+  - Package.swift
+excluded:
+  - .build
+  - build
+
+disabled_rules:
+  - trailing_comma          # swift-format adds trailing commas to multi-line collections
+  - opening_brace           # swift-format
+  - vertical_whitespace     # swift-format (maximumBlankLines)
+  - todo                    # tracked in plans, not banned
+  - optional_data_string_conversion  # we decode encoder or process output, where replacing bad bytes is wanted
+
+opt_in_rules:
+  - array_init
+  - closure_end_indentation
+  - collection_alignment
+  - contains_over_filter_count
+  - contains_over_filter_is_empty
+  - contains_over_first_not_nil
+  - contains_over_range_nil_comparison
+  - discouraged_optional_boolean
+  - empty_collection_literal
+  - empty_count
+  - empty_string
+  - explicit_init
+  - fatal_error_message
+  - first_where
+  - flatmap_over_map_reduce
+  - force_unwrapping
+  - identical_operands
+  - implicitly_unwrapped_optional
+  - joined_default_parameter
+  - last_where
+  - legacy_multiple
+  - local_doc_comment
+  - lower_acl_than_parent
+  - modifier_order
+  - multiline_parameters
+  - operator_usage_whitespace
+  - overridden_super_call
+  - prefer_self_in_static_references
+  - prefer_self_type_over_type_of_self
+  - prefer_zero_over_explicit_init
+  - private_swiftui_state
+  - redundant_nil_coalescing
+  - redundant_type_annotation
+  - sorted_first_last
+  - static_operator
+  - toggle_bool
+  - unavailable_function
+  - unneeded_parentheses_in_closure_argument
+  - unowned_variable_capture
+  - vertical_parameter_alignment_on_call
+  - yoda_condition
+
+analyzer_rules:
+  - unused_declaration
+  - unused_import
+
+line_length:
+  warning: 140
+  ignores_comments: false
+  ignores_urls: true
+  # Copy is not split mid-sentence: a line holding only a string literal, or prose in a multiline string, may run long.
+  ignores_multiline_strings: true
+  excluded_lines_patterns:
+    - '^\s*([:?]\s*)?#?"[^\n]*"#?\)?,?$'
+file_length:
+  warning: 400
+type_body_length:
+  warning: 300
+function_body_length:
+  warning: 60
+cyclomatic_complexity:
+  warning: 12
+  ignores_case_statements: true
+nesting:
+  type_level: 2
+identifier_name:
+  min_length: 1
+  excluded: [id, x, y, i, j]
+large_tuple:
+  warning: 3
+
+custom_rules:
+  no_em_dash:
+    name: No em dash
+    regex: "—"
+    message: "Use a plain dash instead of an em dash."
+    severity: error

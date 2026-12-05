@@ -1,0 +1,9 @@
+description: finds the images of a chat that is gone, keeps those of a saved or archived chat
+files:
+  - .codex/generated_images/01a1fa8a-dbc2-7b42-b25a-d2a5f113da1a/ig_1.png
+  - .codex/generated_images/019fb9a6-80cb-7be0-aa7b-f30eedca9886/ig_1.png
+  - .codex/generated_images/01a02fa6-7db2-79c1-87ff-feff1eca92ab/ig_1.png
+  - .codex/sessions/2026/04/04/rollout-2026-04-04T04-03-50-019fb9a6-80cb-7be0-aa7b-f30eedca9886.jsonl.zst
+  - .codex/archived_sessions/rollout-2026-05-01T10-00-00-01a02fa6-7db2-79c1-87ff-feff1eca92ab.jsonl
+expect:
+  found: [.codex/generated_images/01a1fa8a-dbc2-7b42-b25a-d2a5f113da1a]

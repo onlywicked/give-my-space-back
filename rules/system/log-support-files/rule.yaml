@@ -1,0 +1,9 @@
+id: system.log-support-files
+name: "Log support files"
+version: 1
+category: system
+description: "Files macOS uses to show its logs with their messages. Shown for size only: macOS manages them and removes old ones itself."
+safety: manual
+find:
+  paths:
+    - "/private/var/db/uuidtext"

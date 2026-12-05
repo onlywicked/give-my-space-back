@@ -1,0 +1,7 @@
+description: leaves it while MiniMax is still installed
+files:
+  - ".minimax/data.bin"
+  - ".local/bin/minimax"
+installed: [com.example.other]
+expect:
+  found: []

@@ -1,0 +1,11 @@
+id: caches.yandex.cache
+name: "Yandex Browser cache"
+version: 1
+category: browsers
+description: "Pages and images Yandex Browser kept to load sites faster. Sign-ins and history stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.yandex.browser"
+keep-if:
+  - app-running: ru.yandex.desktop.yandex-browser

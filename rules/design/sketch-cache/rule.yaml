@@ -1,0 +1,11 @@
+id: caches.sketch.cache
+name: "Sketch cache"
+version: 1
+category: design
+description: "Previews and files Sketch kept. Your documents stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.bohemiancoding.sketch3"
+keep-if:
+  - app-running: com.bohemiancoding.sketch3

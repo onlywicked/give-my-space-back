@@ -1,0 +1,7 @@
+description: leaves it while Aider is still installed
+files:
+  - ".aider/data.bin"
+  - ".local/bin/aider"
+installed: [com.example.other]
+expect:
+  found: []

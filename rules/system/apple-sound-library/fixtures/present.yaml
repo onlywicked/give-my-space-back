@@ -1,0 +1,7 @@
+description: leaves it while Final Cut Pro is installed
+files:
+  - path: "/Library/Audio/Apple Loops/Apple/Final Cut Pro Sound Effects/c.caf"
+    size: 1MB
+installed: [com.apple.FinalCut]
+expect:
+  found: []

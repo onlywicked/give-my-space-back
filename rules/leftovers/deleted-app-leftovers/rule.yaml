@@ -1,0 +1,17 @@
+id: apps.deleted-app-leftovers
+name: "Leftovers of deleted apps"
+version: 2
+category: leftovers
+description: "Caches, settings and saved windows of apps that are no longer on this Mac, untouched for 30 days. Some may hold settings you want if you reinstall, so check what you remove."
+safety: check-first
+find:
+  paths:
+    - "~/Library/Caches/*"
+    - "~/Library/Application Support/*"
+    - "~/Library/Preferences/*.plist"
+    - "~/Library/Saved Application State/*.savedState"
+    - "~/Library/HTTPStorages/*"
+    - "~/Library/WebKit/*"
+    - "~/Library/Logs/*"
+  owner-not-installed: true
+  older-than: 30d

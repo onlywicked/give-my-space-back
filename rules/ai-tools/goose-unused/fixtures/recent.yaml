@@ -1,0 +1,10 @@
+description: says nothing while Goose was used in the last 3 months
+files:
+  - path: ".config/goose/settings.json"
+    modified: 2d
+  - ".npm-global/bin/goose"
+expect:
+  found: []
+  kept:
+    - path: ".config/goose"
+      reason: opened-within

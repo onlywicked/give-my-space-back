@@ -1,0 +1,7 @@
+description: finds the go module cache
+files:
+  - path: "go/pkg/mod/cache/download/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "go/pkg/mod/cache/download"

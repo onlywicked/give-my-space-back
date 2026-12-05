@@ -1,0 +1,4 @@
+path: ~/.pub-cache
+title: "Dart and Flutter packages"
+note: "Packages Dart and Flutter downloaded. flutter pub get downloads them again."
+removal: rebuilt

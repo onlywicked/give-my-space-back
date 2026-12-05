@@ -1,0 +1,8 @@
+description: finds the old Gradle versions
+files:
+  - path: ".gradle/wrapper/dists/gradle-item1/data/f.bin"
+    size: 1MB
+    modified: 120d
+expect:
+  found:
+    - ".gradle/wrapper/dists/gradle-item1"

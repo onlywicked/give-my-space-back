@@ -1,0 +1,12 @@
+id: ai.codebuddy.leftovers
+name: "CodeBuddy leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads CodeBuddy left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.codebuddy"]
+  unless-installed:
+    apps: ["com.tencent.codebuddy", "com.tencent.codebuddycn"]
+    commands: ["codebuddy"]
+    paths: ["/Applications/CodeBuddy.app", "/Applications/CodeBuddy CN.app"]

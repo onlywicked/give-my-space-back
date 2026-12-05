@@ -1,0 +1,9 @@
+id: system.media-analysis-cache
+name: "Photo analysis cache"
+version: 1
+category: system
+description: "What macOS worked out while looking at your photos and videos for Visual Look Up and search. Your photos stay; macOS looks at them again in the background."
+safety: safe
+find:
+  paths:
+    - "~/Library/Containers/com.apple.mediaanalysisd/Data/Library/Caches"

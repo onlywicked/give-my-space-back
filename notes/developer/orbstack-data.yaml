@@ -1,0 +1,5 @@
+path: ~/.orbstack
+title: "OrbStack data"
+note: "OrbStack’s settings and the disk with its machines, images and volumes."
+removal: managed
+manage: "orb list"

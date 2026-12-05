@@ -1,0 +1,9 @@
+id: caches.parcel.cache
+name: "Parcel cache"
+version: 1
+category: developer
+description: "Build results Parcel kept between builds. The next build makes them again."
+safety: safe
+find:
+  paths:
+    - "~/.parcel-cache"

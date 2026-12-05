@@ -1,0 +1,12 @@
+id: caches.playwright.browsers
+name: "Playwright browsers"
+version: 3
+category: developer
+description: "Browsers Playwright downloaded for tests. npx playwright install downloads them again."
+safety: check-first
+rebuild: "npx playwright install"
+find:
+  paths:
+    - "~/Library/Caches/ms-playwright"
+keep-if:
+  - running-from

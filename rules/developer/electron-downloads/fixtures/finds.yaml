@@ -1,0 +1,7 @@
+description: finds the electron downloads
+files:
+  - path: "Library/Caches/electron/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/electron"

@@ -1,0 +1,16 @@
+description: keeps a worktree with uncommitted work changed this week
+roots: [code]
+files:
+  - code/app/README.md
+git:
+  - repo: code/app
+    track: [README.md]
+    worktrees:
+      - path: .herdr/worktrees/app/busy
+        dirty: true
+        modified: 3d
+expect:
+  found: []
+  kept:
+    - path: .herdr/worktrees/app/busy
+      reason: opened-within

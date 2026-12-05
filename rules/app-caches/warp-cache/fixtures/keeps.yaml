@@ -1,0 +1,11 @@
+description: keeps it while the app is running
+files:
+  - path: "Library/Caches/dev.warp.Warp-Stable/data/f.bin"
+    size: 1MB
+processes:
+  apps: [dev.warp.Warp-Stable]
+expect:
+  found: []
+  kept:
+    - path: "Library/Caches/dev.warp.Warp-Stable"
+      reason: app-running

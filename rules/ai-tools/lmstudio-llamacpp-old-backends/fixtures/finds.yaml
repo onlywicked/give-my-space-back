@@ -1,0 +1,18 @@
+description: finds old engines and leaves the newest and the one LM Studio is set to use
+files:
+  - path: ".lmstudio/.internal/backend-preferences-v1.json"
+    text: "[{\"name\": \"llama.cpp-mac-arm64\", \"version\": \"1.0.0\"}]"
+  - path: ".lmstudio/extensions/backends/llama.cpp-mac-arm64-0.9.0/lib.dylib"
+    size: 1MB
+    modified: 90d
+  - path: ".lmstudio/extensions/backends/llama.cpp-mac-arm64-1.0.0/lib.dylib"
+    size: 1MB
+    modified: 60d
+  - path: ".lmstudio/extensions/backends/llama.cpp-mac-arm64-2.0.0/lib.dylib"
+    size: 1MB
+    modified: 1d
+  - path: ".lmstudio/extensions/backends/vendor/shared/lib.dylib"
+    size: 1MB
+    modified: 90d
+expect:
+  found: [".lmstudio/extensions/backends/llama.cpp-mac-arm64-0.9.0"]

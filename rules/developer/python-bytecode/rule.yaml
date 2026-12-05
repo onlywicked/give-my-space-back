@@ -1,0 +1,13 @@
+id: dev.python.bytecode
+name: "Python compiled files"
+version: 1
+category: developer
+description: "Compiled Python files kept next to the source. Python writes them again when it runs the code."
+safety: safe
+find:
+  directory: __pycache__
+  next-to-any: [pyproject.toml, setup.py, requirements.txt]
+keep-if:
+  - git-tracked
+  - in-use
+  - opened-within: 7d

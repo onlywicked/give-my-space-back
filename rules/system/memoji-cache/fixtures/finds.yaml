@@ -1,0 +1,13 @@
+description: finds the caches of the Memoji picker and editor, not other avatar parts
+files:
+  - path: "Library/Containers/com.apple.AvatarUI.AvatarPickerMemojiEditor/Data/Library/Caches/com.apple.AvatarKit/a.png"
+    size: 1MB
+  - path: "Library/Containers/com.apple.AvatarUI.AvatarPickerMemojiPicker/Data/Library/Caches/b.png"
+    size: 1MB
+  - path: "Library/Containers/com.apple.AvatarUI.AvatarPickerPosePicker/Data/Library/Caches/c.png"
+    size: 1MB
+  - path: "Library/Containers/com.apple.AvatarUI.AvatarPickerMemojiEditor/Data/Library/Preferences/p.plist"
+expect:
+  found:
+    - "Library/Containers/com.apple.AvatarUI.AvatarPickerMemojiEditor/Data/Library/Caches"
+    - "Library/Containers/com.apple.AvatarUI.AvatarPickerMemojiPicker/Data/Library/Caches"

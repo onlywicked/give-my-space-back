@@ -1,0 +1,17 @@
+description: finds update leftovers of apps that are not running, and leaves a running app's
+files:
+  - path: "Library/Caches/com.example.Old/org.sparkle-project.Sparkle/Installation/a.zip"
+    size: 1MB
+    modified: 5d
+  - path: "Library/Caches/com.example.Busy/org.sparkle-project.Sparkle/Installation/b.zip"
+    size: 1MB
+    modified: 5d
+  - path: "Library/Caches/com.example.Fresh/org.sparkle-project.Sparkle/Installation/c.zip"
+    size: 1MB
+processes:
+  apps: [com.example.Busy]
+expect:
+  found: ["Library/Caches/com.example.Old/org.sparkle-project.Sparkle"]
+  kept:
+    - path: "Library/Caches/com.example.Busy/org.sparkle-project.Sparkle"
+      reason: owner-running

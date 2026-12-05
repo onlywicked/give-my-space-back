@@ -1,0 +1,11 @@
+id: ai.amp.leftovers
+name: "Amp leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads Amp left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.config/amp", "~/.local/share/amp", "~/.cache/amp"]
+  unless-installed:
+    commands: ["amp"]
+    paths: ["~/.vscode/extensions/sourcegraph.amp-*"]

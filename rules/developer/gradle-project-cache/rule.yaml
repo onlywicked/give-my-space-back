@@ -1,0 +1,13 @@
+id: dev.gradle.project-cache
+name: "Gradle project cache"
+version: 1
+category: developer
+description: "Files Gradle keeps for this project between builds. The next build makes them again."
+safety: safe
+find:
+  directory: .gradle
+  next-to-any: [build.gradle, build.gradle.kts, settings.gradle, settings.gradle.kts]
+keep-if:
+  - git-tracked
+  - in-use
+  - opened-within: 7d

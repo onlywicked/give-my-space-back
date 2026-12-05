@@ -1,0 +1,10 @@
+description: says nothing while Gemini CLI was used in the last 3 months
+files:
+  - path: ".gemini/settings.json"
+    modified: 2d
+  - ".npm-global/bin/gemini"
+expect:
+  found: []
+  kept:
+    - path: ".gemini"
+      reason: opened-within

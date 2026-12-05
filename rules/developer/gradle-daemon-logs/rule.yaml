@@ -1,0 +1,10 @@
+id: caches.gradle.daemon-logs
+name: "Gradle daemon logs"
+version: 1
+category: developer
+description: "Logs of Gradle daemons that have stopped. A running daemon writes a log from today."
+safety: safe
+find:
+  paths:
+    - "~/.gradle/daemon/*/daemon-*.out.log"
+  older-than: 7d

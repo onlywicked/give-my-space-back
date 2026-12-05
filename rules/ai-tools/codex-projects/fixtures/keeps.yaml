@@ -1,0 +1,5 @@
+description: finds nothing when Codex's chat list cannot be read
+files:
+  - Documents/Codex/2026-01-02/old-chat/notes.md
+expect:
+  found: []

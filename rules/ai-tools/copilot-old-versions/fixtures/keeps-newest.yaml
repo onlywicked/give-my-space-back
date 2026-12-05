@@ -1,0 +1,11 @@
+description: finds old builds and leaves the two newest
+files:
+  - path: .copilot/pkg/universal/1.0.0/index.js
+    size: 1MB
+    modified: 30d
+  - path: .copilot/pkg/universal/1.1.0/index.js
+    modified: 3d
+  - path: .copilot/pkg/universal/1.2.0/index.js
+    modified: 1d
+expect:
+  found: [.copilot/pkg/universal/1.0.0]

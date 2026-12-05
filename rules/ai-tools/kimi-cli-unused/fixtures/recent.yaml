@@ -1,0 +1,10 @@
+description: says nothing while Kimi CLI was used in the last 3 months
+files:
+  - path: ".kimi/settings.json"
+    modified: 2d
+  - ".npm-global/bin/kimi"
+expect:
+  found: []
+  kept:
+    - path: ".kimi"
+      reason: opened-within

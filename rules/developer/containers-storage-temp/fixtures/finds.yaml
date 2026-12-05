@@ -1,0 +1,7 @@
+description: finds container storage temporary files
+files:
+  - path: ".local/share/containers/storage/tmp/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - ".local/share/containers/storage/tmp"

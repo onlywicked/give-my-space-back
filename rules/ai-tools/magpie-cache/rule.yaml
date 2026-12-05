@@ -1,0 +1,11 @@
+id: ai.magpie.cache
+name: "Magpie cache"
+version: 1
+category: ai-tools
+description: "Files the Magpie app kept. It makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.yetone.magpie"
+keep-if:
+  - app-running: com.yetone.magpie

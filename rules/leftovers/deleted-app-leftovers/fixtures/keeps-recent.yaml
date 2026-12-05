@@ -1,0 +1,7 @@
+description: leaves leftovers changed in the last 30 days, in case the app was just moved
+installed: [com.anthropic.claudefordesktop]
+files:
+  - path: Library/Caches/com.example.Gone/cache.db
+    modified: 3d
+expect:
+  found: []

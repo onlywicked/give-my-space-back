@@ -1,0 +1,14 @@
+id: ai.herdr.idle-worktrees
+name: "Idle Herdr worktrees"
+version: 1
+category: ai-tools
+description: "Worktrees Herdr created that still hold uncommitted changes but were not touched in two weeks. Their branches and commits stay in the project; the uncommitted changes go to the Trash with the working copy."
+safety: check-first
+find:
+  paths: [~/.herdr/worktrees/*/*]
+  only-uncommitted: true
+keep-if:
+  - worktree-locked
+  - submodules
+  - in-use
+  - opened-within: 14d

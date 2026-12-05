@@ -1,0 +1,20 @@
+description: keeps .parcel-cache when the project changed recently or git tracks it
+roots: [code]
+files:
+  - path: code/recent/package.json
+    modified: 1d
+  - code/recent/.parcel-cache/a
+  - path: code/committed/package.json
+    modified: 30d
+  - path: code/committed/.parcel-cache/a
+    modified: 30d
+git:
+  - repo: code/committed
+    track: [package.json, .parcel-cache/a]
+expect:
+  found: []
+  kept:
+    - path: code/recent/.parcel-cache
+      reason: opened-within
+    - path: code/committed/.parcel-cache
+      reason: git-tracked

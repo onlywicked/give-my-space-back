@@ -1,0 +1,12 @@
+id: ai.copilot.old-versions
+name: "Old GitHub Copilot CLI versions"
+version: 1
+category: ai-tools
+description: "Earlier builds kept after updates. The two newest stay, and so does the build the copilot command points to."
+safety: safe
+find:
+  paths: ["~/.copilot/pkg/universal/*"]
+  keep-newest: 2
+keep-if:
+  - linked-from: ~/.local/bin/copilot
+  - running-from

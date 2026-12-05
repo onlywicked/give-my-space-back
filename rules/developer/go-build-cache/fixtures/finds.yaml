@@ -1,0 +1,7 @@
+description: finds the go build cache
+files:
+  - path: "Library/Caches/go-build/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/go-build"

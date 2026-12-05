@@ -1,0 +1,5 @@
+path: ~/.pyenv
+title: "Python versions"
+note: "Every Python version installed with pyenv, with their packages."
+removal: managed
+manage: "pyenv versions"

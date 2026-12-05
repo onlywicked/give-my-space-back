@@ -1,0 +1,7 @@
+description: finds the steam caches
+files:
+  - path: "Library/Caches/Steam/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/Steam"

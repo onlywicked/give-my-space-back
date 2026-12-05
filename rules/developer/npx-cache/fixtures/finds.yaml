@@ -1,0 +1,15 @@
+description: finds each npx download and leaves the one a running program runs from
+files:
+  - path: ".npm/_npx/a1/node_modules/tool/index.js"
+    size: 1MB
+  - path: ".npm/_npx/b2/node_modules/server/index.js"
+    size: 1MB
+processes:
+  programs:
+    - ".npm/_npx/b2/node_modules/server/index.js"
+expect:
+  found:
+    - ".npm/_npx/a1"
+  kept:
+    - path: ".npm/_npx/b2"
+      reason: running-from

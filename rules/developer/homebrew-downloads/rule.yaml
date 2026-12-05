@@ -1,0 +1,10 @@
+id: caches.homebrew.downloads
+name: "Homebrew downloads"
+version: 2
+category: developer
+description: "Installers Homebrew downloaded. Installed tools keep working."
+safety: safe
+rebuild: "brew install"
+find:
+  paths:
+    - "~/Library/Caches/Homebrew"

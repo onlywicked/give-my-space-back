@@ -1,0 +1,5 @@
+path: ~/Pictures/Photos Library.photoslibrary
+title: "Photos library"
+note: "Every photo and video in Photos. Remove them in Photos, so iCloud and your other devices stay in step."
+removal: managed
+manage: "Photos"

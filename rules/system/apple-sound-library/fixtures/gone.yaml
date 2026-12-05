@@ -1,0 +1,10 @@
+description: finds the sound library when no app that uses it is installed
+files:
+  - path: "/Library/Application Support/GarageBand/Instrument Library/a.caf"
+    size: 1MB
+  - path: "/Library/Audio/Apple Loops/Apple/01 Hip Hop/b.caf"
+    size: 1MB
+  - "/Library/Audio/Plug-Ins/Components/Other.component/Info.plist"
+installed: [com.example.other]
+expect:
+  found: ["/Library/Application Support/GarageBand", "/Library/Audio/Apple Loops"]

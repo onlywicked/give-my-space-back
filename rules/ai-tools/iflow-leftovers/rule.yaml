@@ -1,0 +1,10 @@
+id: ai.iflow.leftovers
+name: "iFlow CLI leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads iFlow CLI left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.iflow"]
+  unless-installed:
+    commands: ["iflow"]

@@ -1,0 +1,10 @@
+id: caches.bundler.cache
+name: "Bundler cache"
+version: 1
+category: developer
+description: "Gems Bundler downloaded. bundle install downloads them again."
+safety: safe
+rebuild: "bundle install"
+find:
+  paths:
+    - "~/.bundle/cache"

@@ -1,0 +1,11 @@
+id: caches.tencent-meeting.cache
+name: "Tencent Meeting cache"
+version: 1
+category: communication
+description: "Files Tencent Meeting kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.tencent.meeting"
+keep-if:
+  - app-running: com.tencent.meeting

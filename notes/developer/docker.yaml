@@ -1,0 +1,5 @@
+path: ~/Library/Containers/com.docker.docker
+title: "Docker images and volumes"
+note: "Docker's virtual disk with your images, containers and volumes. Volumes can hold databases."
+removal: managed
+manage: "docker system df"

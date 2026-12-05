@@ -1,0 +1,13 @@
+id: ai.claude-code.old-versions
+name: Old Claude Code versions
+version: 2
+category: ai-tools
+description: >-
+  Earlier builds of Claude Code kept after updates. The two newest stay, and so
+  does the build the claude command points to.
+safety: safe
+find:
+  paths: [~/.local/share/claude/versions/*]
+  keep-newest: 2
+keep-if:
+  - linked-from: ~/.local/bin/claude

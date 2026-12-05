@@ -1,0 +1,12 @@
+id: ai.trae.leftovers
+name: "Trae leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads Trae left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.trae", "~/.trae-cn"]
+  unless-installed:
+    apps: ["com.trae.app", "cn.trae.app", "cn.trae.solo.app"]
+    commands: ["trae"]
+    paths: ["/Applications/Trae.app", "/Applications/Trae CN.app"]

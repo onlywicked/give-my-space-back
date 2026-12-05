@@ -1,0 +1,14 @@
+id: ai.gemini.browser-cache
+name: "Gemini browser cache"
+version: 1
+category: ai-tools
+description: "Web cache of the browser Antigravity and Gemini open to look at pages. Sign-ins stay; the cache fills again as it browses."
+safety: safe
+find:
+  paths:
+    - "~/.gemini/antigravity-browser-profile/Default/Cache"
+    - "~/.gemini/antigravity-browser-profile/Default/Code Cache"
+    - "~/.gemini/antigravity-browser-profile/Default/GPUCache"
+keep-if:
+  - app-running: com.google.antigravity
+  - app-running: com.google.Antigravity

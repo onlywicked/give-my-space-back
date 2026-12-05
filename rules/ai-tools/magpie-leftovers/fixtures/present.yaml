@@ -1,0 +1,7 @@
+description: leaves it while Magpie is still installed
+files:
+  - ".config/magpie/data.bin"
+  - ".local/bin/magpie"
+installed: [com.example.other]
+expect:
+  found: []

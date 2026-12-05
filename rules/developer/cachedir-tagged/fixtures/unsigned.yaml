@@ -1,0 +1,8 @@
+description: leaves a folder whose tag file lacks the signature
+roots: [code]
+files:
+  - path: code/app/cache/CACHEDIR.TAG
+    text: "just a file"
+    modified: 30d
+expect:
+  found: []

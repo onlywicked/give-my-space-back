@@ -1,0 +1,14 @@
+description: finds .next next to next.config.mjs in a project idle for 30 days
+roots: [code]
+files:
+  - path: code/app/next.config.mjs
+    modified: 30d
+  - path: code/app/.next/cache/a.bin
+    size: 2MB
+  - path: code/plain/.next/x
+git:
+  - repo: code/app
+    track: [next.config.mjs]
+expect:
+  found:
+    - code/app/.next

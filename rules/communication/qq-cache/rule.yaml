@@ -1,0 +1,11 @@
+id: caches.qq.cache
+name: "QQ cache"
+version: 1
+category: communication
+description: "Files QQ kept to load faster. Chats and received files stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.tencent.qq"
+keep-if:
+  - app-running: com.tencent.qq

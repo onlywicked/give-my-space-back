@@ -1,0 +1,10 @@
+description: finds system images no emulator's config names
+files:
+  - path: "Library/Android/sdk/system-images/android-35/google_apis_playstore/arm64-v8a/system.img"
+    size: 1MB
+  - path: "Library/Android/sdk/system-images/android-33/google_apis/arm64-v8a/system.img"
+    size: 1MB
+  - path: ".android/avd/Pixel.avd/config.ini"
+    text: "avd.ini.encoding=UTF-8\nimage.sysdir.1=system-images/android-35/google_apis_playstore/arm64-v8a/\n"
+expect:
+  found: ["Library/Android/sdk/system-images/android-33/google_apis/arm64-v8a"]

@@ -1,0 +1,11 @@
+description: keeps it while the app is running
+files:
+  - path: "Library/Caches/Zed/data/f.bin"
+    size: 1MB
+processes:
+  apps: [dev.zed.Zed]
+expect:
+  found: []
+  kept:
+    - path: "Library/Caches/Zed"
+      reason: app-running

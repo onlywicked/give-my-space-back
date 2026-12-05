@@ -1,0 +1,13 @@
+id: system.library-caches
+name: "Old shared cache files"
+version: 1
+category: system
+description: "Cache, temporary and log files left loose in the shared Caches folder, untouched for a week. Apps make them again."
+safety: safe
+admin: true
+find:
+  paths:
+    - "/Library/Caches/*.cache"
+    - "/Library/Caches/*.tmp"
+    - "/Library/Caches/*.log"
+  older-than: 7d

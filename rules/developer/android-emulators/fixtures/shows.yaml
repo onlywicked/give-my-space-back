@@ -1,0 +1,9 @@
+description: shows an emulator but never offers to remove it
+files:
+  - path: ".android/avd/Pixel_8.avd/userdata.img"
+    size: 1MB
+expect:
+  found: []
+  kept:
+    - path: ".android/avd/Pixel_8.avd"
+      reason: manual

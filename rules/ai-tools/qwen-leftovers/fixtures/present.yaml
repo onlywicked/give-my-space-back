@@ -1,0 +1,7 @@
+description: leaves it while Qwen Code is still installed
+files:
+  - ".qwen/data.bin"
+  - ".npm-global/bin/qwen"
+installed: [com.example.other]
+expect:
+  found: []

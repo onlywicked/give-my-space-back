@@ -1,0 +1,9 @@
+id: caches.eslint.cache
+name: "ESLint cache"
+version: 1
+category: developer
+description: "Results ESLint kept to skip unchanged files. The next run checks every file once."
+safety: safe
+find:
+  paths:
+    - "~/.cache/eslint"

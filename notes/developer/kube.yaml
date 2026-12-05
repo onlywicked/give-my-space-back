@@ -1,0 +1,4 @@
+path: ~/.kube
+title: "Kubernetes settings"
+note: "Clusters kubectl can reach, with their sign-ins, and its cache."
+removal: personal

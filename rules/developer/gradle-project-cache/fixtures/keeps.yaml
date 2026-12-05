@@ -1,0 +1,20 @@
+description: keeps .gradle when the project changed recently or git tracks it
+roots: [code]
+files:
+  - path: code/recent/build.gradle
+    modified: 1d
+  - code/recent/.gradle/a
+  - path: code/committed/build.gradle
+    modified: 30d
+  - path: code/committed/.gradle/a
+    modified: 30d
+git:
+  - repo: code/committed
+    track: [build.gradle, .gradle/a]
+expect:
+  found: []
+  kept:
+    - path: code/recent/.gradle
+      reason: opened-within
+    - path: code/committed/.gradle
+      reason: git-tracked

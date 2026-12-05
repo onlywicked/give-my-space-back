@@ -1,0 +1,8 @@
+description: finds the old installers in Downloads
+files:
+  - path: "Downloads/old1.dmg"
+    size: 1MB
+    modified: 120d
+expect:
+  found:
+    - "Downloads/old1.dmg"

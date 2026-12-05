@@ -1,0 +1,11 @@
+id: caches.cargo.registry
+name: "Cargo download cache"
+version: 2
+category: developer
+description: "Crate archives and sources Cargo downloaded. cargo build downloads them again when needed."
+safety: safe
+rebuild: "cargo build"
+find:
+  paths:
+    - "~/.cargo/registry/cache"
+    - "~/.cargo/registry/src"

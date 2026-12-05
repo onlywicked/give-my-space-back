@@ -1,0 +1,7 @@
+description: leaves it while Cursor is still installed
+files:
+  - ".cursor/data.bin"
+  - "Applications/Cursor.app/Contents/Info.plist"
+installed: [com.example.other]
+expect:
+  found: []

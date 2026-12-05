@@ -1,0 +1,10 @@
+id: caches.npm.cache
+name: "npm cache"
+version: 2
+category: developer
+description: "Packages npm downloaded before. npm install downloads them again when needed."
+safety: safe
+rebuild: "npm install"
+find:
+  paths:
+    - "~/.npm/_cacache"

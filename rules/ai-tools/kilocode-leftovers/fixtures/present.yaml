@@ -1,0 +1,7 @@
+description: leaves it while Kilo Code is still installed
+files:
+  - ".kilocode/data.bin"
+  - ".local/bin/kilocode"
+installed: [com.example.other]
+expect:
+  found: []

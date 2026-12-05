@@ -1,0 +1,4 @@
+path: ~/Library/Developer/XCTestDevices
+title: "Test simulators"
+note: "Simulators Xcode made to run tests in parallel. Xcode makes them again."
+removal: rebuilt

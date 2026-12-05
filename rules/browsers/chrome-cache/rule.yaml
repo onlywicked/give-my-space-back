@@ -1,0 +1,23 @@
+id: caches.chrome.cache
+name: "Chrome cache"
+version: 5
+category: browsers
+description: "Pages, scripts and GPU shaders Chrome saved to load sites faster, in every profile. Your history, passwords and tabs stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/Google/Chrome"
+    - "~/Library/Application Support/Google/Chrome/*/Cache"
+    - "~/Library/Application Support/Google/Chrome/*/Code Cache"
+    - "~/Library/Application Support/Google/Chrome/*/GPUCache"
+    - "~/Library/Application Support/Google/Chrome/*/DawnCache"
+    - "~/Library/Application Support/Google/Chrome/*/GrShaderCache"
+    - "~/Library/Application Support/Google/Chrome/ShaderCache"
+    - "~/Library/Application Support/Google/Chrome/GrShaderCache"
+    - "~/Library/Application Support/Google/Chrome/GraphiteDawnCache"
+    - "~/Library/Application Support/Google/Chrome/GPUPersistentCache"
+    - "~/Library/Application Support/Google/Chrome/component_crx_cache"
+    - "~/Library/Caches/com.google.Chrome"
+    - "~/Library/Application Support/Google/Chrome/Crashpad/completed"
+keep-if:
+  - app-running: com.google.Chrome

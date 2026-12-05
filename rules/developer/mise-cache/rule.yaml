@@ -1,0 +1,9 @@
+id: caches.mise.cache
+name: "mise cache"
+version: 1
+category: developer
+description: "Downloads and lookups mise kept. It fetches them again when needed."
+safety: safe
+find:
+  paths:
+    - "~/.cache/mise"

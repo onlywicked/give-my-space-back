@@ -1,0 +1,5 @@
+path: ~/OrbStack
+title: "OrbStack machines"
+note: "Files of the Linux machines and containers OrbStack runs."
+removal: managed
+manage: "orb list"

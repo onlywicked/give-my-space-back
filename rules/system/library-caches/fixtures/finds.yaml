@@ -1,0 +1,8 @@
+description: finds one a week old or more and leaves one from today
+files:
+  - path: "/Library/Caches/com.example.cache"
+    size: 1MB
+    modified: 30d
+  - path: "/Library/Caches/com.example-new.cache"
+expect:
+  found: ["/Library/Caches/com.example.cache"]

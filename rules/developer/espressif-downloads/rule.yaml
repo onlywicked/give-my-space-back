@@ -1,0 +1,9 @@
+id: caches.espressif.downloads
+name: "ESP-IDF downloads"
+version: 1
+category: developer
+description: "Tool archives the ESP-IDF installer downloaded. The installed tools do not use them."
+safety: safe
+find:
+  paths:
+    - "~/.espressif/dist"

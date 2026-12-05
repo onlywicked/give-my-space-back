@@ -1,0 +1,9 @@
+id: caches.rbenv.cache
+name: "rbenv downloads"
+version: 1
+category: developer
+description: "Ruby source archives ruby-build downloaded to install a version. It downloads them again for the next install."
+safety: safe
+find:
+  paths:
+    - "~/.rbenv/cache"

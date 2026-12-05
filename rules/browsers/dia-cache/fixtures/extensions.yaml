@@ -1,0 +1,7 @@
+description: finds Library/Application Support/Dia/User Data/extensions_crx_cache
+files:
+  - path: "Library/Application Support/Dia/User Data/extensions_crx_cache/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Application Support/Dia/User Data/extensions_crx_cache"

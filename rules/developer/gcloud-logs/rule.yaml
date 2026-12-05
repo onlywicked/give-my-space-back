@@ -1,0 +1,9 @@
+id: caches.gcloud.logs
+name: "Google Cloud CLI logs"
+version: 1
+category: developer
+description: "Logs of past gcloud commands. gcloud only writes to them."
+safety: safe
+find:
+  paths:
+    - "~/.config/gcloud/logs"

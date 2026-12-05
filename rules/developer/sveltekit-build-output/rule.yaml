@@ -1,0 +1,14 @@
+id: dev.sveltekit.build-output
+name: "SvelteKit build output"
+version: 1
+category: developer
+description: "Files SvelteKit generates while building. vite dev or vite build makes them again."
+safety: safe
+rebuild: "vite build"
+find:
+  directory: .svelte-kit
+  next-to-any: [svelte.config.js, svelte.config.ts]
+keep-if:
+  - git-tracked
+  - in-use
+  - opened-within: 7d

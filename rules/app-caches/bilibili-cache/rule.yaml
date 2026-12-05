@@ -1,0 +1,12 @@
+id: caches.bilibili.cache
+name: "bilibili cache"
+version: 1
+category: app-caches
+description: "Files bilibili kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.bilibili.bilibilimc"
+keep-if:
+  - app-running: com.bilibili.bilibiliPC
+  - app-running: com.bilibili.bilibilimc

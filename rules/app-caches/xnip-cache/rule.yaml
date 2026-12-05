@@ -1,0 +1,11 @@
+id: caches.xnip.cache
+name: "Xnip cache"
+version: 1
+category: app-caches
+description: "Files Xnip kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.xnip.xnip"
+keep-if:
+  - app-running: com.xnip.xnip

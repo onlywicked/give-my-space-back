@@ -1,0 +1,20 @@
+description: keeps .turbo when the project changed recently or git tracks it
+roots: [code]
+files:
+  - path: code/recent/turbo.json
+    modified: 1d
+  - code/recent/.turbo/a
+  - path: code/committed/turbo.json
+    modified: 30d
+  - path: code/committed/.turbo/a
+    modified: 30d
+git:
+  - repo: code/committed
+    track: [turbo.json, .turbo/a]
+expect:
+  found: []
+  kept:
+    - path: code/recent/.turbo
+      reason: opened-within
+    - path: code/committed/.turbo
+      reason: git-tracked

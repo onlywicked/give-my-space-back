@@ -1,0 +1,10 @@
+id: caches.pip.cache
+name: "pip cache"
+version: 2
+category: developer
+description: "Packages pip downloaded and built before. pip install gets them again when needed."
+safety: safe
+rebuild: "pip install"
+find:
+  paths:
+    - "~/Library/Caches/pip"

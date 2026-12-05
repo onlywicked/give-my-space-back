@@ -1,0 +1,16 @@
+description: finds .pytest_cache next to pyproject.toml in a project idle for 30 days, and nothing without the marker
+roots: [code]
+files:
+  - path: code/app/pyproject.toml
+    modified: 30d
+  - path: code/app/.pytest_cache/a.bin
+    size: 1MB
+    modified: 30d
+  - path: code/plain/.pytest_cache/x
+    modified: 30d
+git:
+  - repo: code/app
+    track: [pyproject.toml]
+expect:
+  found:
+    - code/app/.pytest_cache

@@ -1,0 +1,4 @@
+path: ~/.gradle
+title: "Gradle caches and wrappers"
+note: "Downloads and build caches for Gradle and Android projects."
+removal: rebuilt

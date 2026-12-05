@@ -1,0 +1,7 @@
+description: leaves it while Baidu Comate is still installed
+files:
+  - ".comate-engine/data.bin"
+  - ".vscode/extensions/baidu.comate-1.0.0/package.json"
+installed: [com.example.other]
+expect:
+  found: []

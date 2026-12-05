@@ -1,0 +1,12 @@
+id: caches.uv.cache
+name: "uv cache"
+version: 2
+category: developer
+description: "Python packages uv downloaded and built. uv downloads them again when needed."
+safety: safe
+rebuild: "uv sync"
+find:
+  paths:
+    - "~/.cache/uv"
+keep-if:
+  - running-from

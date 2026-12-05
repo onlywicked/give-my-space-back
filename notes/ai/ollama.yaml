@@ -1,0 +1,5 @@
+path: ~/.ollama/models
+title: "Ollama models"
+note: "Language models Ollama downloaded. Ollama can download them again, which takes a while for large ones."
+removal: managed
+manage: "ollama rm <model>"

@@ -1,0 +1,9 @@
+id: caches.rustup.downloads
+name: "Rustup downloads"
+version: 1
+category: developer
+description: "Archives rustup downloaded while installing toolchains. They are not used after the install."
+safety: safe
+find:
+  paths:
+    - "~/.rustup/downloads"

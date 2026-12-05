@@ -1,0 +1,10 @@
+description: finds logs over 100 MB and leaves smaller ones
+files:
+  - path: Library/Logs/Example/app.log
+    size: 120MB
+  - path: Library/Logs/Example/small.log
+    size: 1MB
+  - path: Library/Logs/big.txt
+    size: 120MB
+expect:
+  found: [Library/Logs/Example/app.log]

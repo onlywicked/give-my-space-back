@@ -1,0 +1,14 @@
+id: dev.dart.tool
+name: "Dart and Flutter build files"
+version: 1
+category: developer
+description: "Files dart and flutter generate for this project. flutter pub get makes them again."
+safety: safe
+rebuild: "flutter pub get"
+find:
+  directory: .dart_tool
+  next-to-any: [pubspec.yaml]
+keep-if:
+  - git-tracked
+  - in-use
+  - opened-within: 7d

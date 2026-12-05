@@ -1,0 +1,12 @@
+id: caches.zoom.cache
+name: "Zoom cache"
+version: 3
+category: communication
+description: "Files the Zoom app saved while running. Recordings and chats are not touched."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/us.zoom.xos"
+    - "~/Library/Application Support/zoom.us/AutoUpdater"
+keep-if:
+  - app-running: us.zoom.xos

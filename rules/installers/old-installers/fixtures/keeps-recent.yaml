@@ -1,0 +1,6 @@
+description: leaves one changed recently
+files:
+  - path: "Downloads/old1.dmg"
+    modified: 2d
+expect:
+  found: []

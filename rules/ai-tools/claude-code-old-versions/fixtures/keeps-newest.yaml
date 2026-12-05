@@ -1,0 +1,11 @@
+description: finds old builds and leaves the two newest
+files:
+  - path: .local/share/claude/versions/2.1.300
+    size: 1MB
+    modified: 30d
+  - path: .local/share/claude/versions/2.1.329
+    modified: 3d
+  - path: .local/share/claude/versions/2.1.332
+    modified: 1d
+expect:
+  found: [.local/share/claude/versions/2.1.300]

@@ -1,0 +1,16 @@
+description: finds .svelte-kit next to svelte.config.js in a project idle for 30 days, and nothing without the marker
+roots: [code]
+files:
+  - path: code/app/svelte.config.js
+    modified: 30d
+  - path: code/app/.svelte-kit/a.bin
+    size: 1MB
+    modified: 30d
+  - path: code/plain/.svelte-kit/x
+    modified: 30d
+git:
+  - repo: code/app
+    track: [svelte.config.js]
+expect:
+  found:
+    - code/app/.svelte-kit

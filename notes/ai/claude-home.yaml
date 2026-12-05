@@ -1,0 +1,4 @@
+path: ~/.claude
+title: "Claude Code data"
+note: "Claude Code’s settings, chats, plans and plug-ins."
+removal: app-reset

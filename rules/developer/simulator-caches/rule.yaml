@@ -1,0 +1,12 @@
+id: dev.simulator.caches
+name: "Simulator caches"
+version: 1
+category: developer
+description: "Caches the iOS Simulator keeps for its devices. They are made again when a simulator starts."
+safety: safe
+rebuild: "Start a simulator"
+find:
+  paths:
+    - "~/Library/Developer/CoreSimulator/Caches"
+keep-if:
+  - app-running: com.apple.iphonesimulator

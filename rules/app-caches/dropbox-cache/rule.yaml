@@ -1,0 +1,12 @@
+id: caches.dropbox.cache
+name: "Dropbox cache"
+version: 1
+category: app-caches
+description: "Files the Dropbox app kept, and copies of files it already synced. Your Dropbox files stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.getdropbox.dropbox"
+    - "~/Dropbox/.dropbox.cache"
+keep-if:
+  - app-running: com.getdropbox.dropbox

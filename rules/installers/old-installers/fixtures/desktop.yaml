@@ -1,0 +1,9 @@
+description: finds an old installer on the Desktop and leaves a week-old one
+files:
+  - path: Desktop/Tool.dmg
+    size: 1MB
+    modified: 20d
+  - path: Desktop/New.pkg
+    modified: 7d
+expect:
+  found: [Desktop/Tool.dmg]

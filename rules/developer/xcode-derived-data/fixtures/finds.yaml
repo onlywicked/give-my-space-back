@@ -1,0 +1,7 @@
+description: finds the xcode DerivedData
+files:
+  - path: "Library/Developer/Xcode/DerivedData/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Developer/Xcode/DerivedData"

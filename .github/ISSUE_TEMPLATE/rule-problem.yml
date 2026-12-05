@@ -1,0 +1,28 @@
+name: Rule problem
+description: A rule found, kept or removed the wrong thing
+labels: [rules, bug]
+body:
+  - type: input
+    id: rule
+    attributes:
+      label: Rule id
+      placeholder: dev.nextjs.build-output
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What was found or removed
+      description: The path and what it contained.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version

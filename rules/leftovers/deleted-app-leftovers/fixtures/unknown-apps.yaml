@@ -1,0 +1,6 @@
+description: finds nothing when the installed apps cannot be read
+files:
+  - path: Library/Caches/com.example.Gone/cache.db
+    modified: 60d
+expect:
+  found: []

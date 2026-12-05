@@ -1,0 +1,5 @@
+path: ~/Library/Caches/Homebrew
+title: "Homebrew downloads"
+note: "Installers Homebrew downloaded. brew cleanup removes old ones."
+removal: managed
+manage: "brew cleanup"

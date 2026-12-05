@@ -1,0 +1,12 @@
+id: ai.magpie.leftovers
+name: "Magpie leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads Magpie left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.config/magpie", "~/.cache/magpie"]
+  unless-installed:
+    apps: ["com.yetone.magpie"]
+    commands: ["magpie"]
+    paths: ["/Applications/Magpie.app"]

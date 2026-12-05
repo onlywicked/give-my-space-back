@@ -1,0 +1,11 @@
+description: finds old builds and leaves the two newest
+files:
+  - path: .local/share/cursor-agent/versions/1.0.0/index.js
+    size: 1MB
+    modified: 30d
+  - path: .local/share/cursor-agent/versions/1.1.0/index.js
+    modified: 3d
+  - path: .local/share/cursor-agent/versions/1.2.0/index.js
+    modified: 1d
+expect:
+  found: [.local/share/cursor-agent/versions/1.0.0]

@@ -1,0 +1,13 @@
+id: dev.tests.coverage
+name: "Test coverage reports"
+version: 1
+category: developer
+description: "Coverage reports a test run wrote. The next run with coverage writes them again."
+safety: safe
+find:
+  directory: coverage
+  next-to-any: [package.json, pyproject.toml, jest.config.js, vitest.config.ts]
+keep-if:
+  - git-tracked
+  - in-use
+  - opened-within: 7d

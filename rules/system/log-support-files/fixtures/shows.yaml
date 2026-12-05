@@ -1,0 +1,9 @@
+description: shows them for size only
+files:
+  - path: "/private/var/db/uuidtext/0A/x.bin"
+    size: 1MB
+expect:
+  found: []
+  kept:
+    - path: "/private/var/db/uuidtext"
+      reason: manual

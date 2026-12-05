@@ -1,0 +1,7 @@
+description: finds the vLC cache
+files:
+  - path: "Library/Caches/org.videolan.vlc/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - "Library/Caches/org.videolan.vlc"

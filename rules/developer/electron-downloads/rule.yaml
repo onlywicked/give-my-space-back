@@ -1,0 +1,9 @@
+id: caches.electron.downloads
+name: "Electron downloads"
+version: 2
+category: developer
+description: "Electron builds that development tools downloaded. They are downloaded again when a project needs one."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/electron"

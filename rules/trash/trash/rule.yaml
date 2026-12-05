@@ -1,0 +1,8 @@
+id: maintenance.trash
+name: "Trash"
+version: 2
+category: trash
+description: "Everything in the Trash. Items are deleted for good: they cannot be put back once the Trash is emptied."
+safety: check-first
+find:
+  paths: ["~/.Trash/*"]

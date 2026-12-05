@@ -1,0 +1,11 @@
+id: ai.lmstudio.leftovers
+name: "LM Studio leftovers"
+version: 1
+category: ai-tools
+description: "Settings, caches and downloads LM Studio left in your home folder after it was removed. Install it again and it starts fresh."
+safety: check-first
+find:
+  paths: ["~/.lmstudio", "~/.lmstudio-home-pointer", "~/.cache/lm-studio"]
+  unless-installed:
+    apps: ["ai.elementlabs.lmstudio"]
+    paths: ["/Applications/LM Studio.app", "~/Applications/LM Studio.app"]

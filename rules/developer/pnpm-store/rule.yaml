@@ -1,0 +1,11 @@
+id: caches.pnpm.store
+name: "pnpm store"
+version: 3
+category: developer
+description: "The pnpm package store. pnpm install downloads what a project needs again; projects keep working until then only if their node_modules stays."
+safety: check-first
+rebuild: "pnpm install"
+find:
+  paths:
+    - "~/Library/pnpm/store"
+    - "~/Library/Caches/pnpm"

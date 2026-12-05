@@ -1,0 +1,11 @@
+description: keeps it while the app is running
+files:
+  - path: "Library/Caches/com.docker.docker/data/f.bin"
+    size: 1MB
+processes:
+  apps: [com.docker.docker]
+expect:
+  found: []
+  kept:
+    - path: "Library/Caches/com.docker.docker"
+      reason: app-running

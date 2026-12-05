@@ -1,0 +1,7 @@
+description: finds the chats of a project folder that is gone
+files:
+  - path: .claude/projects/-gmsb-gone-app/a.jsonl
+    text: "{\"type\":\"summary\"}\n{\"cwd\":\"/gmsb-no-such-folder/app\",\"type\":\"user\"}\n"
+  - .claude/projects/-gmsb-gone-app/memory/MEMORY.md
+expect:
+  found: [.claude/projects/-gmsb-gone-app/a.jsonl]

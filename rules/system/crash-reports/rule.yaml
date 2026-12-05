@@ -1,0 +1,12 @@
+id: system.crash-reports
+name: "System crash and diagnostic reports"
+version: 1
+category: system
+description: "Reports macOS wrote when apps or the system crashed, hung or ran low on memory, a week old or more. New problems are still reported."
+safety: safe
+admin: true
+find:
+  paths:
+    - "/Library/Logs/DiagnosticReports/*"
+    - "/Library/Logs/DiagnosticReports/Retired/*"
+  older-than: 7d

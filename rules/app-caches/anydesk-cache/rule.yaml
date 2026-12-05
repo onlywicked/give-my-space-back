@@ -1,0 +1,11 @@
+id: caches.anydesk.cache
+name: "AnyDesk cache"
+version: 1
+category: app-caches
+description: "Files AnyDesk kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.philandro.anydesk"
+keep-if:
+  - app-running: com.philandro.anydesk

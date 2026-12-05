@@ -1,0 +1,9 @@
+id: caches.gem.specs
+name: "RubyGems index"
+version: 1
+category: developer
+description: "The list of gems RubyGems downloaded from rubygems.org. It downloads it again on the next install."
+safety: safe
+find:
+  paths:
+    - "~/.gem/specs"

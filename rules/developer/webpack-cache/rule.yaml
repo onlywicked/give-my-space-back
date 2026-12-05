@@ -1,0 +1,9 @@
+id: caches.webpack.cache
+name: "webpack cache"
+version: 1
+category: developer
+description: "Build results webpack kept between builds. The next build makes them again."
+safety: safe
+find:
+  paths:
+    - "~/.cache/webpack"

@@ -1,0 +1,13 @@
+id: caches.zed.cache
+name: "Zed caches"
+version: 3
+category: developer
+description: "Caches and downloaded language servers of the Zed editor. Zed downloads them again when needed."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/Zed"
+    - "~/Library/Application Support/Zed/node/cache"
+    - "~/Library/Logs/Zed"
+keep-if:
+  - app-running: dev.zed.Zed

@@ -1,0 +1,14 @@
+description: finds node_modules next to package.json in a project idle for 30 days
+roots: [code]
+files:
+  - path: code/app/package.json
+    modified: 30d
+  - path: code/app/node_modules/cache/a.bin
+    size: 2MB
+  - path: code/plain/node_modules/x
+git:
+  - repo: code/app
+    track: [package.json]
+expect:
+  found:
+    - code/app/node_modules

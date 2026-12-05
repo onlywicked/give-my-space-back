@@ -1,0 +1,14 @@
+id: dev.parcel.project-cache
+name: "Parcel cache in projects"
+version: 1
+category: developer
+description: "Build results Parcel kept for this project. The next build makes them again."
+safety: safe
+rebuild: "parcel build"
+find:
+  directory: .parcel-cache
+  next-to-any: [package.json]
+keep-if:
+  - git-tracked
+  - in-use
+  - opened-within: 7d

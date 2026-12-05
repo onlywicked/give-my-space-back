@@ -1,0 +1,7 @@
+description: finds what Kilo Code left once it is gone
+files:
+  - path: ".kilocode/data.bin"
+    size: 1MB
+installed: [com.example.other]
+expect:
+  found: [".kilocode"]

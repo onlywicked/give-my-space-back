@@ -1,0 +1,7 @@
+description: leaves it while iFlow CLI is still installed
+files:
+  - ".iflow/data.bin"
+  - ".local/bin/iflow"
+installed: [com.example.other]
+expect:
+  found: []

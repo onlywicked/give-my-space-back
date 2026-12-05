@@ -1,0 +1,10 @@
+id: caches.cargo.git
+name: "Cargo git downloads"
+version: 1
+category: developer
+description: "Git dependencies Cargo downloaded. cargo build downloads them again."
+safety: safe
+rebuild: "cargo build"
+find:
+  paths:
+    - "~/.cargo/git"

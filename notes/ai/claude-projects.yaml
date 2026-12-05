@@ -1,0 +1,4 @@
+path: ~/.claude/projects
+title: "Claude Code chats"
+note: "Your Claude Code conversations, one folder per project. They cannot be made again."
+removal: personal

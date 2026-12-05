@@ -1,0 +1,9 @@
+id: caches.nix.cache
+name: "Nix cache"
+version: 1
+category: developer
+description: "Lookups and downloads Nix kept. Nix fetches them again when needed."
+safety: safe
+find:
+  paths:
+    - "~/.cache/nix"

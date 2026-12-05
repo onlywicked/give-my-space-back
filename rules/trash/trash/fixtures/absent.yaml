@@ -1,0 +1,5 @@
+description: finds nothing when the Trash is empty
+files:
+  - Documents/notes.txt
+expect:
+  found: []

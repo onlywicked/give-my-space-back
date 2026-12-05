@@ -1,0 +1,7 @@
+description: finds the mise cache
+files:
+  - path: ".cache/mise/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - ".cache/mise"

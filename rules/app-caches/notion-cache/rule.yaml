@@ -1,0 +1,18 @@
+id: caches.notion.cache
+name: "Notion cache"
+version: 2
+category: app-caches
+description: "Web, code and GPU caches of the Notion app. Your pages are on Notion's servers and stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Application Support/Notion/Cache"
+    - "~/Library/Application Support/Notion/Code Cache"
+    - "~/Library/Application Support/Notion/GPUCache"
+    - "~/Library/Application Support/Notion/DawnGraphiteCache"
+    - "~/Library/Application Support/Notion/DawnWebGPUCache"
+    - "~/Library/Application Support/Notion/Shared Dictionary/cache"
+    - "~/Library/Caches/notion.id"
+keep-if:
+  - app-running: notion.id
+  - app-running: com.notion.id

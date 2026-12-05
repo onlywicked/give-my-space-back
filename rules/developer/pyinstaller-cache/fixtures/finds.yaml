@@ -1,0 +1,7 @@
+description: finds the pyinstaller cache
+files:
+  - path: "Library/Application Support/pyinstaller/bincache00_py312_64bit/x.dylib"
+    size: 1MB
+expect:
+  found:
+    - "Library/Application Support/pyinstaller"

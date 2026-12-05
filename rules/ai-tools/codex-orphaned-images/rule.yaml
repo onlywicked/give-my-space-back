@@ -1,0 +1,9 @@
+id: ai.codex.orphaned-images
+name: "Codex images of deleted chats"
+version: 1
+category: ai-tools
+description: "Images Codex made in chats that were deleted since. Each chat's images sit in a folder named after it; a folder is found only when no saved chat of that name is left. The Trash keeps them until emptied."
+safety: check-first
+find:
+  paths: [~/.codex/generated_images/*]
+  codex-chat-gone: true

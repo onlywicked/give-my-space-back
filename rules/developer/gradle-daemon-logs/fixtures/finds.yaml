@@ -1,0 +1,12 @@
+description: finds logs a week old or more and leaves today's
+files:
+  - path: ".gradle/daemon/8.10/daemon-4211.out.log"
+    size: 1MB
+    modified: 10d
+  - path: ".gradle/daemon/8.10/daemon-5170.out.log"
+    size: 1MB
+  - path: ".gradle/daemon/8.10/registry.bin"
+    modified: 10d
+expect:
+  found:
+    - ".gradle/daemon/8.10/daemon-4211.out.log"

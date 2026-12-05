@@ -1,0 +1,11 @@
+id: caches.final-cut.cache
+name: "Final Cut Pro cache"
+version: 1
+category: design
+description: "Files Final Cut Pro kept. Your libraries and media stay."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.apple.FinalCut"
+keep-if:
+  - app-running: com.apple.FinalCut

@@ -1,0 +1,9 @@
+id: ai.ollama.models
+name: "Ollama models"
+version: 1
+category: ai-tools
+description: "Models Ollama downloaded. Shown for size only: list them with ollama list and remove one with ollama rm and its name."
+safety: manual
+manage: "ollama list"
+find:
+  paths: ["~/.ollama/models"]

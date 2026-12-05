@@ -1,0 +1,5 @@
+path: /Applications
+title: "Apps installed for everyone"
+note: "Apps every account on this Mac can open. Remove one with Apps, which takes its leftovers too."
+removal: managed
+manage: "Use the Apps tab"

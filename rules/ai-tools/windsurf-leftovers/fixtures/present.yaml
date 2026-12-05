@@ -1,0 +1,7 @@
+description: leaves it while Windsurf and Codeium is still installed
+files:
+  - ".codeium/data.bin"
+  - ".vscode/extensions/codeium.codeium-1.2/package.json"
+installed: [com.example.other]
+expect:
+  found: []

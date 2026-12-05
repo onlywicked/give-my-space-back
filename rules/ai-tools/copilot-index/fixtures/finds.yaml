@@ -1,0 +1,10 @@
+description: finds the gitHub Copilot project index
+files:
+  - path: ".cache/github-copilot/project-context/data/f.bin"
+    size: 1MB
+  - path: ".cache/github-copilot/project-index/data/f.bin"
+    size: 1MB
+expect:
+  found:
+    - ".cache/github-copilot/project-context"
+    - ".cache/github-copilot/project-index"

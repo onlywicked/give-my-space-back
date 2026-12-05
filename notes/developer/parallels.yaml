@@ -1,0 +1,5 @@
+path: ~/Parallels
+title: "Parallels virtual machines"
+note: "Windows and other systems you run in Parallels Desktop, with all their files."
+removal: managed
+manage: "Parallels Desktop, Control Center"

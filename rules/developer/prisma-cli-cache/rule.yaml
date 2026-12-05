@@ -1,0 +1,9 @@
+id: caches.prisma.cli-cache
+name: "Prisma CLI cache"
+version: 1
+category: developer
+description: "Files the Prisma CLI downloaded. It downloads them again when needed."
+safety: safe
+find:
+  paths:
+    - "~/.cache/prisma"

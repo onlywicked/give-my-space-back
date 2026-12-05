@@ -1,0 +1,4 @@
+path: ~/Library/Application Support/Code
+title: "VS Code data"
+note: "Visual Studio Code’s settings, windows from last time, caches and extension data."
+removal: app-reset

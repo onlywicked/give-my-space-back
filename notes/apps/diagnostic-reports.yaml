@@ -1,0 +1,4 @@
+path: ~/Library/Logs/DiagnosticReports
+title: "Crash reports"
+note: "Reports macOS wrote when an app crashed or hung. Safe to remove; new ones are written as needed."
+removal: rebuilt

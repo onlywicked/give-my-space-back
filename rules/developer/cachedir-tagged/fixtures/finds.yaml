@@ -1,0 +1,17 @@
+description: finds a folder its tool marked as a cache, in a project idle for a month
+roots: [code]
+files:
+  - path: code/app/build.zig
+    modified: 30d
+  - path: code/app/.zig-cache/CACHEDIR.TAG
+    text: "Signature: 8a477f597d28d172789f06886806bc55\n# This file is a cache directory tag.\n"
+    modified: 30d
+  - path: code/app/.zig-cache/o/a.o
+    size: 1MB
+    modified: 30d
+git:
+  - repo: code/app
+    track: [build.zig]
+expect:
+  found:
+    - code/app/.zig-cache

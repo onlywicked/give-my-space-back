@@ -1,0 +1,16 @@
+description: keeps the cache of a project changed this week
+roots: [code]
+files:
+  - path: code/app/build.zig
+    modified: 2d
+  - path: code/app/.zig-cache/CACHEDIR.TAG
+    text: "Signature: 8a477f597d28d172789f06886806bc55\n"
+    modified: 2d
+git:
+  - repo: code/app
+    track: [build.zig]
+expect:
+  found: []
+  kept:
+    - path: code/app/.zig-cache
+      reason: opened-within

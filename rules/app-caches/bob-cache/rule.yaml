@@ -1,0 +1,12 @@
+id: caches.bob.cache
+name: "Bob cache"
+version: 1
+category: app-caches
+description: "Files Bob kept to load faster. It downloads or makes them again."
+safety: safe
+find:
+  paths:
+    - "~/Library/Caches/com.heyanon.Bob"
+keep-if:
+  - app-running: com.hezongyidev.Bob
+  - app-running: com.heyanon.Bob

@@ -1,0 +1,8 @@
+description: finds one a week old or more and leaves one from today
+files:
+  - path: "/private/var/log/system.log.0.gz"
+    size: 1MB
+    modified: 30d
+  - path: "/private/var/log/system.log.0-new.gz"
+expect:
+  found: ["/private/var/log/system.log.0.gz"]
