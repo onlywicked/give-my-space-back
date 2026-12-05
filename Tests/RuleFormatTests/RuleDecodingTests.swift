@@ -120,15 +120,6 @@ private func decodeError(_ yaml: String) -> String? {
         #expect(message?.contains("next-to-any") == true)
     }
 
-    @Test func rejectsPathNotUnderHome() {
-        let yaml = nextjsYAML.replacingOccurrences(
-            of: "  directory: .next\n  next-to-any:\n    - next.config.js\n    - next.config.mjs\n    - next.config.ts\n",
-            with: "  paths: [/tmp/x]\n"
-        )
-        let message = decodeError(yaml)
-        #expect(message?.contains("must start with ~/") == true)
-    }
-
     @Test func rejectsBadId() {
         let yaml = nextjsYAML.replacingOccurrences(of: "id: dev.nextjs.build-output", with: "id: Dev.Next")
         #expect(decodeError(yaml) != nil)

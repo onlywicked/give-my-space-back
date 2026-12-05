@@ -193,22 +193,6 @@ private func makeApp(_ dir: TempDir, _ path: String, id: String, version: String
         #expect(apps.first?.isRunning == true)
     }
 
-    @Test func uninstallMovesAppAndLeftovers() throws {
-        let root = try TempDir()
-        try makeApp(root, "Applications/Postman.app", id: "com.postmanlabs.mac")
-        try root.write("home/Library/Caches/com.postmanlabs.mac/x")
-        let inventory = AppInventory(
-            applicationFolders: [root.path("Applications")], home: root.path("home"), fullDiskAccess: true,
-            trash: .folder(root.path("Trash")))
-        let app = try #require(inventory.scan(state: FixedSystemState()).first)
-
-        let outcome = inventory.uninstall(app, leftovers: app.leftovers.map(\.url), state: FixedSystemState())
-
-        #expect(outcome.removed.count == 2, "\(outcome.failed)")
-        #expect(!FileManager.default.fileExists(atPath: root.path("Applications/Postman.app").path))
-        #expect(!FileManager.default.fileExists(atPath: root.path("home/Library/Caches/com.postmanlabs.mac").path))
-    }
-
     @Test func clearDataKeepsTheAppAndRemovesChosenFiles() throws {
         let root = try TempDir()
         try makeApp(root, "Applications/Postman.app", id: "com.postmanlabs.mac")

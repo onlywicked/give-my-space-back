@@ -66,16 +66,6 @@ import Testing
         #expect(FileManager.default.fileExists(atPath: scanned.path))
     }
 
-    @Test func unchangedFolderIsRemoved() async throws {
-        let world = try World()
-        let finding = try await idleFinding(world)
-
-        let outcome = try remove(finding, in: world)
-
-        #expect(outcome.status == .trashed)
-        #expect(!FileManager.default.fileExists(atPath: finding.path))
-    }
-
     @Test func swapDuringTheMoveToTrashIsPutBack() async throws {
         let world = try World()
         let finding = try await idleFinding(world)

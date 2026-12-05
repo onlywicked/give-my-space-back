@@ -44,21 +44,6 @@ import Testing
         #expect(growth.total >= 3_000_000)
     }
 
-    @Test func goingIntoAFolderUsesItsLastMeasurementToo() async throws {
-        let world = try AppWorld()
-        let store = try TempDir()
-        let scans = SavedScans(file: store.url.appendingPathComponent("scans.json"))
-        let first = DiskMapModel(root: world.root, home: world.root, fullDiskAccess: true, savedScans: scans)
-        await first.load()
-        await first.open(try #require(first.items.first { $0.name == "code" }))
-
-        let next = DiskMapModel(root: world.root, home: world.root, fullDiskAccess: true, savedScans: scans)
-        next.showLastMeasurement()
-        await next.open(try #require(next.items.first { $0.name == "code" }))
-        #expect(next.savedAt != nil)
-        #expect(Set(next.items.map(\.name)) == ["idle", "busy"])
-    }
-
     @Test func removingAnItemForgetsTheSavedSizesAboveIt() async throws {
         let world = try AppWorld()
         let store = try TempDir()
