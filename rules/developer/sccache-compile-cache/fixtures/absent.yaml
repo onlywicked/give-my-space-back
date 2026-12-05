@@ -1,0 +1,8 @@
+description: finds nothing when sccache never ran, and leaves its settings and other Mozilla caches alone
+files:
+  - path: Library/Application Support/Mozilla.sccache/config
+    text: "[cache.disk]"
+  - path: Library/Caches/Mozilla/updates/u.bin
+    size: 1MB
+expect:
+  found: []

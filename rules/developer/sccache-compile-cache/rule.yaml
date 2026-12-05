@@ -1,0 +1,11 @@
+id: caches.sccache.compile-cache
+name: sccache compile cache
+version: 1
+category: developer
+description: >-
+  Compiled files sccache keeps so Rust, C and C++ builds can skip work they
+  did before. The next build compiles them again and sccache stores them again.
+safety: safe
+rebuild: sccache
+find:
+  paths: [~/Library/Caches/Mozilla.sccache]

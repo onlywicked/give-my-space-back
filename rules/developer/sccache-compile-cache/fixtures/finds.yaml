@@ -1,0 +1,9 @@
+description: finds the sccache cache folder
+files:
+  - path: Library/Caches/Mozilla.sccache/a/b/ab12cd34
+    size: 2MB
+  - path: Library/Caches/Mozilla.sccache/preprocessor/c/d/cd56ef78
+    size: 1MB
+expect:
+  found:
+    - Library/Caches/Mozilla.sccache
