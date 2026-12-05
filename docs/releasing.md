@@ -39,12 +39,21 @@ This stores the private key in your login keychain and prints the public key. Sa
    ditto -c -k --keepParent build/GiveMySpaceBack.app releases/GiveMySpaceBack-<version>.zip
    ```
 
-4. Make the appcast from every release archive in `releases/` (it signs each with the key in your keychain):
+4. Package the stapled app as a disk image for people to download, then notarize and staple that too:
+
+   ```sh
+   SIGN_IDENTITY="Developer ID Application: <name> (<team>)" ./scripts/make-dmg.sh
+   xcrun notarytool submit build/GiveMySpaceBack-<version>.dmg --keychain-profile <profile> --wait
+   xcrun stapler staple build/GiveMySpaceBack-<version>.dmg
+   ```
+
+5. Make the appcast from every release archive in `releases/` (it signs each with the key in your keychain):
 
    ```sh
    .build/artifacts/sparkle/Sparkle/bin/generate_appcast releases/ \
      --download-url-prefix https://github.com/onlywicked/give-my-space-back/releases/download/v<version>/
    ```
 
-5. Create the GitHub release `v<version>` and attach `GiveMySpaceBack-<version>.zip` and `releases/appcast.xml`. The
-   feed URL always points at the latest release's `appcast.xml`.
+6. Create the GitHub release `v<version>` and attach `GiveMySpaceBack-<version>.dmg` (for people),
+   `GiveMySpaceBack-<version>.zip` (for Sparkle) and `releases/appcast.xml`. The feed URL always points at the latest
+   release's `appcast.xml`.

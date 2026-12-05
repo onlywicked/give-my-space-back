@@ -15,7 +15,7 @@ jobs:
       - name: Install SwiftLint
         run: brew install swiftlint
       - name: Format, lint and analyze
-        run: ./scripts/lint.sh --analyze
+        run: make lint
 
   test:
     runs-on: macos-26
@@ -26,12 +26,10 @@ jobs:
       - name: Build (warnings are errors)
         run: swift build --build-tests
       - name: Unit tests
-        run: swift test
-      - name: Lint rules
-        run: swift run gmsb rules lint rules
-      - name: Test rules
-        run: swift run gmsb rules test rules
-      - name: Lint folder notes
-        run: swift run gmsb notes lint notes
-      - name: Build the app bundle
-        run: ./scripts/build-app.sh
+        run: make test
+      - name: Rules
+        run: make rules
+      - name: Folder notes
+        run: make notes
+      - name: App and disk image
+        run: make dmg
