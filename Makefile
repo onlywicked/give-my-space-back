@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := help
-.PHONY: help build app debug-app dmg run test fuzz rules notes format lint analyze check snapshots clean
+.PHONY: help build app debug-app dmg release run test fuzz rules notes format lint analyze check snapshots clean
 
 help: ## Show the targets
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  %-11s %s\n", $$1, $$2}'
@@ -15,6 +15,9 @@ debug-app: ## Build build/GiveMySpaceBack.app (debug)
 
 dmg: app ## Package the app as build/GiveMySpaceBack-<version>.dmg
 	./scripts/make-dmg.sh
+
+release: ## Sign, notarize and publish the version in Info.plist (docs/releasing.md)
+	./scripts/release.sh
 
 run: app ## Build the app and open it
 	open build/GiveMySpaceBack.app

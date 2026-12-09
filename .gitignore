@@ -4,5 +4,4 @@
 DerivedData/
 .DS_Store
 build/
-releases/
 .claude/settings.local.json
