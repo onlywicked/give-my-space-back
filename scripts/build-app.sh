@@ -41,5 +41,5 @@ for part in "$SPARKLE"/XPCServices/*.xpc "$SPARKLE/Autoupdate" "$SPARKLE/Updater
   "$APP/Contents/MacOS/gmsb"; do
   codesign --force --sign "$IDENTITY" "${FLAGS[@]}" "$part"
 done
-codesign --force --sign "$IDENTITY" "${FLAGS[@]}" "$APP"
+codesign --force --sign "$IDENTITY" "${FLAGS[@]}" --entitlements Resources/GiveMySpaceBack.entitlements "$APP"
 echo "$APP"
