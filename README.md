@@ -27,7 +27,7 @@ Prefer the terminal? The `gmsb` cli comes inside the app:
 ## Build
 
 You need macOS 14 or later and Xcode 26 or later (Swift 6.2), same as CI. Linting needs SwiftLint
-(`brew install swiftlint`).
+(`brew install swiftlint`). The disk image needs `python3`; `make dmg` sets up dmgbuild in `.build` the first time.
 
 ```bash
 make app          # build/GiveMySpaceBack.app
