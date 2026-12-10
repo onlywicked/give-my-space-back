@@ -231,50 +231,6 @@ extension View {
     }
 }
 
-/// The window's tab switch: labels on one glass bar with a single selection pill that slides between them, and no
-/// dividers. Command-1 and onward pick a tab.
-public struct TabSwitch<Tab: Hashable & Identifiable>: View {
-    let tabs: [Tab]
-    @Binding var selection: Tab
-    let title: (Tab) -> String
-    @Namespace private var pill
-
-    public init(_ tabs: [Tab], selection: Binding<Tab>, title: @escaping (Tab) -> String) {
-        self.tabs = tabs
-        self._selection = selection
-        self.title = title
-    }
-
-    public var body: some View {
-        HStack(spacing: 2) {
-            ForEach(Array(tabs.enumerated()), id: \.element.id) { index, tab in
-                let selected = tab == selection
-                Button {
-                    withAnimation(.smooth(duration: 0.3)) { selection = tab }
-                } label: {
-                    Text(title(tab))
-                        .font(.system(size: 13, weight: .medium))
-                        .foregroundStyle(selected ? Color(red: 0.067, green: 0.075, blue: 0.094) : Color.primary.opacity(0.78))
-                        .padding(.horizontal, 14)
-                        .frame(height: 28)
-                        .background {
-                            if selected {
-                                Capsule().fill(Color.white).shadow(color: .black.opacity(0.3), radius: 4, y: 2)
-                                    .matchedGeometryEffect(id: "pill", in: pill)
-                            }
-                        }
-                        .contentShape(Capsule())
-                }
-                .buttonStyle(.plain)
-                .keyboardShortcut(KeyEquivalent(Character("\(min(index + 1, 9))")), modifiers: .command)
-                .accessibilityLabel(title(tab))
-                .accessibilityAddTraits(selected ? [.isSelected] : [])
-            }
-        }
-        .padding(3)
-    }
-}
-
 /// The app's own icon at a given size.
 public struct AppIconImage: View {
     let size: CGFloat
