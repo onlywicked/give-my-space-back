@@ -61,7 +61,8 @@ public struct SavedScans: Sendable {
         let age = now.timeIntervalSince(saved.date)
         guard age >= 0, age < Self.longest else { return .tooOld }
         guard let then = saved.directoryModificationDate, let current = Self.modificationDate(of: folder) else { return .changed }
-        return abs(current.timeIntervalSince(then)) < 1 ? .fresh : .changed
+        // Both dates come from the same file system and are stored at full precision, so any difference is a change.
+        return abs(current.timeIntervalSince(then)) < 0.001 ? .fresh : .changed
     }
 
     static func modificationDate(of folder: URL) -> Date? {

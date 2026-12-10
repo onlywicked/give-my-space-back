@@ -75,7 +75,11 @@ import Testing
         #expect(scans.freshness(of: saved, folder: folder, now: now.addingTimeInterval(14 * 86_400)) == .tooOld)
         #expect(scans.freshness(of: saved, folder: folder, now: now.addingTimeInterval(-60)) == .tooOld, "saved in the future")
 
-        // macOS changes a folder's date when something is added to it, renamed in it or removed from it.
+        // macOS changes a folder's date when something is added to it, renamed in it or removed from it, even within the
+        // same second as the scan.
+        let scanned = try #require(saved.directoryModificationDate)
+        try FileManager.default.setAttributes([.modificationDate: scanned.addingTimeInterval(0.2)], ofItemAtPath: folder.path)
+        #expect(scans.freshness(of: saved, folder: folder, now: now.addingTimeInterval(60)) == .changed, "changed within a second")
         try FileManager.default.setAttributes([.modificationDate: now.addingTimeInterval(30)], ofItemAtPath: folder.path)
         #expect(scans.freshness(of: saved, folder: folder, now: now.addingTimeInterval(60)) == .changed)
     }
